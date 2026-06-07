@@ -7,6 +7,14 @@
 - [HACS and Updates](HACS-and-Updates)
 - [FAQ](FAQ)
 
+## User Guides
+
+- [Configuration Walkthrough](Configuration-Walkthrough)
+- [Understanding Control Decisions](Understanding-Control-Decisions)
+- [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
+- [Troubleshooting Generated UI](Troubleshooting-Generated-UI)
+- [Release Validation for Users](Release-Validation-for-Users)
+
 ## Repository
 
 - [README](https://github.com/senyo888/humidity-intelligence#readme)

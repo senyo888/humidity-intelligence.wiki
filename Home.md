@@ -11,7 +11,10 @@ Use this manual when you want to:
 
 - ask for help
 - download diagnostics
+- walk through configuration
+- understand why a control decision happened
 - understand generated dashboards
+- handle air-quality and carbon-monoxide safety boundaries
 - troubleshoot HACS update visibility
 - find quick answers to common questions
 
@@ -35,6 +38,23 @@ the repository when behavior matters.
 
 - [FAQ](FAQ)  
   Short answers to common questions.
+
+## User Guides
+
+- [Configuration Walkthrough](Configuration-Walkthrough)
+  A practical first-install and options-flow guide.
+
+- [Understanding Control Decisions](Understanding-Control-Decisions)
+  How HI chooses one explainable lane per cycle.
+
+- [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
+  What AQ support can and cannot do, including carbon-monoxide safety boundaries.
+
+- [Troubleshooting Generated UI](Troubleshooting-Generated-UI)
+  What to check when generated cards, chips, or exports look wrong.
+
+- [Release Validation for Users](Release-Validation-for-Users)
+  A user-safe checklist after updating.
 
 ## Source Of Truth
 

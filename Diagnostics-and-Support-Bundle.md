@@ -1,0 +1,82 @@
+# Diagnostics and Support Bundle
+
+Humidity Intelligence is built to explain itself through Home Assistant entities,
+reason text, generated dashboard state, and diagnostics. When something is confusing,
+the diagnostics bundle gives maintainers the fastest clean view of what Home Assistant
+and Humidity Intelligence can actually see.
+
+## Download Diagnostics
+
+In Home Assistant:
+
+1. Open **Settings**.
+2. Open **Devices & services**.
+3. Open **Humidity Intelligence**.
+4. Use the entry menu.
+5. Select **Download diagnostics**.
+6. Attach the downloaded file to your GitHub issue if you are comfortable sharing it.
+
+Review the file before uploading. The diagnostics path is designed for support, but you
+remain in control of what you share publicly.
+
+## Why Maintainers Ask For It
+
+The diagnostics bundle helps answer practical questions quickly:
+
+- which Humidity Intelligence version is installed
+- which Home Assistant version is running
+- which feature areas are configured
+- which telemetry, gate, zone, humidifier, air-quality, alert, and output entities are
+  selected
+- whether configured entities are unavailable or unknown
+- what runtime mode/lane is currently active
+- what the reason text says
+- what the current gate states are
+- whether generated card data is present
+- whether optional frontend dependency information is available
+- whether diagnostics warnings are already pointing at the issue
+
+That is usually better than asking for screenshots one at a time.
+
+## Privacy Notes
+
+Diagnostics are intended to be safer than a raw local export, but they are still your
+Home Assistant data. Review the file before attaching it to a public issue.
+
+The diagnostics flow is expected to redact sensitive values such as:
+
+- tokens and bearer credentials
+- secrets and passwords
+- API keys
+- webhook URLs
+- URLs with query credentials
+- location-like fields
+- usernames, email, phone, host, IP, MAC, SSID, device ID, and unique ID fields
+
+Entity IDs may still be included because they are often needed to debug mappings and
+unavailable entities. If your entity names contain private information, sanitize them
+before posting publicly or say that you need a private-safe path.
+
+## Native Diagnostics vs Local Export
+
+Use native Home Assistant diagnostics for public GitHub support unless a maintainer
+asks for something else.
+
+The `humidity_intelligence.dump_diagnostics` service is a deeper local maintainer/debug
+export. It can contain more local context than the native Home Assistant diagnostics
+download, so do not upload it publicly without reviewing it carefully.
+
+## If Diagnostics Are Not Available
+
+Open the issue anyway and include:
+
+- Humidity Intelligence version
+- Home Assistant version
+- install path
+- affected area
+- what happened
+- what you already tried
+- sanitized logs or screenshots if helpful
+
+Diagnostics help, but a missing diagnostics file should not stop you from reporting a
+real issue.

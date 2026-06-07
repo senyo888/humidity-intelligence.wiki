@@ -1,9 +1,11 @@
+# Humidity Intelligence Manual
+
 Welcome to the Humidity Intelligence support manual.
 
 Humidity Intelligence is a deterministic environmental control engine for Home
 Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
-guides that help once you are using it.
+guides that help once you are using it in a real Home Assistant home.
 
 Use this manual when you want to:
 
@@ -12,6 +14,10 @@ Use this manual when you want to:
 - understand generated dashboards
 - troubleshoot HACS update visibility
 - find quick answers to common questions
+
+This manual is written for people who already know their way around Home Assistant. It
+keeps the explanations practical, avoids hidden assumptions, and always points back to
+the repository when behavior matters.
 
 ## Start Here
 
@@ -38,3 +44,6 @@ Runtime behavior, entity semantics, generated dashboard logic, diagnostics, serv
 release state, and migration requirements are owned by the repository source,
 `DESIGN_BRIEF.md`, `README.md`, `docs/`, `manifest.json`, `hacs.json`, and release
 notes.
+
+If this Wiki ever disagrees with the repository source, trust the repository and open a
+documentation issue so the manual can be corrected.

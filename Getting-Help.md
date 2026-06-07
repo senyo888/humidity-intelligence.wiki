@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Getting Help
 
 Most Humidity Intelligence support is easier when the issue starts with the right

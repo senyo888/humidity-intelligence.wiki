@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Release Validation for Users
 
 This page is a user-safe checklist for after updating Humidity Intelligence.

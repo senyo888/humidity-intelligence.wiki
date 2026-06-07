@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Understanding Control Decisions
 
 Humidity Intelligence is built around one calm idea: one explainable control decision

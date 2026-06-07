@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # HACS and Updates
 
 HACS update visibility can lag behind GitHub release state. When Home Assistant still

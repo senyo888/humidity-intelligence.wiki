@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Humidity Intelligence Manual
 
 Welcome to the Humidity Intelligence support manual.

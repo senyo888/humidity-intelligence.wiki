@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Diagnostics and Support Bundle
 
 Humidity Intelligence is built to explain itself through Home Assistant entities,

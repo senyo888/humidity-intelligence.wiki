@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Generated Dashboards
 
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same

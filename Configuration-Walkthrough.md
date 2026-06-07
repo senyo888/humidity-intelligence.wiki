@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Configuration Walkthrough
 
 This walkthrough is for a normal Home Assistant install where Humidity Intelligence is

@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Services Reference
 
 Humidity Intelligence services are available from Home Assistant **Developer Tools ->

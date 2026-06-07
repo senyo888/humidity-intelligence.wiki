@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Troubleshooting Generated UI
 
 Generated dashboards are display surfaces. They should show what Humidity Intelligence

@@ -1,3 +1,5 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Air Quality and CO Safety
 
 Humidity Intelligence can work with configured air-quality telemetry as a Home

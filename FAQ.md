@@ -89,3 +89,7 @@ binary_sensor.example_gate
 
 Comments and reactions are useful interest signals. Maintainer review and the
 proposal/release process decide what gets implemented.
+
+---
+
+**Next:** [Configuration Walkthrough](Configuration-Walkthrough)

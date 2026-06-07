@@ -99,3 +99,7 @@ Open an issue if:
 - diagnostics show unavailable configured entities that need explanation
 
 Include the native diagnostics file whenever practical.
+
+---
+
+**Back to main page:** [Home](Home)

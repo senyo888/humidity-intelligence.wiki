@@ -186,3 +186,6 @@ data: {}
 
 Use `dump_diagnostics` first when you want a troubleshooting snapshot before cleanup.
 
+---
+
+**Next:** [HACS and Updates](HACS-and-Updates)

@@ -151,3 +151,7 @@ After setup:
 For UI-specific symptoms, see [Troubleshooting Generated UI](Troubleshooting-Generated-UI).
 
 For support reports, see [Getting Help](Getting-Help).
+
+---
+
+**Next:** [Understanding Control Decisions](Understanding-Control-Decisions)

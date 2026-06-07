@@ -92,3 +92,7 @@ The most helpful reports keep the evidence clean:
 Issue labels, priority, and next steps are manual maintainer decisions. Community
 comments and reactions are useful interest signals; maintainer review and the release
 process carry approval and scheduling authority.
+
+---
+
+**Next:** [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)

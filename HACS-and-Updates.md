@@ -61,3 +61,7 @@ installed version, and what refresh/restart steps were tried.
 
 GitHub release pages, `manifest.json`, `hacs.json`, and repository release notes carry
 release/package truth. This Wiki explains the support path.
+
+---
+
+**Next:** [FAQ](FAQ)

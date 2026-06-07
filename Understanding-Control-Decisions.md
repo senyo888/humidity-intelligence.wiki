@@ -111,3 +111,7 @@ truth consistency issue.
 
 This page explains the current public model. Runtime behavior is defined by the
 repository source and design brief.
+
+---
+
+**Next:** [Air Quality and CO Safety](Air-Quality-and-CO-Safety)

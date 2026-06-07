@@ -113,3 +113,7 @@ Attach or include:
 
 Use sanitized screenshots and examples so private entity IDs, addresses, local paths,
 device IDs, tokens, and personal telemetry stay private.
+
+---
+
+**Next:** [Release Validation for Users](Release-Validation-for-Users)

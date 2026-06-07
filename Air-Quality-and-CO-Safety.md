@@ -107,3 +107,7 @@ For AQ or CO support issues, include:
 
 Keep private entity IDs, addresses, internal URLs, device IDs, tokens, and personal
 telemetry out of public issue text.
+
+---
+
+**Next:** [Troubleshooting Generated UI](Troubleshooting-Generated-UI)

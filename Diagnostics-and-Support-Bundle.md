@@ -82,3 +82,7 @@ Open the issue anyway and include:
 
 Diagnostics help. A clear issue report is still useful while diagnostics are being
 sorted out.
+
+---
+
+**Next:** [Generated Dashboards](Generated-Dashboards)

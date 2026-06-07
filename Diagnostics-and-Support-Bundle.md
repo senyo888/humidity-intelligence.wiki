@@ -66,6 +66,8 @@ The `humidity_intelligence.dump_diagnostics` service is a deeper local maintaine
 export. It can contain more local context than the native Home Assistant diagnostics
 download, so review it carefully before sharing it publicly.
 
+For service examples, see [Services Reference](Services-Reference).
+
 ## If Diagnostics Are Currently Unavailable
 
 Open the issue anyway and include:

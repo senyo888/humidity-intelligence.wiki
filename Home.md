@@ -33,6 +33,9 @@ the repository when behavior matters.
 - [Generated Dashboards](Generated-Dashboards)  
   How generated cards, dashboard exports, and optional frontend cards fit together.
 
+- [Services Reference](Services-Reference)
+  Compact service guidance for dashboard exports, diagnostics, validation, runtime pause/resume, visual alert tests, and local HI snapshots.
+
 - [HACS and Updates](HACS-and-Updates)  
   What to check when Home Assistant or HACS still shows an older version.
 

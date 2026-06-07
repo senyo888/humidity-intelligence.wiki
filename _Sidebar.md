@@ -4,6 +4,7 @@
 - [Getting Help](Getting-Help)
 - [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)
 - [Generated Dashboards](Generated-Dashboards)
+- [Services Reference](Services-Reference)
 - [HACS and Updates](HACS-and-Updates)
 - [FAQ](FAQ)
 

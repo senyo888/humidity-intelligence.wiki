@@ -35,8 +35,8 @@ Refresh or export generated dashboards after changes such as:
 - installing or removing optional frontend cards
 - updating Humidity Intelligence to a version with generated-card changes
 
-The README and service documentation remain the source of truth for the exact services
-available in the current release.
+The README, [Services Reference](Services-Reference), and repository service schema are
+the practical path for the exact dashboard services available in the current release.
 
 ## Optional Frontend Cards
 
@@ -57,6 +57,8 @@ Try:
 2. Reload the dashboard in Home Assistant.
 3. Clear browser/app cache if the old card layout is still visible.
 4. Restart Home Assistant if the generated entities or card data still look stale.
+
+For service examples, see [Services Reference](Services-Reference).
 
 ### A card is missing a chip or row
 

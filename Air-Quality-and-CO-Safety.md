@@ -1,7 +1,8 @@
 # Air Quality and CO Safety
 
-Humidity Intelligence can work with configured air-quality telemetry, but it is not a
-health, compliance, or certified life-safety system.
+Humidity Intelligence can work with configured air-quality telemetry as a Home
+Assistant awareness and response layer. Certified health, compliance, and life-safety
+responsibilities stay with the appropriate dedicated devices and official guidance.
 
 This page explains the public support boundary in plain language.
 
@@ -19,8 +20,8 @@ Depending on your setup and release, AQ telemetry can include:
 - CO2 carbon dioxide
 - CO carbon monoxide
 
-HI should not invent AQ thresholds, health categories, alert levels, or dashboard-only
-meaning that the backend does not produce.
+AQ thresholds, health categories, alert levels, and dashboard wording stay grounded in
+configured entities and backend output from the current release.
 
 ## Where AQ Sits In Priority
 
@@ -35,19 +36,19 @@ That means AQ can be deferred by:
 - zone demand
 - global gates
 
-If the dashboard shows AQ telemetry but HI is not selecting the AQ lane, check the
-active reason and lane priority before assuming AQ is broken.
+When the dashboard shows AQ telemetry and another lane is active, the active reason and
+lane priority usually explain why AQ is waiting.
 
 ## IAQ
 
 Indoor air quality values come from the user's configured Home Assistant sensors.
 
 Different vendors use different IAQ scales. HI can display and aggregate configured
-numeric IAQ values, but it does not certify what a vendor-specific IAQ score medically
-means.
+numeric IAQ values, while the sensor vendor remains the authority for that scale's
+meaning.
 
-If all configured IAQ inputs are unknown, unavailable, or non-numeric, HI should not
-invent an average.
+When all configured IAQ inputs are unknown, unavailable, or non-numeric, HI can keep
+the aggregate honest by leaving it unavailable until numeric input returns.
 
 ## PM2.5
 
@@ -56,8 +57,9 @@ candles, dust disturbance, vacuuming, fireplaces, outdoor pollution entering the
 or wildfire/smog ingress.
 
 HI can surface configured PM2.5 telemetry and, where suitable outputs are configured,
-use available devices to support a response. It does not promise medical outcomes or
-guaranteed particle removal.
+use available devices to support a response. Medical outcomes and guaranteed particle
+removal belong to certified equipment, environmental conditions, and professional
+guidance.
 
 ## VOC
 
@@ -66,30 +68,29 @@ adhesives, new furniture, scented products, stored fuels, and similar household
 sources.
 
 HI can surface configured VOC telemetry and help correlate VOC changes with the home's
-environmental state. It does not diagnose health risk or certify air safety.
+environmental state. Health-risk diagnosis and air-safety certification stay with
+appropriate sensors, standards, and professional guidance.
 
 ## CO2
 
 Carbon dioxide can be useful as an occupancy, ventilation, or stale-air signal when a
 reliable sensor is configured.
 
-CO2 is not the same as carbon monoxide. Treat them as separate telemetry types with
-different safety meanings.
+CO2 and carbon monoxide are separate telemetry types with different safety meanings.
+Treating them separately keeps the reason panel clearer.
 
 ## Carbon Monoxide Safety
 
-Carbon monoxide is dangerous.
+Carbon-monoxide safety deserves primary, certified protection.
 
 HI can reflect configured carbon-monoxide telemetry and can use configured CO readings
-in its emergency behavior where supported by the current release. It does not create
-certified detection hardware.
+in its emergency behavior where supported by the current release. Certified CO alarms
+remain the primary detection hardware.
 
-Do not rely on Humidity Intelligence as your only carbon-monoxide detection or alerting
-system.
-
-Use certified carbon-monoxide alarms installed and maintained according to local
-regulations, manufacturer guidance, and building or fire-safety requirements. If a CO
-alarm sounds or CO exposure is suspected, follow local emergency guidance.
+Use certified carbon-monoxide alarms as the primary carbon-monoxide detection and
+alerting system. Install and maintain them according to local regulations,
+manufacturer guidance, and building or fire-safety requirements. If a CO alarm sounds
+or CO exposure is suspected, follow local emergency guidance.
 
 ## Support Checklist
 
@@ -104,5 +105,5 @@ For AQ or CO support issues, include:
 - native Home Assistant diagnostics
 - sanitized screenshots only if useful
 
-Do not post private entity IDs, addresses, internal URLs, device IDs, tokens, or
-personal telemetry publicly.
+Keep private entity IDs, addresses, internal URLs, device IDs, tokens, and personal
+telemetry out of public issue text.

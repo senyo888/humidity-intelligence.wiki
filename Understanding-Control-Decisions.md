@@ -3,9 +3,9 @@
 Humidity Intelligence is built around one calm idea: one explainable control decision
 per evaluation cycle.
 
-It does not run a loose pile of competing Home Assistant automations. It reads the
-configured telemetry, checks gates and risks, resolves priority, and exposes the reason
-so you can see why the selected state won.
+It replaces competing automation chains with one visible environmental controller. It
+reads the configured telemetry, checks gates and risks, resolves priority, and exposes
+the reason so you can see why the selected state won.
 
 ## The Short Version
 
@@ -34,8 +34,8 @@ The current design contract preserves this order:
 9. air quality
 10. normal
 
-This is why a normal comfort or air-quality response may not run while a higher
-priority safety, moisture, gate, or alert state is active.
+This is why higher-priority safety, moisture, gate, or alert states take the lead
+before normal comfort or air-quality response.
 
 ## Gates Come First
 
@@ -48,8 +48,8 @@ Examples:
 - manual pause is active
 - override behavior is active
 
-When a gate takes authority, the UI should show gate truth rather than letting stale
-lower-priority alert text pretend it still owns the decision.
+When a gate takes authority, the UI is expected to show gate truth so the visible
+reason matches the active decision.
 
 ## Alert Decisions Need Context
 
@@ -63,8 +63,8 @@ The engine tries to resolve:
 - zone
 - configured output path
 
-If that context is incomplete, HI should degrade safely. It should not blindly boost an
-unknown output just because a risk signal exists.
+When that context is incomplete, HI can degrade safely and explain the missing mapping
+before any output path takes authority.
 
 ## Season-Aware Targets
 
@@ -83,8 +83,8 @@ That keeps the reason panel closer to how the home actually behaves across seaso
 ## Air Quality Is Real But Lower Priority
 
 Air-quality response can matter, especially for cooking, occupancy, particles, VOCs,
-or stale air. But normal AQ response does not outrank carbon-monoxide emergency or
-moisture-risk alert lanes.
+or stale air. Carbon-monoxide emergency and moisture-risk alert lanes keep priority
+when those conditions are active.
 
 If AQ looks delayed, check whether a higher-priority lane or global gate is active.
 
@@ -107,7 +107,7 @@ The reason panel should answer:
 If the reason panel, dashboard chips, and backend state disagree, report it as a UI
 truth consistency issue.
 
-## What This Page Does Not Do
+## Source Of Runtime Truth
 
-This page explains the current public model. It does not define runtime behavior. The
-implementation contract remains in the repository source and design brief.
+This page explains the current public model. Runtime behavior is defined by the
+repository source and design brief.

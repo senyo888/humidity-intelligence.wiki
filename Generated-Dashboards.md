@@ -1,14 +1,14 @@
 # Generated Dashboards
 
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
-runtime truth used by the backend. The dashboard is not a second control engine. It is
-a display surface for configured telemetry, mappings, diagnostics, and reason text.
+runtime truth used by the backend. The dashboard works as a display surface for
+configured telemetry, mappings, diagnostics, and reason text.
 
 ## Core Rule
 
-Generated dashboards must reflect backend truth.
+Generated dashboards are designed to reflect backend truth.
 
-They must not invent:
+Dashboard content is grounded in backend and repository truth for:
 
 - entities
 - rooms
@@ -17,11 +17,12 @@ They must not invent:
 - alert sources
 - lane decisions
 - output actions
-- air-quality thresholds
-- health claims
+- air-quality wording
+- supported safety guidance
 
-If a value is unknown, unavailable, optional, or not configured, the generated UI should
-hide or degrade safely rather than pretending data exists.
+When a value is unknown, unavailable, optional, or outside the current configuration,
+the generated UI can stay honest by hiding that surface or showing a safe degraded
+state.
 
 ## When To Refresh Or Export
 
@@ -39,12 +40,12 @@ available in the current release.
 
 ## Optional Frontend Cards
 
-Optional frontend cards can improve presentation, but they must not block core Humidity
-Intelligence runtime behavior.
+Optional frontend cards can improve presentation, while the core Humidity Intelligence
+runtime remains backend-owned.
 
-If a frontend dependency is missing or Home Assistant cannot expose enough Lovelace
-resource information, treat it as a dashboard/support issue first. It does not
-automatically mean the backend control engine is broken.
+When a frontend dependency is missing or Home Assistant exposes limited Lovelace
+resource information, start with the dashboard/support path first. The backend control
+engine has its own runtime evidence surfaces.
 
 ## Common Symptoms
 
@@ -59,19 +60,19 @@ Try:
 
 ### A card is missing a chip or row
 
-Check whether the source data is configured and available. Optional rows should not
-appear when their required backend or diagnostics truth is missing.
+Check whether the source data is configured and available. Optional rows appear when
+their required backend or diagnostics truth is present.
 
 ### A card shows unavailable entities
 
-Check the configured entities in Home Assistant first. The generated card can only show
-truth from the entities and mappings Home Assistant provides.
+Check the configured entities in Home Assistant first. The generated card shows truth
+from the entities and mappings Home Assistant provides.
 
 ### Output details are hidden
 
-Output details visibility is a generated-card display option. It should not change
-runtime output behavior, lane selection, manual override behavior, isolation switches,
-diagnostics, or entity names.
+Output details visibility is a generated-card display option. Runtime output behavior,
+lane selection, manual override behavior, isolation switches, diagnostics, and entity
+names stay owned by the backend.
 
 ## What To Attach In A UI Issue
 
@@ -86,5 +87,5 @@ Include:
 - whether optional frontend cards are installed
 - whether the dashboard was refreshed/exported after the change
 
-Do not post private entity IDs, local URLs, addresses, device IDs, tokens, or full
-personal dashboards publicly.
+Keep private entity IDs, local URLs, addresses, device IDs, tokens, and full personal
+dashboards out of public issue text.

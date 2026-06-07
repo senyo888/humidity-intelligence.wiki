@@ -24,10 +24,10 @@ That keeps a dashboard symptom from being misread as a control-engine failure.
 
 This is usually one of:
 
-- dashboard YAML was not re-exported
-- Manual card YAML was not re-pasted after export
+- dashboard YAML still needs a fresh export
+- Manual card YAML still needs the refreshed export pasted in
 - browser/app cache is showing an older dashboard
-- Home Assistant has not reloaded generated entity/card data yet
+- Home Assistant still needs to reload generated entity/card data
 
 Try:
 
@@ -43,13 +43,14 @@ Missing optional UI is usually safer than fake UI.
 
 A chip or row may be hidden because:
 
-- the source telemetry is not configured
+- the source telemetry is outside the current configuration
 - the source entity is unavailable
 - the optional row is disabled
-- diagnostics did not expose the required mapping
-- the current layout does not include that optional display
+- diagnostics still need the required mapping
+- the current layout uses a different optional display set
 
-The generated UI should not create placeholder entities just to keep a row visible.
+The generated UI stays trustworthy by showing rows only when the required source truth
+is available.
 
 ## Wrong Room, Zone, Or Source Label
 
@@ -65,13 +66,14 @@ Check:
 - diagnostics mapping summary
 - generated card export after saving options
 
-Do not fix this by hand-writing private placeholder labels into a public card example.
+Use configured labels and sanitized examples rather than hand-written private
+placeholder labels in public card examples.
 
 ## Output Details Are Hidden
 
 Output details visibility is a generated-card display option.
 
-It should not change:
+Backend truth continues to own:
 
 - selected lane
 - output writes
@@ -87,8 +89,7 @@ card has the latest YAML.
 ## Alert-Only Mode Looks Different
 
 Alert-only mode intentionally changes what the generated UI should show. Control
-surfaces and reason text should not imply output-control behavior that is intentionally
-suppressed.
+surfaces and reason text should match the intentionally reduced control surface.
 
 After toggling alert-only mode:
 
@@ -110,5 +111,5 @@ Attach or include:
 - whether card YAML was refreshed/exported
 - whether browser/app cache was cleared
 
-Keep private entity IDs, addresses, local paths, device IDs, tokens, and personal
-telemetry out of public issues.
+Use sanitized screenshots and examples so private entity IDs, addresses, local paths,
+device IDs, tokens, and personal telemetry stay private.

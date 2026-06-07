@@ -1,9 +1,8 @@
 # HACS and Updates
 
-HACS update visibility can lag behind GitHub release state. If Home Assistant still
-shows an older Humidity Intelligence version, do not assume the release is missing or
-the integration is broken. Start with the update path Home Assistant and HACS can
-actually see.
+HACS update visibility can lag behind GitHub release state. When Home Assistant still
+shows an older Humidity Intelligence version, start with the update path Home Assistant
+and HACS can actually see.
 
 ## First Checks
 
@@ -31,9 +30,8 @@ Try this sequence:
 6. Restart Home Assistant after the update.
 7. Check the integration version again.
 
-If the GitHub release exists but Home Assistant still offers an older version, the
-likely issue is stale local HACS/Home Assistant update state rather than missing
-upstream release metadata.
+When the GitHub release exists and Home Assistant still offers an older version, stale
+local HACS/Home Assistant update state is the most useful first thing to clear.
 
 ## What To Include In A HACS Issue
 
@@ -47,20 +45,19 @@ Include:
 - whether Home Assistant was restarted after the update
 - native Home Assistant diagnostics if available
 
-## What Not To Change Randomly
+## Keep The Evidence Clean
 
-Avoid:
+Use a careful sequence before changing files by hand:
 
-- deleting the integration before collecting version evidence
-- hand-editing integration files while HACS is managing the install
-- assuming a dashboard symptom is a HACS packaging issue
-- assuming HACS visibility proves runtime behavior
+- collect version evidence before removing the integration
+- let HACS manage files for HACS-managed installs
+- handle dashboard symptoms through the generated-UI path
+- handle runtime symptoms through diagnostics and reason text
 
 Keep the evidence simple: GitHub release version, HACS offered version, Home Assistant
 installed version, and what refresh/restart steps were tried.
 
 ## Source Of Truth
 
-GitHub release pages, `manifest.json`, `hacs.json`, and repository release notes define
-release/package truth. This Wiki explains the support path; it does not define release
-state.
+GitHub release pages, `manifest.json`, `hacs.json`, and repository release notes carry
+release/package truth. This Wiki explains the support path.

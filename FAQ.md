@@ -1,53 +1,53 @@
 # FAQ
 
-## Is the Wiki the source of truth?
+## What is the Wiki for?
 
-No. The Wiki is a support manual.
+The Wiki is the public support manual.
 
 Runtime behavior, entity semantics, generated dashboard logic, diagnostics, services,
 release state, and migration requirements are defined by the repository source,
 `DESIGN_BRIEF.md`, `README.md`, `docs/`, `manifest.json`, `hacs.json`, and release
 notes.
 
-## Does Humidity Intelligence use AI to make control decisions?
+## How does Humidity Intelligence make control decisions?
 
-No. Humidity Intelligence is deterministic. It resolves one explainable control
-decision per evaluation cycle using configured Home Assistant telemetry, gates,
-profiles, mappings, and priority rules.
+Humidity Intelligence is deterministic. It resolves one explainable control decision
+per evaluation cycle using configured Home Assistant telemetry, gates, profiles,
+mappings, and priority rules.
 
 ## Why does the reason panel matter?
 
-The reason panel is meant to show why Humidity Intelligence selected the current
-runtime state. It should reflect backend truth, not decorative dashboard logic.
+The reason panel shows why Humidity Intelligence selected the current runtime state.
+It reflects backend truth and keeps dashboard language tied to the active decision.
 
 If the reason panel and generated dashboard disagree with runtime behavior, report it
 as a UI truth consistency issue.
 
-## Are generated dashboards required?
+## What role do generated dashboards play?
 
-No. Generated dashboards are a supported display surface. Backend runtime behavior must
-not depend on optional frontend cards.
+Generated dashboards are a supported display surface. Backend runtime behavior remains
+owned by the integration, while optional frontend cards improve presentation where
+available.
 
 ## Why is a chip or dashboard row missing?
 
-Usually because the source data is not configured, unavailable, optional, or not
-exposed in the current generated-card mapping. Missing optional UI should degrade
-safely rather than inventing data.
+Usually because the source data is outside the current configuration, unavailable,
+optional, or absent from the current generated-card mapping. Optional UI stays safest
+when it appears only with real source truth behind it.
 
-## Does output detail visibility change runtime behavior?
+## What does output detail visibility change?
 
-No. Output detail visibility is a generated-card display choice. It should not change
-lane selection, output writes, manual override behavior, isolation switches,
-diagnostics, or entity names.
+Output detail visibility changes the generated-card display. Lane selection, output
+writes, manual override behavior, isolation switches, diagnostics, and entity names
+remain backend-owned.
 
-## Does Humidity Intelligence replace carbon monoxide alarms?
+## How should I handle carbon-monoxide safety?
 
-No.
+Use certified carbon-monoxide alarms as the primary safety system.
 
 Humidity Intelligence can reflect configured carbon monoxide telemetry and can use
 configured carbon monoxide data in its emergency behavior where supported by the
-current release. It is not a certified carbon monoxide alarm, life-safety device, or
-compliance system.
+current release. It acts as an additional Home Assistant awareness layer.
 
 Install and maintain certified carbon monoxide alarms according to local regulations,
 manufacturer guidance, and applicable safety requirements.
@@ -58,7 +58,7 @@ Diagnostics show the configured Home Assistant context: version, selected entiti
 runtime state, gates, warnings, generated-card summary, and unavailable or unknown
 configured entities. This is much faster and safer than guessing from screenshots.
 
-## Should I upload `dump_diagnostics`?
+## Which diagnostics file should I share?
 
 Use native Home Assistant diagnostics for public GitHub issues unless a maintainer asks
 for another file.
@@ -66,16 +66,16 @@ for another file.
 The `humidity_intelligence.dump_diagnostics` service is a fuller local debug export and
 may contain more local context. Review it carefully before sharing.
 
-## HACS still shows an old version. Is the release broken?
+## HACS still shows an old version. What should I check?
 
-Not necessarily. HACS and Home Assistant update state can be stale even when the GitHub
-release exists. Refresh HACS repository information, update or re-download through
-HACS, restart Home Assistant, and then check the installed version again.
+HACS and Home Assistant update state can be stale even when the GitHub release exists.
+Refresh HACS repository information, update or re-download through HACS, restart Home
+Assistant, and then check the installed version again.
 
 ## Can I use private entity names in an issue?
 
-You can, but public GitHub issues are public. If entity names reveal private rooms,
-people, addresses, devices, or routines, sanitize them first.
+Public GitHub issues are public. If entity names reveal private rooms, people,
+addresses, devices, or routines, sanitize them first.
 
 Use examples like:
 
@@ -85,7 +85,7 @@ switch.example_fan
 binary_sensor.example_gate
 ```
 
-## Do community comments or reactions approve a feature?
+## How do community comments or reactions affect features?
 
-No. Comments and reactions are useful interest signals, not approval. Maintainer review
-and the proposal/release process decide what gets implemented.
+Comments and reactions are useful interest signals. Maintainer review and the
+proposal/release process decide what gets implemented.

@@ -4,8 +4,8 @@ This walkthrough is for a normal Home Assistant install where Humidity Intellige
 already installed and you are setting it up through the integration UI.
 
 The exact form labels can change between releases. Treat this page as the practical
-manual, not the config-flow source of truth. If this page and the current README or
-integration UI disagree, trust the current release and open a documentation issue.
+manual, while the current README and integration UI carry the release-specific setup
+truth. A documentation issue helps bring the manual back into sync when wording drifts.
 
 ## Before You Start
 
@@ -18,7 +18,7 @@ Have these ready:
 - optional fan, purifier, humidifier, ventilation, or alert-light outputs
 - a rough idea of which rooms belong to each level or zone
 
-Use stable, readable room labels. The labels are not just decoration; they help the
+Use stable, readable room labels. The labels are part of the explanation layer; they help the
 reason panel, diagnostics, and generated dashboards stay understandable.
 
 ## The Setup Shape
@@ -36,15 +36,15 @@ Humidity Intelligence setup is deliberately staged:
 9. dashboard and post-configuration workflow
 
 Essentials stay visible first. Expert controls sit in advanced sections so a normal
-setup does not become a wall of tuning fields.
+setup stays approachable.
 
 ## Frontend Dependencies
 
 This step helps you understand which optional Lovelace cards Home Assistant can see.
 
-Optional frontend cards can improve presentation, but they must not block the backend
-control engine. If Home Assistant cannot inspect Lovelace resources, treat that as a UI
-support signal, not as proof that runtime control is broken.
+Optional frontend cards can improve presentation, while the backend control engine
+continues to use its own runtime truth. When Home Assistant exposes limited Lovelace
+resource information, treat that as a UI support signal first.
 
 ## Global Gates
 
@@ -84,14 +84,14 @@ source explanation.
 
 ## Temperature Slope
 
-Temperature slope helps HI understand direction, not just a static reading.
+Temperature slope helps HI understand direction alongside the current reading.
 
 Most users should let HI calculate slope from configured temperature sensors. Use
 provided slope sensors only when those entities are already stable and trusted in Home
 Assistant.
 
-The optional temperature chip row is a display choice. It should show backend comfort
-and slope truth; it should not invent thresholds in the dashboard.
+The optional temperature chip row is a display choice. It shows backend comfort and
+slope truth from HI rather than dashboard-side threshold guesses.
 
 ## Zones
 
@@ -115,8 +115,8 @@ mould-risk, or humidity danger.
 Enable humidifier lanes only where you have real humidifier hardware.
 
 Humidifier behavior is independent from the selected ventilation lane. That separation
-is intentional. Ventilation and humidification should not fight each other through
-hidden dashboard logic.
+is intentional and keeps ventilation and humidification from competing through hidden
+dashboard logic.
 
 ## Air Quality
 
@@ -131,12 +131,12 @@ priority issue is active, normal AQ response may wait.
 
 ## Alerts
 
-Alerts are not free-form automation triggers. Humidity, mould, condensation, and
-carbon-monoxide behavior is derived from HI telemetry and risk logic.
+Alerts are derived from HI telemetry and risk logic. Humidity, mould, condensation,
+and carbon-monoxide behavior stays tied to that explainable model.
 
 Where an alert can be resolved to a room and zone, HI can use the configured zone boost
-path. If the source cannot be mapped safely, HI should explain the degraded state rather
-than boosting blindly.
+path. When the source mapping is incomplete, HI can explain the degraded state and keep
+control on a safe path.
 
 ## After Setup
 

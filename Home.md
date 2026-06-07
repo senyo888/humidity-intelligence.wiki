@@ -48,7 +48,7 @@ the repository when behavior matters.
   How HI chooses one explainable lane per cycle.
 
 - [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
-  What AQ support can and cannot do, including carbon-monoxide safety boundaries.
+  How AQ support fits into HI, including carbon-monoxide safety responsibilities.
 
 - [Troubleshooting Generated UI](Troubleshooting-Generated-UI)
   What to check when generated cards, chips, or exports look wrong.
@@ -58,12 +58,12 @@ the repository when behavior matters.
 
 ## Source Of Truth
 
-This Wiki explains Humidity Intelligence. It does not define Humidity Intelligence.
+This Wiki explains Humidity Intelligence in practical user language.
 
 Runtime behavior, entity semantics, generated dashboard logic, diagnostics, services,
-release state, and migration requirements are owned by the repository source,
+release state, and migration requirements live in the repository source,
 `DESIGN_BRIEF.md`, `README.md`, `docs/`, `manifest.json`, `hacs.json`, and release
 notes.
 
-If this Wiki ever disagrees with the repository source, trust the repository and open a
-documentation issue so the manual can be corrected.
+When the manual and repository source need alignment, the repository source carries the
+current truth and a documentation issue helps bring the manual back into sync.

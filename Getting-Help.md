@@ -1,9 +1,8 @@
 # Getting Help
 
 Most Humidity Intelligence support is easier when the issue starts with the right
-context. You do not need to write a perfect report. You only need to show what changed,
-what Home Assistant is seeing, and what Humidity Intelligence is saying about its own
-state.
+context. A useful report simply shows what changed, what Home Assistant is seeing, and
+what Humidity Intelligence is saying about its own state.
 
 ## Best First Step
 
@@ -18,8 +17,8 @@ Pick the template that best matches the problem:
 - feature request
 - UI gallery submission
 
-If you are not sure, use configuration help or bug report. The maintainer can reroute
-it after triage.
+If you are choosing between templates, configuration help or bug report is a good
+starting point. The maintainer can reroute it after triage.
 
 ## What To Include
 
@@ -33,11 +32,11 @@ Include these whenever practical:
 - what you expected to happen
 - what actually happened
 - whether this started after an update, reinstall, restart, or config change
-- screenshots only if they do not expose private data
+- screenshots with private data removed
 - downloaded Home Assistant diagnostics when available
 
-Do not paste secrets, access tokens, internal URLs, addresses, device IDs, or private
-telemetry into a public issue.
+Keep secrets, access tokens, internal URLs, addresses, device IDs, and private
+telemetry out of public issue text.
 
 ## Diagnostics Help The Most
 
@@ -79,18 +78,17 @@ switch.example_fan
 binary_sensor.example_gate
 ```
 
-## What Not To Do
+## Keep The Issue Focused
 
-Avoid:
+The most helpful reports keep the evidence clean:
 
-- posting raw secrets or tokens
-- posting full private dashboards with personal entity names
-- assuming a generated dashboard issue is a runtime control bug
-- assuming a HACS update visibility issue means the release is missing
-- opening several duplicate issues for the same symptom
+- sanitize secrets, tokens, and private dashboard details
+- separate generated dashboard symptoms from runtime-control symptoms
+- separate HACS update visibility from release availability
+- keep one symptom in one issue where practical
 
 ## Maintainer Triage
 
 Issue labels, priority, and next steps are manual maintainer decisions. Community
-comments and reactions are useful interest signals, but they are not approval,
-implementation authority, or release scheduling.
+comments and reactions are useful interest signals; maintainer review and the release
+process carry approval and scheduling authority.

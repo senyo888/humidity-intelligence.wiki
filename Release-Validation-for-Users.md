@@ -2,8 +2,9 @@
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 
-It is not the maintainer release process. Release authority stays with the repository
-release governance, version metadata, validation gates, and maintainer approval.
+The maintainer release process stays in the repository release governance, version
+metadata, validation gates, and maintainer approval. This page gives users a safe
+post-update checklist.
 
 ## After Updating
 
@@ -40,8 +41,8 @@ details:
 4. clear browser/app cache if stale UI remains
 5. check that chips and reason text reflect backend truth
 
-Generated dashboards should not invent backend state. If the dashboard looks more
-confident than the runtime state, report it.
+Generated dashboards stay useful when they mirror backend state. If the dashboard looks
+more confident than the runtime state, report it.
 
 ## Runtime Sanity
 
@@ -54,9 +55,9 @@ Check the normal surfaces you already trust:
 - unavailable configured entities
 - diagnostics warnings
 
-You do not need to force a safety or emergency scenario to validate an update. For
-normal user validation, avoid creating risky real-world conditions just to test the
-integration.
+Normal user validation works through ordinary runtime surfaces. Keep safety and
+emergency scenarios real-world safe; diagnostics and reason text are the right support
+path for concerns.
 
 ## Diagnostics
 
@@ -81,20 +82,20 @@ Advanced maintainers may use HI's package-local snapshot support where available
 Remember:
 
 - it is local to the HI package
-- it is not a Home Assistant backup
-- it does not intercept HACS updates
-- it does not automatically restore code
-- it does not replace normal Home Assistant backup practice
+- it supports package-level validation and rollback preparation
+- Home Assistant backups remain the right tool for whole-instance protection
+- HACS continues to own HACS-managed updates
+- restore work remains an explicit maintainer action
 
 ## When To Open An Issue
 
 Open an issue if:
 
-- the integration does not load after restart
+- the integration fails to load after restart
 - expected HI entities are missing
 - generated cards contain unresolved placeholders
 - the dashboard contradicts backend reason text
 - HACS/Home Assistant version state stays inconsistent after refresh/restart
-- diagnostics show unavailable configured entities you cannot explain
+- diagnostics show unavailable configured entities that need explanation
 
 Include the native diagnostics file whenever practical.

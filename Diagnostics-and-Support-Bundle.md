@@ -64,9 +64,9 @@ asks for something else.
 
 The `humidity_intelligence.dump_diagnostics` service is a deeper local maintainer/debug
 export. It can contain more local context than the native Home Assistant diagnostics
-download, so do not upload it publicly without reviewing it carefully.
+download, so review it carefully before sharing it publicly.
 
-## If Diagnostics Are Not Available
+## If Diagnostics Are Currently Unavailable
 
 Open the issue anyway and include:
 
@@ -78,5 +78,5 @@ Open the issue anyway and include:
 - what you already tried
 - sanitized logs or screenshots if helpful
 
-Diagnostics help, but a missing diagnostics file should not stop you from reporting a
-real issue.
+Diagnostics help. A clear issue report is still useful while diagnostics are being
+sorted out.

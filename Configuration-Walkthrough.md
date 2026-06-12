@@ -23,6 +23,14 @@ Have these ready:
 Use stable, readable room labels. The labels are part of the explanation layer; they help the
 reason panel, diagnostics, and generated dashboards stay understandable.
 
+## Finding the Integration
+
+Open **Settings -> Devices & services -> Humidity Intelligence**.
+
+<img src="assets/configuration/ha-integration-entry-overview-v207-beta.png" width="760" alt="Humidity Intelligence integration overview">
+
+Use the integration entry to open the options workflow.
+
 ## The Setup Shape
 
 Humidity Intelligence setup is deliberately staged:
@@ -40,6 +48,8 @@ Humidity Intelligence setup is deliberately staged:
 Essentials stay visible first. Expert controls sit in advanced sections so a normal
 setup stays approachable.
 
+<img src="assets/configuration/options-menu-configuration-workflow.png" width="560" alt="Humidity Intelligence options menu">
+
 ## Frontend Dependencies
 
 This step helps you understand which optional Lovelace cards Home Assistant can see.
@@ -47,6 +57,9 @@ This step helps you understand which optional Lovelace cards Home Assistant can 
 Optional frontend cards can improve presentation, while the backend control engine
 continues to use its own runtime truth. When Home Assistant exposes limited Lovelace
 resource information, treat that as a UI support signal first.
+
+If frontend dependency detection is incomplete, continue setup and use generated dashboard
+troubleshooting later. Optional cards must not block the backend control engine.
 
 ## Global Gates
 
@@ -66,6 +79,13 @@ control window or target profile.
 Important: gates are visible runtime truth. If a gate blocks control, the reason panel
 and generated dashboard should say so.
 
+<img src="assets/configuration/options-global-gates-essential.png" width="760" alt="Global gates essential options">
+
+Advanced global-gate controls include the control-loop interval, startup UI mapping
+refresh, generated-card output detail visibility, and custom humidity target bands.
+
+<img src="assets/configuration/options-global-gates-advanced.png" width="760" alt="Global gates advanced tuning options">
+
 ## Telemetry Inputs
 
 Telemetry is where HI learns what the home is doing.
@@ -84,6 +104,27 @@ Assign every sensor to a level and room, even if you mostly care about whole-hou
 averages. That gives HI better context for diagnostics, generated cards, and alert
 source explanation.
 
+<img src="assets/configuration/setup-telemetry-inputs-empty.png" width="560" alt="Telemetry inputs before sensors are added">
+
+When adding a telemetry sensor, choose the Home Assistant entity, sensor type, level, and
+room label deliberately. Use labels that will still make sense in support reports and
+generated dashboards.
+
+<img src="assets/configuration/setup-add-telemetry-sensor.png" width="560" alt="Add telemetry sensor form">
+
+## Thresholds and Comfort
+
+Review comfort mode before tuning individual thresholds. Seasonal mode is the normal
+starting point.
+
+<img src="assets/configuration/options-thresholds-comfort-essential.png" width="760" alt="Thresholds and comfort essential options">
+
+Advanced threshold controls are for deliberate tuning after observing real behavior.
+Custom comfort values and deterministic zone thresholds should stay explainable and
+profile-relative.
+
+<img src="assets/configuration/options-thresholds-comfort-advanced.png" width="760" alt="Thresholds and comfort advanced tuning options">
+
 ## Temperature Slope
 
 Temperature slope helps HI understand direction alongside the current reading.
@@ -94,6 +135,11 @@ Assistant.
 
 The optional temperature chip row is a display choice. It shows backend comfort and
 slope truth from HI rather than dashboard-side threshold guesses.
+
+Advanced temperature-slope options let you decide whether HI calculates slope or uses
+provided slope sensors. Source selection should use stable temperature entities only.
+
+<img src="assets/configuration/options-temperature-slope-advanced.png" width="760" alt="Temperature slope advanced options">
 
 ## Zones
 
@@ -112,6 +158,14 @@ Boost should normally be stronger than the normal zone stage. Normal correction 
 routine imbalance. Boost is for higher-priority escalation such as condensation,
 mould-risk, or humidity danger.
 
+<img src="assets/configuration/options-zone-essential.png" width="760" alt="Zone essential options">
+
+Advanced zone controls include normal and boost fan levels plus the Current Air Control
+label used by generated cards. These labels are display truth only; they do not create
+new lane decisions.
+
+<img src="assets/configuration/options-zone-advanced.png" width="760" alt="Zone advanced tuning options">
+
 ## Humidifiers
 
 Enable humidifier lanes only where you have real humidifier hardware.
@@ -119,6 +173,13 @@ Enable humidifier lanes only where you have real humidifier hardware.
 Humidifier behavior is independent from the selected ventilation lane. That separation
 is intentional and keeps ventilation and humidification from competing through hidden
 dashboard logic.
+
+<img src="assets/configuration/options-humidifier-lane-essential.png" width="760" alt="Humidifier lane essential options">
+
+Advanced humidifier controls include lane removal and target-band adjustment. Use them
+only when the humidifier should intentionally offset the active comfort band.
+
+<img src="assets/configuration/options-humidifier-lane-advanced.png" width="760" alt="Humidifier lane advanced tuning options">
 
 ## Air Quality
 
@@ -131,6 +192,13 @@ provide.
 AQ is below emergency and moisture-risk lanes in the priority order. If a higher
 priority issue is active, normal AQ response may wait.
 
+<img src="assets/configuration/options-air-quality-lane-essential.png" width="760" alt="Air quality lane essential options">
+
+Advanced AQ controls include lane removal, run duration, fan level, and trigger thresholds.
+Keep AQ thresholds aligned with the sensor semantics you actually trust in Home Assistant.
+
+<img src="assets/configuration/options-air-quality-lane-advanced.png" width="760" alt="Air quality lane advanced tuning options">
+
 ## Alerts
 
 Alerts are derived from HI telemetry and risk logic. Humidity, mould, condensation,
@@ -139,6 +207,16 @@ and carbon-monoxide behavior stays tied to that explainable model.
 Where an alert can be resolved to a room and zone, HI can use the configured zone boost
 path. When the source mapping is incomplete, HI can explain the degraded state and keep
 control on a safe path.
+
+Visual indicator rules can map internal HI alert sources to optional target lights.
+They are a notification surface, not a second control engine.
+
+<img src="assets/configuration/options-visual-indicator-rule-essential.png" width="760" alt="Visual indicator rule essential options">
+
+Advanced visual-indicator controls include thresholds, power entity selection, flash mode,
+and flash duration.
+
+<img src="assets/configuration/options-visual-indicator-rule-advanced.png" width="760" alt="Visual indicator rule advanced tuning options">
 
 ## After Setup
 

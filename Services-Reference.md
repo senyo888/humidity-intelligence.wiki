@@ -190,4 +190,4 @@ Use `dump_diagnostics` first when you want a troubleshooting snapshot before cle
 
 ---
 
-**Next:** [HACS and Updates](HACS-and-Updates)
+**Previous:** [UI Gallery](UI-Gallery) | **Next:** [HACS and Updates](HACS-and-Updates)

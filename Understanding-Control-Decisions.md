@@ -116,4 +116,4 @@ repository source and design brief.
 
 ---
 
-**Next:** [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
+**Previous:** [Configuration Walkthrough](Configuration-Walkthrough) | **Next:** [Air Quality and CO Safety](Air-Quality-and-CO-Safety)

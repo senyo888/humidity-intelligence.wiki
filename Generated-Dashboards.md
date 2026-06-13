@@ -100,4 +100,4 @@ dashboards out of public issue text.
 
 ---
 
-**Next:** [Services Reference](Services-Reference)
+**Previous:** [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) | **Next:** [UI Gallery](UI-Gallery)

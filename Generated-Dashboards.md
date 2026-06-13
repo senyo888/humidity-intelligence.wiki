@@ -40,6 +40,10 @@ Refresh or export generated dashboards after changes such as:
 The README, [Services Reference](Services-Reference), and repository service schema are
 the practical path for the exact dashboard services available in the current release.
 
+For visual examples, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
+documentation; canonical YAML and contribution review remain in the repository
+`ui-gallery/` directory.
+
 ## Optional Frontend Cards
 
 Optional frontend cards can improve presentation, while the core Humidity Intelligence

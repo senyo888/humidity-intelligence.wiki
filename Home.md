@@ -35,6 +35,9 @@ the repository when behavior matters.
 - [Generated Dashboards](Generated-Dashboards)  
   How generated cards, dashboard exports, and optional frontend cards fit together.
 
+- [UI Gallery](UI-Gallery)
+  Browse reusable mobile, tablet, and legacy-compatible Humidity Intelligence card examples.
+
 - [Services Reference](Services-Reference)
   Compact service guidance for dashboard exports, diagnostics, validation, runtime pause/resume, visual alert tests, and local HI snapshots.
 
@@ -67,8 +70,8 @@ This Wiki explains Humidity Intelligence in practical user language.
 
 Runtime behavior, entity semantics, generated dashboard logic, diagnostics, services,
 release state, and migration requirements live in the repository source,
-`DESIGN_BRIEF.md`, `README.md`, `docs/`, `manifest.json`, `hacs.json`, and release
-notes.
+`DESIGN_BRIEF.md`, `README.md`, `docs/`, `ui-gallery/`, `manifest.json`,
+`hacs.json`, and release notes.
 
 When the manual and repository source need alignment, the repository source carries the
 current truth and a documentation issue helps bring the manual back into sync.

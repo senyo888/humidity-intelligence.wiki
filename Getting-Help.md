@@ -97,4 +97,6 @@ process carry approval and scheduling authority.
 
 ---
 
-**Previous:** [Home](Home) | **Next:** [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)
+| Previous | Next |
+| :-- | --: |
+| [Home](Home) | [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) |

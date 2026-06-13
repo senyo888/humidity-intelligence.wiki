@@ -94,4 +94,6 @@ proposal/release process decide what gets implemented.
 
 ---
 
-**Previous:** [HACS and Updates](HACS-and-Updates) | **Next:** [Configuration Walkthrough](Configuration-Walkthrough)
+| Previous | Next |
+| :-- | --: |
+| [HACS and Updates](HACS-and-Updates) | [Configuration Walkthrough](Configuration-Walkthrough) |

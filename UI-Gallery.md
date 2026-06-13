@@ -70,4 +70,6 @@ addresses, device IDs, tokens, internal URLs, and personal data.
 
 ---
 
-**Previous:** [Generated Dashboards](Generated-Dashboards) | **Next:** [Services Reference](Services-Reference)
+| Previous | Next |
+| :-- | --: |
+| [Generated Dashboards](Generated-Dashboards) | [Services Reference](Services-Reference) |

@@ -87,4 +87,6 @@ sorted out.
 
 ---
 
-**Previous:** [Getting Help](Getting-Help) | **Next:** [Generated Dashboards](Generated-Dashboards)
+| Previous | Next |
+| :-- | --: |
+| [Getting Help](Getting-Help) | [Generated Dashboards](Generated-Dashboards) |

@@ -104,4 +104,6 @@ Include the native diagnostics file whenever practical.
 
 ---
 
-**Previous:** [Troubleshooting Generated UI](Troubleshooting-Generated-UI) | **Next:** [Home](Home)
+| Previous | Next |
+| :-- | --: |
+| [Troubleshooting Generated UI](Troubleshooting-Generated-UI) | [Home](Home) |

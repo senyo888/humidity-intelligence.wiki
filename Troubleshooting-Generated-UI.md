@@ -118,4 +118,6 @@ device IDs, tokens, and personal telemetry stay private.
 
 ---
 
-**Previous:** [Air Quality and CO Safety](Air-Quality-and-CO-Safety) | **Next:** [Release Validation for Users](Release-Validation-for-Users)
+| Previous | Next |
+| :-- | --: |
+| [Air Quality and CO Safety](Air-Quality-and-CO-Safety) | [Release Validation for Users](Release-Validation-for-Users) |

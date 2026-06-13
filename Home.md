@@ -78,4 +78,6 @@ current truth and a documentation issue helps bring the manual back into sync.
 
 ---
 
-**Previous:** [Release Validation for Users](Release-Validation-for-Users) | **Next:** [Getting Help](Getting-Help)
+| Previous | Next |
+| :-- | --: |
+| [Release Validation for Users](Release-Validation-for-Users) | [Getting Help](Getting-Help) |

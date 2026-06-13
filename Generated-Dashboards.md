@@ -100,4 +100,6 @@ dashboards out of public issue text.
 
 ---
 
-**Previous:** [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) | **Next:** [UI Gallery](UI-Gallery)
+| Previous | Next |
+| :-- | --: |
+| [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) | [UI Gallery](UI-Gallery) |

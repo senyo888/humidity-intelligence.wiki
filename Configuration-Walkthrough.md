@@ -234,4 +234,6 @@ For support reports, see [Getting Help](Getting-Help).
 
 ---
 
-**Previous:** [FAQ](FAQ) | **Next:** [Understanding Control Decisions](Understanding-Control-Decisions)
+| Previous | Next |
+| :-- | --: |
+| [FAQ](FAQ) | [Understanding Control Decisions](Understanding-Control-Decisions) |

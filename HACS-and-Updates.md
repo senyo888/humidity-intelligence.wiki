@@ -66,4 +66,6 @@ release/package truth. This Wiki explains the support path.
 
 ---
 
-**Previous:** [Services Reference](Services-Reference) | **Next:** [FAQ](FAQ)
+| Previous | Next |
+| :-- | --: |
+| [Services Reference](Services-Reference) | [FAQ](FAQ) |

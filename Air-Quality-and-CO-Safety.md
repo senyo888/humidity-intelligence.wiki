@@ -112,4 +112,6 @@ telemetry out of public issue text.
 
 ---
 
-**Previous:** [Understanding Control Decisions](Understanding-Control-Decisions) | **Next:** [Troubleshooting Generated UI](Troubleshooting-Generated-UI)
+| Previous | Next |
+| :-- | --: |
+| [Understanding Control Decisions](Understanding-Control-Decisions) | [Troubleshooting Generated UI](Troubleshooting-Generated-UI) |

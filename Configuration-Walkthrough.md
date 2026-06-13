@@ -39,7 +39,7 @@ Humidity Intelligence setup is deliberately staged:
 2. global gates
 3. telemetry inputs
 4. temperature slope
-5. zones
+5. zones, starting with optional level display labels
 6. humidifiers
 7. air quality
 8. alerts
@@ -144,6 +144,25 @@ provided slope sensors. Source selection should use stable temperature entities 
 ## Zones
 
 Zones connect environmental problems to output behavior.
+
+Before editing Zone 1 or Zone 2, the Zones step includes **Level display labels**.
+Use this section only when you want friendlier names for the two level choices shown in
+configuration, support output, and generated dashboard text.
+
+These labels are display-only:
+
+- Level 1 display label writes to `level_labels.level1`
+- Level 2 display label writes to `level_labels.level2`
+- empty labels fall back to `Level 1` and `Level 2`
+- labels do not rename entities, helpers, levels, zones, outputs, or runtime lanes
+- labels do not change lane priority, zone ownership, output mapping, services, or
+  backend control semantics
+
+Set labels before configuring individual zones so the Zone 1 / Zone 2 forms, trigger
+labels, generated cards, diagnostics, and support text use the same wording. The
+stored keys remain global even though the editor lives in the Zones workflow.
+After setup, open **Options -> Zones -> Level display labels** to edit the same
+display-only labels before changing Zone 1 or Zone 2.
 
 A useful zone has:
 

@@ -83,16 +83,17 @@ Treating them separately keeps the reason panel clearer.
 
 ## Carbon Monoxide Safety
 
-Carbon-monoxide safety deserves primary, certified protection.
-
-HI can reflect configured carbon-monoxide telemetry and can use configured CO readings
-in its emergency behavior where supported by the current release. Certified CO alarms
-remain the primary detection hardware.
-
-Use certified carbon-monoxide alarms as the primary carbon-monoxide detection and
-alerting system. Install and maintain them according to local regulations,
-manufacturer guidance, and building or fire-safety requirements. If a CO alarm sounds
-or CO exposure is suspected, follow local emergency guidance.
+> [!WARNING]
+> Carbon-monoxide safety deserves primary, certified protection.
+>
+> HI can reflect configured carbon-monoxide telemetry and can use configured CO
+> readings in its emergency behavior where supported by the current release.
+> Certified CO alarms remain the primary detection hardware.
+>
+> Use certified carbon-monoxide alarms as the primary carbon-monoxide detection and
+> alerting system. Install and maintain them according to local regulations,
+> manufacturer guidance, and building or fire-safety requirements. If a CO alarm
+> sounds or CO exposure is suspected, follow local emergency guidance.
 
 ## Support Checklist
 
@@ -114,4 +115,4 @@ telemetry out of public issue text.
 
 | Previous | Next |
 | :-- | --: |
-| [Understanding Control Decisions](Understanding-Control-Decisions) | [Troubleshooting Generated UI](Troubleshooting-Generated-UI) |
+| [Why Environmental Stability Matters](Why-Environmental-Stability-Matters) | [Troubleshooting Generated UI](Troubleshooting-Generated-UI) |

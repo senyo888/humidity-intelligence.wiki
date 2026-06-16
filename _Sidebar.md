@@ -13,6 +13,7 @@
 
 - [Configuration Walkthrough](Configuration-Walkthrough)
 - [Understanding Control Decisions](Understanding-Control-Decisions)
+- [Why Environmental Stability Matters](Why-Environmental-Stability-Matters)
 - [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
 - [Troubleshooting Generated UI](Troubleshooting-Generated-UI)
 - [Release Validation for Users](Release-Validation-for-Users)

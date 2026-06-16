@@ -15,6 +15,7 @@ Use this manual when you want to:
 - download diagnostics
 - walk through configuration
 - understand why a control decision happened
+- understand why environmental stability matters
 - understand generated dashboards
 - handle air-quality and carbon-monoxide safety boundaries
 - troubleshoot HACS update visibility
@@ -54,6 +55,10 @@ the repository when behavior matters.
 
 - [Understanding Control Decisions](Understanding-Control-Decisions)
   How HI chooses one explainable lane per cycle.
+
+- [Why Environmental Stability Matters](Why-Environmental-Stability-Matters)
+  Why humidity, condensation, dry air, sleep comfort, and property protection
+  matter in a real home.
 
 - [Air Quality and CO Safety](Air-Quality-and-CO-Safety)
   How AQ support fits into HI, including carbon-monoxide safety responsibilities.

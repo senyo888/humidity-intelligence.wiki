@@ -118,4 +118,4 @@ repository source and design brief.
 
 | Previous | Next |
 | :-- | --: |
-| [Configuration Walkthrough](Configuration-Walkthrough) | [Air Quality and CO Safety](Air-Quality-and-CO-Safety) |
+| [Configuration Walkthrough](Configuration-Walkthrough) | [Why Environmental Stability Matters](Why-Environmental-Stability-Matters) |

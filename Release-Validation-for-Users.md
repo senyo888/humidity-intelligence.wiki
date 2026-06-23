@@ -46,6 +46,21 @@ details:
 Generated dashboards stay useful when they mirror backend state. If the dashboard looks
 more confident than the runtime state, report it.
 
+## Level Display Labels
+
+If you use custom household level names, review **Options -> Zones -> Level display
+labels** after updating.
+
+These labels are display-only:
+
+- they affect configuration text, diagnostics/support summaries, and generated-card
+  labels
+- they fall back to `Level 1` and `Level 2` when left empty
+- they do not rename entities, helpers, zones, outputs, runtime lanes, or entity IDs
+
+If you change the labels and use pasted Manual cards, regenerate the card YAML and
+update the Manual cards so the dashboard text matches the saved configuration.
+
 ## Runtime Sanity
 
 Check the normal surfaces you already trust:

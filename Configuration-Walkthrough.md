@@ -27,7 +27,7 @@ reason panel, diagnostics, and generated dashboards stay understandable.
 
 Open **Settings -> Devices & services -> Humidity Intelligence**.
 
-<img src="assets/configuration/ha-integration-entry-overview-v207-beta.png" width="760" alt="Humidity Intelligence integration overview">
+<img src="assets/configuration/ha-integration-entry-overview-v207.png" width="760" alt="Humidity Intelligence integration overview">
 
 Use the integration entry to open the options workflow.
 
@@ -163,6 +163,10 @@ labels, generated cards, diagnostics, and support text use the same wording. The
 stored keys remain global even though the editor lives in the Zones workflow.
 After setup, open **Options -> Zones -> Level display labels** to edit the same
 display-only labels before changing Zone 1 or Zone 2.
+
+After updating an existing install, review these labels if your household uses custom
+floor or level names. Changing them updates display text after options are saved and
+generated cards are refreshed; it does not change entity IDs or runtime behavior.
 
 A useful zone has:
 

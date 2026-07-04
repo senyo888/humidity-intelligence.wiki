@@ -9,6 +9,11 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
+Current repository metadata is staged as `2.0.8` for promotion review. The latest
+published GitHub release remains separate until the maintainer approves the tag,
+release publication, and branch promotion path. When version state matters, check the
+repository README, `manifest.json`, changelog, and GitHub Releases first.
+
 Use this manual when you want to:
 
 - ask for help
@@ -75,8 +80,7 @@ This Wiki explains Humidity Intelligence in practical user language.
 
 Runtime behavior, entity semantics, generated dashboard logic, diagnostics, services,
 release state, and migration requirements live in the repository source,
-`DESIGN_BRIEF.md`, `README.md`, `docs/`, `ui-gallery/`, `manifest.json`,
-`hacs.json`, and release notes.
+`README.md`, `docs/`, `ui-gallery/`, `manifest.json`, `hacs.json`, and release notes.
 
 When the manual and repository source need alignment, the repository source carries the
 current truth and a documentation issue helps bring the manual back into sync.

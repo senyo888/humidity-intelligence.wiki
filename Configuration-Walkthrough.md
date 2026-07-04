@@ -9,6 +9,10 @@ The exact form labels can change between releases. Treat this page as the practi
 manual, while the current README and integration UI carry the release-specific setup
 truth. A documentation issue helps bring the manual back into sync when wording drifts.
 
+For the v2.0.8 staged metadata line, setup starts with a welcome/setup-strategy page
+before Frontend Dependencies. That page exists to encourage a small, reliable first
+save before deeper Options tuning.
+
 ## Before You Start
 
 Have these ready:
@@ -35,15 +39,16 @@ Use the integration entry to open the options workflow.
 
 Humidity Intelligence setup is deliberately staged:
 
-1. frontend dependency awareness
-2. global gates
-3. telemetry inputs
-4. temperature slope
-5. zones, starting with optional level display labels
-6. humidifiers
-7. air quality
-8. alerts
-9. dashboard and post-configuration workflow
+1. welcome and setup strategy
+2. frontend dependency awareness
+3. global gates
+4. telemetry inputs
+5. temperature slope
+6. zones, starting with optional level display labels
+7. humidifiers
+8. air quality
+9. alerts
+10. dashboard and post-configuration workflow
 
 Essentials stay visible first. Expert controls sit in advanced sections so a normal
 setup stays approachable.
@@ -138,6 +143,9 @@ slope truth from HI rather than dashboard-side threshold guesses.
 
 Advanced temperature-slope options let you decide whether HI calculates slope or uses
 provided slope sensors. Source selection should use stable temperature entities only.
+If an Advanced source list is collapsed and submits empty, v2.0.8 falls back to the
+configured temperature sensors or saved source defaults instead of trapping setup in a
+hidden validation error.
 
 <img src="assets/configuration/options-temperature-slope-advanced.png" width="760" alt="Temperature slope advanced options">
 
@@ -154,9 +162,10 @@ These labels are display-only:
 - Level 1 display label writes to `level_labels.level1`
 - Level 2 display label writes to `level_labels.level2`
 - empty labels fall back to `Level 1` and `Level 2`
-- labels do not rename entities, helpers, levels, zones, outputs, or runtime lanes
-- labels do not change lane priority, zone ownership, output mapping, services, or
-  backend control semantics
+- entity IDs, helpers, levels, zones, outputs, and runtime lanes keep their existing
+  identities
+- lane priority, zone ownership, output mapping, services, and backend control
+  semantics stay backend-owned
 
 Set labels before configuring individual zones so the Zone 1 / Zone 2 forms, trigger
 labels, generated cards, diagnostics, and support text use the same wording. The
@@ -166,7 +175,8 @@ display-only labels before changing Zone 1 or Zone 2.
 
 After updating an existing install, review these labels if your household uses custom
 floor or level names. Changing them updates display text after options are saved and
-generated cards are refreshed; it does not change entity IDs or runtime behavior.
+generated cards are refreshed; entity IDs and runtime behavior keep their existing
+contracts.
 
 A useful zone has:
 

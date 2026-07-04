@@ -8,6 +8,9 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
+For v2.0.8, repository metadata may be staged before GitHub release publication. Users
+should validate the version actually installed in Home Assistant after restart.
+
 ## After Updating
 
 Check:
@@ -46,6 +49,11 @@ details:
 Generated dashboards stay useful when they mirror backend state. If the dashboard looks
 more confident than the runtime state, report it.
 
+For v2.0.8 generated-card changes, expect the default V2 control row to show the
+passive Stability preview badge instead of the old Pause LIVE tile. Refresh or
+re-export generated cards and update pasted Manual-card YAML if the dashboard still
+shows the older surface.
+
 ## Level Display Labels
 
 If you use custom household level names, review **Options -> Zones -> Level display
@@ -56,7 +64,8 @@ These labels are display-only:
 - they affect configuration text, diagnostics/support summaries, and generated-card
   labels
 - they fall back to `Level 1` and `Level 2` when left empty
-- they do not rename entities, helpers, zones, outputs, runtime lanes, or entity IDs
+- entity IDs, helpers, zones, outputs, and runtime lanes keep their existing
+  identities
 
 If you change the labels and use pasted Manual cards, regenerate the card YAML and
 update the Manual cards so the dashboard text matches the saved configuration.

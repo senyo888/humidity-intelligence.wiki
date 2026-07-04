@@ -8,8 +8,7 @@ The Wiki is the public support manual.
 
 Runtime behavior, entity semantics, generated dashboard logic, diagnostics, services,
 release state, and migration requirements are defined by the repository source,
-`DESIGN_BRIEF.md`, `README.md`, `docs/`, `manifest.json`, `hacs.json`, and release
-notes.
+`README.md`, `docs/`, `manifest.json`, `hacs.json`, and release notes.
 
 ## How does Humidity Intelligence make control decisions?
 

@@ -20,6 +20,10 @@ Latest releases:
 
 [Humidity Intelligence releases](https://github.com/senyo888/humidity-intelligence/releases)
 
+The repository may stage a newer `manifest.json` version before a GitHub release is
+published. HACS users should treat GitHub Releases and the installed Home Assistant
+version as the user-facing publication evidence.
+
 ## If HACS Still Shows An Older Version
 
 Try this sequence:

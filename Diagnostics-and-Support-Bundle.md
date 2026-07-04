@@ -59,6 +59,14 @@ Entity IDs may still be included because they are often needed to debug mappings
 unavailable entities. If your entity names contain private information, sanitize them
 before posting publicly or say that you need a private-safe path.
 
+For v2.0.8 support exports, local diagnostics/service outputs favor sanitized
+structure, counts, statuses, summaries, and redaction over raw entity maps, state
+dumps, room names, or Lovelace resource URLs. `self_check` and release-validation
+reports may still include configured/generated entity IDs needed to debug missing
+mappings, so treat those exports as local/private until reviewed or sanitized. Native
+Home Assistant diagnostics and service exports still need a quick privacy review
+before public sharing.
+
 ## Native Diagnostics vs Local Export
 
 Use native Home Assistant diagnostics for public GitHub support unless a maintainer

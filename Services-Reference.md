@@ -24,6 +24,8 @@ Notes:
   that service's behavior.
 - File outputs are written into the Home Assistant config folder.
 - Native Home Assistant diagnostics are the preferred public GitHub support attachment.
+- Default generated V2 dashboards are status/read-only surfaces where appropriate.
+  Runtime-changing actions belong in explicit Home Assistant service/admin workflows.
 
 ## Dashboard And Card Services
 
@@ -94,6 +96,10 @@ Use these when you intentionally want HI to stand down or return to normal opera
 The reason panel and diagnostics are the best places to verify the current runtime
 state.
 
+In v2.0.8, global all-entry `pause_control` / `resume_control` calls with no
+`entry_id` require an admin user context. Supplying `entry_id` keeps the action scoped
+to the selected config entry.
+
 ## Alert Light Test Service
 
 `flash_lights` runs visual alert behavior for testing configured lights.
@@ -133,12 +139,14 @@ data:
   filename: humidity_intelligence_v205_release_check.json
 ```
 
-`v205_release_check` can verify generated-card visibility, cached layout coverage,
-placeholder sanity, card text sanity, configured entity availability, drift-helper
-status, optional frontend dependency status, and local HI snapshot status. With
-`write_test_exports: true`, it writes test card exports to confirm export scope
-behavior. It is a read-only validation support service for runtime outputs and
-configured entities.
+`v205_release_check` keeps its historical service name while validating the
+v2.0.5-v2.0.8 beta/rc/stable line. It can verify generated-card visibility, cached
+layout coverage, placeholder sanity, card text sanity, configured entity availability,
+drift-helper status, optional frontend dependency status, and local HI snapshot
+status. It writes its validation report. With `write_test_exports: true`, it also
+writes test card exports to confirm export scope behavior. It is runtime/device
+read-only: output service calls, helper changes, dashboard mutation, and Home
+Assistant reloads stay outside this validation service.
 
 ```yaml
 service: humidity_intelligence.dump_diagnostics

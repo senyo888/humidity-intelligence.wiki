@@ -39,6 +39,10 @@ Try:
 4. reload the dashboard
 5. restart Home Assistant if generated entity/card data still looks stale
 
+If a v2.0.8 dashboard still shows the old Pause LIVE tile, you are looking at stale
+generated YAML or dashboard/browser cache. The default V2 control row should now use a
+passive Stability preview badge.
+
 ## Missing Chips Or Rows
 
 Missing optional UI is usually safer than fake UI.

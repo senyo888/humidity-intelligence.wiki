@@ -10,6 +10,11 @@ configured telemetry, mappings, diagnostics, and reason text.
 
 Generated dashboards are designed to reflect backend truth.
 
+For the v2.0.8 staged line, default generated V2 dashboards are intentionally
+status/read-only surfaces where appropriate. Pause/resume and standalone View Cards
+controls are kept out of default runtime card surfaces; explicit Home Assistant
+service/admin workflows remain available.
+
 Dashboard content is grounded in backend and repository truth for:
 
 - entities
@@ -52,6 +57,11 @@ runtime remains backend-owned.
 When a frontend dependency is missing or Home Assistant exposes limited Lovelace
 resource information, start with the dashboard/support path first. The backend control
 engine has its own runtime evidence surfaces.
+
+The default V2 control row uses a passive Stability preview badge instead of the old
+Pause LIVE tile. The badge reads future diagnostics when present, degrades when absent,
+while score calculation, lane selection, sensor creation, and output writes stay with
+the backend/runtime paths.
 
 ## Common Symptoms
 

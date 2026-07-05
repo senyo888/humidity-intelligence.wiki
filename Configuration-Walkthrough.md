@@ -9,9 +9,9 @@ The exact form labels can change between releases. Treat this page as the practi
 manual, while the current README and integration UI carry the release-specific setup
 truth. A documentation issue helps bring the manual back into sync when wording drifts.
 
-For the v2.0.8 staged metadata line, setup starts with a welcome/setup-strategy page
-before Frontend Dependencies. That page exists to encourage a small, reliable first
-save before deeper Options tuning.
+In v2.0.8, setup starts with a welcome page before Frontend Dependencies. That page
+explains the staged setup method so users can save a small, reliable first sensor set
+before deeper Options tuning.
 
 ## Before You Start
 

@@ -9,10 +9,11 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-Current repository metadata is staged as `2.0.8` for promotion review. The latest
-published GitHub release remains separate until the maintainer approves the tag,
-release publication, and branch promotion path. When version state matters, check the
-repository README, `manifest.json`, changelog, and GitHub Releases first.
+Current repository metadata on `main` is `2.0.8`. The GitHub Release and tag remain
+the user-facing publication record, so HACS users should still check the Releases page
+and the version actually installed in Home Assistant before treating an update as
+published. When version state matters, check the repository README, `manifest.json`,
+changelog, and GitHub Releases first.
 
 Use this manual when you want to:
 

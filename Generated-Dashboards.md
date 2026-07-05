@@ -10,10 +10,10 @@ configured telemetry, mappings, diagnostics, and reason text.
 
 Generated dashboards are designed to reflect backend truth.
 
-For the v2.0.8 staged line, default generated V2 dashboards are intentionally
-status/read-only surfaces where appropriate. Pause/resume and standalone View Cards
-controls are kept out of default runtime card surfaces; explicit Home Assistant
-service/admin workflows remain available.
+In v2.0.8, default generated V2 dashboards are intentionally status/read-only surfaces
+where appropriate. Pause/resume and standalone View Cards controls are kept out of
+default runtime card surfaces; explicit Home Assistant service/admin workflows remain
+available.
 
 Dashboard content is grounded in backend and repository truth for:
 

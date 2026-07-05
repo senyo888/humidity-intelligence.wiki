@@ -8,8 +8,9 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
-For v2.0.8, repository metadata may be staged before GitHub release publication. Users
-should validate the version actually installed in Home Assistant after restart.
+For v2.0.8, repository metadata on `main` may move before GitHub Release publication.
+Users should validate the version actually installed in Home Assistant after restart
+and treat GitHub Releases as the user-facing publication record.
 
 ## After Updating
 
@@ -53,6 +54,20 @@ For v2.0.8 generated-card changes, expect the default V2 control row to show the
 passive Stability preview badge instead of the old Pause LIVE tile. Refresh or
 re-export generated cards and update pasted Manual-card YAML if the dashboard still
 shows the older surface.
+
+## Home Assistant 2026.7 Percentage Units
+
+v2.0.8 updates computed humidity, target, drift, and delta sensors to use Home
+Assistant's `UnitOfRatio.PERCENTAGE` unit enumerator on Core `2026.7`, with a legacy
+`%` fallback for older supported Core versions.
+
+This is a compatibility update, not a new entity contract. After restart, the same HI
+humidity, target, drift, and delta entities should keep their existing entity IDs,
+values, lane behavior, diagnostics meaning, and generated-card display behavior.
+
+If a percentage sensor looks wrong after updating, check the installed HI version, Home
+Assistant version, entity availability, and native diagnostics before changing
+configuration.
 
 ## Level Display Labels
 

@@ -24,6 +24,12 @@ The repository may stage a newer `manifest.json` version before a GitHub release
 published. HACS users should treat GitHub Releases and the installed Home Assistant
 version as the user-facing publication evidence.
 
+For v2.0.8, the repository metadata may show Home Assistant Core `2026.7`
+percentage-unit compatibility before the matching GitHub Release is visible. After
+installing and restarting, computed humidity, target, drift, and delta sensors should
+keep the same entity IDs, values, diagnostics meaning, and generated-card display
+behavior.
+
 ## If HACS Still Shows An Older Version
 
 Try this sequence:

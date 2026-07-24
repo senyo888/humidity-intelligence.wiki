@@ -55,9 +55,14 @@ Omit `layout` to export all cached layouts. Supply a layout such as `v2_mobile` 
 default names such as
 `/config/humidity_intelligence/ui/humidity_intelligence_cards_v2_mobile.yaml`.
 Multi-entry installations add an entry-qualified token before the layout so entries
-do not overwrite each other. Follow the latest notification's exact path rather than
-inferring a filename, especially after adding or removing an entry or when using a
-custom basename.
+do not overwrite each other.
+
+`dump_cards` writes the files but does not post a completion path notification. Open
+`/config/humidity_intelligence/ui/` in File Editor after the action. Use `view_cards`
+when you want the exact written path in a persistent notification. First-run and
+relevant options regeneration also post every exact path. After adding or removing an
+entry or using a custom basename, prefer one of those notified paths instead of
+inferring a filename.
 
 After changing options, output-detail visibility, optional card rows, or mappings,
 export fresh YAML and paste it into the relevant Manual card.
@@ -239,6 +244,26 @@ Ownership is deliberately narrow:
 Config-entry removal has a separate exact cleanup path: it removes only the deleted
 entry's default/release-test card exports and registered dashboard. It does not remove
 reports, custom exports, or legacy root files.
+
+### Manually Remove A Retained File
+
+Manual cleanup is appropriate only for an exact legacy or custom file that HI
+intentionally leaves outside purge ownership:
+
+1. generate and validate the replacement in
+   `/config/humidity_intelligence/exports/` or
+   `/config/humidity_intelligence/ui/`
+2. back up and update every file sensor, shell command, script, or support tool that
+   consumes the old path
+3. confirm the old file is no longer being read
+4. use File Editor, Studio Code Server, Samba, or SSH to delete only that exact regular
+   file
+5. refresh the file view and verify the current artifact and dashboard
+
+Do not delete either owned directory, use wildcard deletion, follow a
+symlink/non-regular object, or manually delete registered dashboard YAML. Use HI's
+previewed cleanup or Home Assistant dashboard management for registered dashboards.
+Removing an unused retained file does not itself require a restart.
 
 ---
 

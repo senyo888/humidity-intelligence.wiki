@@ -22,6 +22,39 @@ That keeps a dashboard symptom from being misread as a control-engine failure.
 5. Clear browser or app cache if an old layout still appears.
 6. Download native Home Assistant diagnostics if the issue continues.
 
+## I Ran `dump_cards` But Cannot Find The File
+
+Since v2.0.9, generated card YAML is written under:
+
+```text
+/config/humidity_intelligence/ui/
+```
+
+`dump_cards` does not post a completion path notification. In File Editor, expand
+`humidity_intelligence`, then open `ui`. Refresh the File Editor tree or reopen the
+add-on if it was already open when the export ran.
+
+For a single-entry installation using the default basename, common files include:
+
+```text
+/config/humidity_intelligence/ui/humidity_intelligence_cards_v2_mobile.yaml
+/config/humidity_intelligence/ui/humidity_intelligence_cards_v2_tablet.yaml
+```
+
+Multi-entry installations add an entry-qualified token, and a custom basename changes
+the filename. Use `humidity_intelligence.view_cards` when you want the exact written
+path posted in a persistent notification. First-run and relevant options regeneration
+also post every exact path.
+
+If no new file appears:
+
+1. confirm you used an authenticated admin UI or API session
+2. remember that `refresh_ui` updates the in-memory cache but does not write YAML
+3. check the Home Assistant log for an export error
+4. confirm you are looking under `/config/humidity_intelligence/ui/`, not `/config`
+
+There is no config-root fallback.
+
 ## Old Layout Still Showing
 
 This is usually one of:
@@ -33,9 +66,9 @@ This is usually one of:
 
 Try:
 
-1. run `humidity_intelligence.dump_cards` or the current supported export flow
-2. open the exact `/config/humidity_intelligence/ui/...` path in the latest HI
-   notification
+1. run `humidity_intelligence.dump_cards`, or use `view_cards` if you want an exact
+   path notification
+2. open the new file under `/config/humidity_intelligence/ui/`
 3. paste the refreshed YAML into the relevant Manual card
 4. reload the dashboard
 5. after package replacement, fully restart Home Assistant if updated Python/service
@@ -46,6 +79,26 @@ The v2.0.9 migration does not dual-write, move, copy, symlink, or automatically 
 legacy config-root YAML. Those files are no longer refreshed by HI but remain readable
 by external consumers. Verify the fresh owned-directory export first, update the
 consumer path, then explicitly disable the stale root-path consumer.
+
+## Manually Remove A Legacy Or Custom File
+
+`purge_files` intentionally retains legacy config-root JSON/YAML, custom card exports,
+custom reports, and release-check reports.
+
+Before deleting one:
+
+1. verify the replacement under `/config/humidity_intelligence/exports/` or
+   `/config/humidity_intelligence/ui/`
+2. back up and update any file sensor, shell command, script, or support-tool consumer
+3. confirm the retained path is no longer being read
+4. delete only that exact regular file using File Editor, Studio Code Server, Samba,
+   or SSH
+5. refresh the file view and verify the current card/report remains available
+
+Do not delete an entire owned directory, use wildcards, follow a symlink/non-regular
+object, or manually delete `/config/dashboards/<url_path>.yaml`. Registered dashboards
+must be removed through HI's previewed cleanup or Home Assistant dashboard management.
+Deleting an otherwise unused retained file does not require a restart.
 
 If a v2.0.8 dashboard still shows the old Pause LIVE tile, you are looking at stale
 generated YAML or dashboard/browser cache. The default V2 control row should now use a

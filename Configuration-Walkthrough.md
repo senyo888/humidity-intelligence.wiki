@@ -60,6 +60,11 @@ When first-run or options regeneration writes card YAML, HI posts the exact
 installations use entry-qualified filenames. Open the notified file rather than
 guessing a name, then copy its full YAML into the relevant Manual card.
 
+If you are upgrading from the older config-root writer, do not reuse a retained file
+such as `/config/humidity_intelligence_cards_v2_mobile.yaml`. HI no longer refreshes
+that root file. Refresh File Editor after export and use only the new notified
+`/config/humidity_intelligence/ui/...` path.
+
 ## Frontend Dependencies
 
 This step helps you understand which optional Lovelace cards Home Assistant can see.

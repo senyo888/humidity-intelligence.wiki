@@ -73,6 +73,19 @@ HACS and Home Assistant update state can be stale even when the GitHub release e
 Refresh HACS repository information, update or re-download through HACS, restart Home
 Assistant, and then check the installed version again.
 
+## Where did `dump_cards` put my YAML?
+
+Since v2.0.9, open `/config/humidity_intelligence/ui/` in File Editor. `dump_cards`
+writes there without posting a completion path notification. Use `view_cards` when
+you want the exact path in a persistent notification.
+
+If you still see `/config/humidity_intelligence_cards_v2_mobile.yaml`, that is a
+retained legacy root file and HI no longer refreshes it. Refresh File Editor and use
+the file under `/config/humidity_intelligence/ui/`.
+
+See [Troubleshooting Generated UI](Troubleshooting-Generated-UI) for multi-entry names,
+missing-file checks, and safe manual cleanup of retained files.
+
 ## Can I use private entity names in an issue?
 
 Public GitHub issues are public. If entity names reveal private rooms, people,

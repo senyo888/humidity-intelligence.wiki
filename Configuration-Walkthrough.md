@@ -55,6 +55,11 @@ setup stays approachable.
 
 <img src="assets/configuration/options-menu-configuration-workflow.png" width="560" alt="Humidity Intelligence options menu">
 
+When first-run or options regeneration writes card YAML, HI posts the exact
+`/config/humidity_intelligence/ui/...` paths in a notification. Multi-entry
+installations use entry-qualified filenames. Open the notified file rather than
+guessing a name, then copy its full YAML into the relevant Manual card.
+
 ## Frontend Dependencies
 
 This step helps you understand which optional Lovelace cards Home Assistant can see.

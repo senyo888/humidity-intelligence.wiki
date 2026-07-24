@@ -22,7 +22,12 @@ Notes:
 - `entry_id` is optional for most services.
 - When `entry_id` is omitted, HI uses all entries or the first valid entry according to
   that service's behavior.
-- File outputs are written into the Home Assistant config folder.
+- Report JSON from `dump_diagnostics`, `self_check`, and `v205_release_check` is
+  written under `/config/humidity_intelligence/exports/`.
+- Generated card YAML from `dump_cards`, `view_cards`, trusted setup/options
+  regeneration, and release-check test exports is written under
+  `/config/humidity_intelligence/ui/`.
+- Registered dashboard YAML remains under `/config/dashboards/<url_path>.yaml`.
 - Native Home Assistant diagnostics are the preferred public GitHub support attachment.
 - Default generated V2 dashboards are status/read-only surfaces where appropriate.
   Runtime-changing actions belong in explicit Home Assistant service/admin workflows.
@@ -31,10 +36,10 @@ Notes:
 
 | Service | Use |
 | --- | --- |
-| `create_dashboard` | Create a Lovelace dashboard from a rendered HI layout. |
-| `view_cards` | Export cards to a file and send a notification with the file path. |
-| `dump_cards` | Export generated card YAML for Manual dashboards. |
-| `refresh_ui` | Rebuild entity mapping and re-render dashboard YAML cards. |
+| `create_dashboard` | Admin-only creation of a Lovelace dashboard from a rendered HI layout. |
+| `view_cards` | Admin-only single-layout export plus an exact file-path notification. |
+| `dump_cards` | Admin-only generated card export for Manual dashboards. |
+| `refresh_ui` | Rebuild entity mapping and the rendered in-memory card cache. |
 
 ### Export Manual Card YAML
 
@@ -46,10 +51,21 @@ data:
 ```
 
 Omit `layout` to export all cached layouts. Supply a layout such as `v2_mobile` or
-`v2_tablet` when you only want one layout.
+`v2_tablet` when you only want one layout. Single-entry installations use unqualified
+default names such as
+`/config/humidity_intelligence/ui/humidity_intelligence_cards_v2_mobile.yaml`.
+Multi-entry installations add an entry-qualified token before the layout so entries
+do not overwrite each other. Follow the latest notification's exact path rather than
+inferring a filename, especially after adding or removing an entry or when using a
+custom basename.
 
 After changing options, output-detail visibility, optional card rows, or mappings,
 export fresh YAML and paste it into the relevant Manual card.
+
+External `dump_cards`, `view_cards`, and `create_dashboard` calls require an
+authenticated admin user context. Contextless background automations/scripts are
+rejected. Trusted first-run/options regeneration uses the integration's internal
+export path and does not route through the public service handler.
 
 ### Create A Dashboard
 
@@ -68,8 +84,10 @@ service: humidity_intelligence.refresh_ui
 data: {}
 ```
 
-`refresh_ui` rebuilds mappings and rendered card output. HI can also run this shortly
-after Home Assistant startup when the startup refresh option is enabled.
+`refresh_ui` rebuilds mappings and the rendered in-memory card cache. HI can also run
+this shortly after Home Assistant startup when the startup refresh option is enabled.
+It does not write YAML; use `dump_cards` or `view_cards` for files, then re-copy
+already-pasted Manual cards.
 
 See [Generated Dashboards](Generated-Dashboards) and
 [Troubleshooting Generated UI](Troubleshooting-Generated-UI).
@@ -96,9 +114,9 @@ Use these when you intentionally want HI to stand down or return to normal opera
 The reason panel and diagnostics are the best places to verify the current runtime
 state.
 
-In v2.0.8, global all-entry `pause_control` / `resume_control` calls with no
-`entry_id` require an admin user context. Supplying `entry_id` keeps the action scoped
-to the selected config entry.
+Every scoped and unscoped `pause_control` / `resume_control` call requires an
+authenticated admin user context. Supplying `entry_id` keeps the action scoped to the
+selected config entry; it does not bypass authorization.
 
 ## Alert Light Test Service
 
@@ -132,6 +150,10 @@ service: humidity_intelligence.self_check
 data: {}
 ```
 
+`self_check` writes its fixed entity-bearing report to
+`/config/humidity_intelligence/exports/humidity_intelligence_self_check.json`.
+Treat it as local/private until reviewed or sanitized.
+
 ```yaml
 service: humidity_intelligence.v205_release_check
 data:
@@ -140,13 +162,15 @@ data:
 ```
 
 `v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.8 beta/rc/stable line. It can verify generated-card visibility, cached
+v2.0.5-v2.0.9 beta/rc/stable line. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
-status. It writes its validation report. With `write_test_exports: true`, it also
-writes test card exports to confirm export scope behavior. It is runtime/device
-read-only: output service calls, helper changes, dashboard mutation, and Home
-Assistant reloads stay outside this validation service.
+status. It writes its validation report under
+`/config/humidity_intelligence/exports/`. With `write_test_exports: true`, it also
+writes scoped and unscoped test card exports under
+`/config/humidity_intelligence/ui/` to confirm export-scope behavior. It is
+runtime/device read-only: output service calls, helper changes, dashboard mutation,
+and Home Assistant reloads stay outside this validation service.
 
 ```yaml
 service: humidity_intelligence.dump_diagnostics
@@ -156,7 +180,13 @@ data:
 
 Use native Home Assistant diagnostics for public GitHub issues first. Use
 `dump_diagnostics` for deeper local maintainer/debug workflows after reviewing the
-export.
+export. Caller-selectable report filenames must use the exact lowercase
+`humidity_intelligence_*.json` pattern and are written under
+`/config/humidity_intelligence/exports/`.
+
+External `self_check`, `v205_release_check`, and `dump_diagnostics` calls require an
+authenticated admin user context. Non-admin, unknown-user, and contextless calls are
+rejected before work begins.
 
 See [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) and
 [Release Validation for Users](Release-Validation-for-Users).
@@ -186,8 +216,9 @@ HACS-managed updates.
 
 ## Cleanup Service
 
-`purge_files` removes generated HI artifacts such as cards, diagnostics, and self-check
-outputs, and attempts dashboard cleanup.
+`purge_files` is an admin-only, exact-owned-artifact cleanup service. It posts a
+blocking preview before deletion and reports partial failures instead of treating
+them as success.
 
 ```yaml
 service: humidity_intelligence.purge_files
@@ -195,6 +226,19 @@ data: {}
 ```
 
 Use `dump_diagnostics` first when you want a troubleshooting snapshot before cleanup.
+
+Ownership is deliberately narrow:
+
+- an `entry_id`-scoped purge may remove that entry's exact default/release-test card
+  exports and registered dashboard, but no reports
+- only an unscoped all-entry purge may additionally remove the exact default
+  diagnostics report and fixed self-check report
+- custom card exports, custom reports, release-check reports, and legacy config-root
+  JSON/YAML remain retained
+
+Config-entry removal has a separate exact cleanup path: it removes only the deleted
+entry's default/release-test card exports and registered dashboard. It does not remove
+reports, custom exports, or legacy root files.
 
 ---
 

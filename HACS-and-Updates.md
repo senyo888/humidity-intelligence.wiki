@@ -42,6 +42,11 @@ Try this sequence:
 6. Restart Home Assistant after the update.
 7. Check the integration version again.
 
+Always perform a full Home Assistant restart after replacing the integration package.
+A config-entry reload alone cannot activate newly installed Python modules or changed
+service schemas; use entry reload only after the updated package code is already
+loaded.
+
 When the GitHub release exists and Home Assistant still offers an older version, stale
 local HACS/Home Assistant update state is the most useful first thing to clear.
 

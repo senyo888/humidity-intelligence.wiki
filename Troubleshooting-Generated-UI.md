@@ -34,10 +34,18 @@ This is usually one of:
 Try:
 
 1. run `humidity_intelligence.dump_cards` or the current supported export flow
-2. open the generated YAML file in Home Assistant's config folder
+2. open the exact `/config/humidity_intelligence/ui/...` path in the latest HI
+   notification
 3. paste the refreshed YAML into the relevant Manual card
 4. reload the dashboard
-5. restart Home Assistant if generated entity/card data still looks stale
+5. after package replacement, fully restart Home Assistant if updated Python/service
+   behavior has not loaded; config-entry reload is suitable only after the updated
+   package code is already active
+
+The v2.0.9 migration does not dual-write, move, copy, symlink, or automatically delete
+legacy config-root YAML. Those files are no longer refreshed by HI but remain readable
+by external consumers. Verify the fresh owned-directory export first, update the
+consumer path, then explicitly disable the stale root-path consumer.
 
 If a v2.0.8 dashboard still shows the old Pause LIVE tile, you are looking at stale
 generated YAML or dashboard/browser cache. The default V2 control row should now use a

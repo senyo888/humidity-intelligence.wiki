@@ -59,13 +59,25 @@ Entity IDs may still be included because they are often needed to debug mappings
 unavailable entities. If your entity names contain private information, sanitize them
 before posting publicly or say that you need a private-safe path.
 
-For v2.0.8 support exports, local diagnostics/service outputs favor sanitized
+For v2.0.9 support exports, local diagnostics/service outputs favor sanitized
 structure, counts, statuses, summaries, and redaction over raw entity maps, state
 dumps, room names, or Lovelace resource URLs. `self_check` and release-validation
 reports may still include configured/generated entity IDs needed to debug missing
 mappings, so treat those exports as local/private until reviewed or sanitized. Native
 Home Assistant diagnostics and service exports still need a quick privacy review
 before public sharing.
+
+`dump_diagnostics`, `self_check`, and `v205_release_check` write JSON under
+`/config/humidity_intelligence/exports/`. The admin-only `self_check` action uses the
+fixed path
+`/config/humidity_intelligence/exports/humidity_intelligence_self_check.json`.
+External report-writer actions require an authenticated admin user context;
+contextless background automations/scripts are rejected.
+
+Legacy config-root report files are retained during the v2.0.9 migration but are no
+longer refreshed by HI. External tools can still read their stale content, so verify
+a fresh owned-directory report before updating a consumer, then explicitly disable
+the old root-path consumer.
 
 ## Native Diagnostics vs Local Export
 

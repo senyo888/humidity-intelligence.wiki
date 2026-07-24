@@ -12,6 +12,11 @@ For v2.0.8, repository metadata on `main` may move before GitHub Release publica
 Users should validate the version actually installed in Home Assistant after restart
 and treat GitHub Releases as the user-facing publication record.
 
+The v2.0.9 beta line changes generated-artifact paths and external writer authority
+without changing stored HI configuration, entity semantics, or deterministic lane
+ordering. Treat the beta package and its migration notes as unpublished until the
+corresponding GitHub Release exists.
+
 ## After Updating
 
 Check:
@@ -35,6 +40,30 @@ If HACS still shows an older version:
 5. check the installed version again
 
 See [HACS and Updates](HACS-and-Updates) for the longer support path.
+
+## V2.0.9 Generated-Artifact Migration
+
+After installing the v2.0.9 package and fully restarting Home Assistant:
+
+1. run the required writer action from an authenticated admin UI or API session
+2. verify fresh JSON under `/config/humidity_intelligence/exports/` or card YAML under
+   `/config/humidity_intelligence/ui/`
+3. back up file-sensor, shell-command, script, or support-tool consumer definitions
+4. update each consumer to the verified owned-directory path
+5. explicitly disable the old config-root consumer
+
+Registered dashboards remain under `/config/dashboards/<url_path>.yaml`.
+Multi-entry card exports use entry-qualified filenames, so follow the newest
+notification rather than inferring a path.
+
+Migration is non-destructive: HI does not dual-write, move, copy, symlink, or
+automatically delete legacy root JSON/YAML. Those files remain readable and may be
+stale.
+
+Rollback restores the complete prior integration package and the backed-up consumer
+paths, followed by another full Home Assistant restart. Owned-directory artifacts are
+retained; rollback does not move them back to the config root or refresh a legacy
+root file.
 
 ## Dashboard Validation
 

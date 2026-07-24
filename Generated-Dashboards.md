@@ -45,6 +45,13 @@ Refresh or export generated dashboards after changes such as:
 The README, [Services Reference](Services-Reference), and repository service schema are
 the practical path for the exact dashboard services available in the current release.
 
+Generated card YAML is owned under `/config/humidity_intelligence/ui/`; registered
+dashboard YAML remains under `/config/dashboards/<url_path>.yaml`. Single-entry card
+exports keep unqualified default names, while multi-entry installations use
+entry-qualified names. Adding or removing entries regenerates the current naming
+shape, but superseded files can remain externally readable until an exact purge.
+Always use the newest notification's exact path rather than inferring a filename.
+
 For visual examples, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
 documentation; canonical YAML and contribution review remain in the repository
 `ui-gallery/` directory.

@@ -67,6 +67,18 @@ mappings, so treat those exports as local/private until reviewed or sanitized. N
 Home Assistant diagnostics and service exports still need a quick privacy review
 before public sharing.
 
+## HI Support Bundle Inspector
+
+For supported files, open the optional
+[HI Support Bundle Inspector](https://senyo888.github.io/humidity-intelligence/inspector/)
+before attaching anything to an issue. The Inspector reads the file in your browser,
+shows a reduced advisory summary and privacy-category warnings, and lets you copy a
+bounded support handoff.
+
+Selected diagnostic content is not uploaded, logged, analyzed remotely, or stored in
+browser storage by the Inspector. It is still a preflight rather than an anonymity
+guarantee: review both the file and the copied handoff before sharing.
+
 `dump_diagnostics`, `self_check`, and `v205_release_check` write JSON under
 `/config/humidity_intelligence/exports/`. The admin-only `self_check` action uses the
 fixed path

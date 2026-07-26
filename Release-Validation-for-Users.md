@@ -12,10 +12,10 @@ For v2.0.8, repository metadata on `main` may move before GitHub Release publica
 Users should validate the version actually installed in Home Assistant after restart
 and treat GitHub Releases as the user-facing publication record.
 
-The v2.0.9 beta line changes generated-artifact paths and external writer authority
+The v2.0.9 package changes generated-artifact paths and external writer authority
 without changing stored HI configuration, entity semantics, or deterministic lane
-ordering. Treat the beta package and its migration notes as unpublished until the
-corresponding GitHub Release exists.
+ordering. The guidance below is ready for the release, but treat v2.0.9 as
+unpublished until the corresponding GitHub Release exists.
 
 ## After Updating
 
@@ -64,6 +64,18 @@ Rollback restores the complete prior integration package and the backed-up consu
 paths, followed by another full Home Assistant restart. Owned-directory artifacts are
 retained; rollback does not move them back to the config root or refresh a legacy
 root file.
+
+## Inspect Before Sharing
+
+The optional
+[HI Support Bundle Inspector](https://senyo888.github.io/humidity-intelligence/inspector/)
+is a browser-local preflight for supported diagnostics and support files. Select the
+file in your browser, review the reduced advisory summary and privacy warnings, then
+copy only the bounded handoff you intend to share.
+
+The Inspector does not replace Home Assistant or Humidity Intelligence runtime
+checks. It helps you inspect a file before sharing; it does not upload the selected
+diagnostic content or store it in browser storage.
 
 ## Dashboard Validation
 

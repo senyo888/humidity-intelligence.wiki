@@ -15,6 +15,10 @@ and the version actually installed in Home Assistant before treating an update a
 published. When version state matters, check the repository README, `manifest.json`,
 changelog, and GitHub Releases first.
 
+The v2.0.9 migration, validation, and Support Bundle Inspector guidance in this Wiki
+is prepared for the next release. Until the matching GitHub Release exists, v2.0.8
+remains the latest published stable package.
+
 Use this manual when you want to:
 
 - ask for help

@@ -49,6 +49,11 @@ Intelligence.
 See [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) for the exact
 download path.
 
+For supported files, use the optional
+[HI Support Bundle Inspector](https://senyo888.github.io/humidity-intelligence/inspector/)
+as a browser-local privacy and support preflight before sharing. It produces a
+bounded advisory handoff; you still choose what to attach or paste.
+
 ## Good Support Pattern
 
 A useful issue usually looks like this:

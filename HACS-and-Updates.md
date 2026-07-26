@@ -30,6 +30,24 @@ installing and restarting, computed humidity, target, drift, and delta sensors s
 keep the same entity IDs, values, diagnostics meaning, and generated-card display
 behavior.
 
+## After The V2.0.9 Update
+
+After HACS offers v2.0.9 and the matching GitHub Release is published:
+
+1. update or re-download the integration through HACS
+2. perform a full Home Assistant restart
+3. refresh or re-export generated cards where relevant
+4. verify new JSON and card YAML under
+   `/config/humidity_intelligence/exports/` and
+   `/config/humidity_intelligence/ui/`
+5. update any file-sensor, script, shell-command, or support-tool consumers that
+   still point at a retained config-root file
+6. run `self_check` or `v205_release_check` and review the fresh output before
+   cleaning up a legacy file
+
+The v2.0.9 user guidance can be reviewed before publication, but HACS availability
+still follows the GitHub Release rather than local repository metadata.
+
 ## If HACS Still Shows An Older Version
 
 Try this sequence:

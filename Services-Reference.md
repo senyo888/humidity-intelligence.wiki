@@ -125,7 +125,10 @@ selected config entry; it does not bypass authorization.
 
 ## Alert Light Test Service
 
-`flash_lights` runs visual alert behavior for testing configured lights.
+`flash_lights` is an admin-only external action for testing configured visual-alert
+lights. Invoke it from an authenticated admin UI or API session. Non-admin,
+unknown-user, and contextless background calls are rejected before light or optional
+power-circuit work begins.
 
 ```yaml
 service: humidity_intelligence.flash_lights
@@ -138,9 +141,10 @@ data:
   flash_count: 8
 ```
 
-Runtime humidity, mould, and condensation visual alert rules use the current release's
-configured repeat behavior. Carbon-monoxide emergency stays the highest-priority safety
-lane.
+Runtime humidity, mould, and condensation visual alert rules use a separate trusted
+internal helper only after the deterministic engine selects the active alert lane.
+The public service does not select, reorder, or override a control lane. Carbon-monoxide
+emergency stays the highest-priority safety lane.
 
 ## Diagnostics And Validation Services
 
@@ -200,8 +204,8 @@ See [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) and
 
 | Service | Use |
 | --- | --- |
-| `create_local_backup` | Create a package-local HI snapshot for advanced validation and rollback preparation. |
-| `list_saved_versions` | List finalized local HI snapshots and invalid snapshot folders. |
+| `create_local_backup` | Admin-only creation of a package-local HI snapshot for advanced validation and rollback preparation. |
+| `list_saved_versions` | Read-only listing of finalized local HI snapshots and invalid snapshot folders. |
 
 ```yaml
 service: humidity_intelligence.create_local_backup
@@ -218,6 +222,11 @@ data: {}
 These snapshots are local to the Humidity Intelligence package. Home Assistant backups
 remain the right tool for whole-instance protection, and HACS continues to own
 HACS-managed updates.
+
+External `create_local_backup` calls require an authenticated admin user context.
+Non-admin, unknown-user, and contextless calls are rejected before snapshot creation
+or retention cleanup begins. `list_saved_versions` remains read-only and does not use
+the mutation-service admin boundary.
 
 ## Cleanup Service
 

@@ -205,7 +205,7 @@ See [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) and
 | Service | Use |
 | --- | --- |
 | `create_local_backup` | Admin-only creation of a package-local HI snapshot for advanced validation and rollback preparation. |
-| `list_saved_versions` | Read-only listing of finalized local HI snapshots and invalid snapshot folders. |
+| `list_saved_versions` | Admin-only read of finalized local HI snapshots and invalid snapshot folders. |
 
 ```yaml
 service: humidity_intelligence.create_local_backup
@@ -223,10 +223,11 @@ These snapshots are local to the Humidity Intelligence package. Home Assistant b
 remain the right tool for whole-instance protection, and HACS continues to own
 HACS-managed updates.
 
-External `create_local_backup` calls require an authenticated admin user context.
-Non-admin, unknown-user, and contextless calls are rejected before snapshot creation
-or retention cleanup begins. `list_saved_versions` remains read-only and does not use
-the mutation-service admin boundary.
+External `create_local_backup` and `list_saved_versions` calls require an authenticated
+admin user context. Non-admin, unknown-user, and contextless calls are rejected before
+snapshot creation, retention cleanup, or inventory disclosure begins.
+`list_saved_versions` remains read-only; its admin boundary protects the snapshot
+inventory exposed through Home Assistant persistent notifications.
 
 ## Cleanup Service
 

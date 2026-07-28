@@ -13,9 +13,9 @@ choosing which generated dashboard style to export or adapt.
 The repository remains the canonical source for dashboard YAML, preview assets,
 contribution rules, generated-card compatibility, and review history:
 
-- [Gallery source](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery)
-- [Generated card templates](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui/cards)
-- [Contributing UI Gallery examples](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui-gallery/CONTRIBUTING.md)
+- [Gallery source](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery)
+- [Generated card templates](https://github.com/senyo888/humidity-intelligence/tree/main/ui/cards)
+- [Contributing UI Gallery examples](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/CONTRIBUTING.md)
 
 This Wiki page is a visual navigation layer. It must not define new entity semantics,
 backend behavior, lane priority, generated-card logic, diagnostics, migration
@@ -30,9 +30,9 @@ For a real Home Assistant install, prefer cards exported by
 
 - Style: mobile-first V2 control surface with air-quality lane active state
 - Optimised for: phones and narrow dashboard panels
-- Source template: [`ui/cards/v2_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui/cards/v2_mobile.yaml)
+- Source template: [`ui/cards/v2_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v2_mobile.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
-- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-mobile-aq), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui-gallery/default-v2-mobile-aq/card.yaml)
+- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-mobile-aq), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-mobile-aq/card.yaml)
 
 ## Default V2 Tablet Zone 2
 
@@ -40,9 +40,9 @@ For a real Home Assistant install, prefer cards exported by
 
 - Style: tablet-friendly V2 control surface with Zone 2 active state
 - Optimised for: tablets, wall panels, and wider dashboard views
-- Source template: [`ui/cards/v2_tablet.yaml`](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui/cards/v2_tablet.yaml)
+- Source template: [`ui/cards/v2_tablet.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v2_tablet.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
-- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-tablet-zone-2), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui-gallery/default-v2-tablet-zone-2/card.yaml)
+- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-tablet-zone-2), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-tablet-zone-2/card.yaml)
 
 ## Default V1 Mobile
 
@@ -50,9 +50,9 @@ For a real Home Assistant install, prefer cards exported by
 
 - Style: legacy-compatible mobile layout with comfort band and humidity constellation
 - Optimised for: phones and users keeping a V1-style dashboard presentation
-- Source template: [`ui/cards/v1_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui/cards/v1_mobile.yaml)
+- Source template: [`ui/cards/v1_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v1_mobile.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
-- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v1-mobile), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/ui-gallery/default-v1-mobile/card.yaml)
+- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v1-mobile), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v1-mobile/card.yaml)
 
 ## Submitting Gallery Examples
 

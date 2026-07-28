@@ -8,14 +8,11 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
-For v2.0.8, repository metadata on `main` may move before GitHub Release publication.
-Users should validate the version actually installed in Home Assistant after restart
-and treat GitHub Releases as the user-facing publication record.
-
 The v2.0.9 package changes generated-artifact paths and external writer authority
 without changing stored HI configuration, entity semantics, or deterministic lane
-ordering. The guidance below is ready for the release, but treat v2.0.9 as
-unpublished until the corresponding GitHub Release exists.
+ordering. Use the guidance below after installing v2.0.9, and treat GitHub Releases,
+HACS, and the version shown by Home Assistant after restart as the publication and
+installed-package records.
 
 ## After Updating
 

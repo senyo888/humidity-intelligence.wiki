@@ -45,8 +45,8 @@ After HACS offers v2.0.9 and the matching GitHub Release is published:
 6. run `self_check` or `v205_release_check` and review the fresh output before
    cleaning up a legacy file
 
-The v2.0.9 user guidance can be reviewed before publication, but HACS availability
-still follows the GitHub Release rather than local repository metadata.
+HACS availability follows the matching GitHub Release and HACS refresh state rather
+than repository metadata alone.
 
 ## If HACS Still Shows An Older Version
 

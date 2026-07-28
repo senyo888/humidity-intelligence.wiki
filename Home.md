@@ -9,15 +9,15 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-Current repository metadata on `main` is `2.0.8`. The GitHub Release and tag remain
-the user-facing publication record, so HACS users should still check the Releases page
-and the version actually installed in Home Assistant before treating an update as
-published. When version state matters, check the repository README, `manifest.json`,
-changelog, and GitHub Releases first.
+The repository source and release documentation identify stable v2.0.9. A branch or
+merge containing that metadata is not by itself a published package, so HACS users
+should check the Releases page and the version actually installed in Home Assistant.
+When version state matters, check the repository README, `manifest.json`, changelog,
+GitHub Releases, and HACS first.
 
-The v2.0.9 migration, validation, and Support Bundle Inspector guidance in this Wiki
-is prepared for the next release. Until the matching GitHub Release exists, v2.0.8
-remains the latest published stable package.
+This Wiki contains the v2.0.9 migration, validation, and Support Bundle Inspector
+guidance. Package availability begins only when the matching GitHub Release and HACS
+update path are available.
 
 Use this manual when you want to:
 

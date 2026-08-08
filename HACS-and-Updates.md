@@ -60,8 +60,10 @@ not part of the installable payload.
 The candidate requires no config-entry, entity-registry, stored-data, threshold,
 service, or lane migration. Its one-row/cyan V2 card change does require a fresh card
 export and complete Manual-card YAML replacement, followed by a frontend refresh if
-cached. Candidate install, restart, playback, soak, publication, and Stable promotion
-remain separate gates.
+cached. Candidate install, restart, playback, and soak are optional advisory Lab
+activities, not promotion or release gates. Publication and Stable promotion remain
+governed by canonical validation, review, CI, version governance, and explicit
+maintainer approval.
 
 ## If HACS Still Shows An Older Version
 

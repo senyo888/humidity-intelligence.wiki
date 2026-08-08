@@ -30,6 +30,10 @@ They do not prove the candidate's single Current Air Control chip row, cyan `On`
 separately authorized live install, restart, card replacement, and mobile/tablet
 playback before this Wiki can be updated honestly.
 
+That image-evidence boundary protects the accuracy of this Wiki only. Missing,
+blocked, incomplete, or failed HA Lab playback is advisory and does not block HI
+promotion, tagging, publication, or Stable approval.
+
 ## Default V2 Mobile AQ
 
 ![Default V2 Mobile AQ](assets/ui-gallery/default-v2-mobile-aq.png)

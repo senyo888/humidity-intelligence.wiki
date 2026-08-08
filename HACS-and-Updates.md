@@ -48,6 +48,21 @@ After HACS offers v2.0.9 and the matching GitHub Release is published:
 HACS availability follows the matching GitHub Release and HACS refresh state rather
 than repository metadata alone.
 
+## v2.0.10 Beta Candidate Boundary
+
+Repository identity `2.0.10-beta.7` is an unreleased validation candidate, not a
+published HACS or Stable claim. If Senyo separately authorizes a candidate install,
+install the exact `custom_components/humidity_intelligence/` package as one coherent
+directory and fully restart Home Assistant. Do not copy the repository root into
+`custom_components`; docs, tests, site sources, workflows, and gallery examples are
+not part of the installable payload.
+
+The candidate requires no config-entry, entity-registry, stored-data, threshold,
+service, or lane migration. Its one-row/cyan V2 card change does require a fresh card
+export and complete Manual-card YAML replacement, followed by a frontend refresh if
+cached. Candidate install, restart, playback, soak, publication, and Stable promotion
+remain separate gates.
+
 ## If HACS Still Shows An Older Version
 
 Try this sequence:

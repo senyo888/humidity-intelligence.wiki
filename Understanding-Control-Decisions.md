@@ -109,10 +109,22 @@ The reason panel should answer:
 If the reason panel, dashboard chips, and backend state disagree, report it as a UI
 truth consistency issue.
 
+V2 reason presentation comes from the existing Air Control Reason entity's additive
+`display_reason` attribute. Exact schema `hi.reason.v1` carries a backend-authored
+headline and ordered lines. Each line has one role and one truth, so observed cause,
+selected action, request evidence, and observed output state remain distinct. The
+card validates and escapes that final text; it does not rebuild decisions from
+frontend logic. If the exact contract is absent or invalid, the complete panel falls
+back to the technical `full_reason`, usable entity state, then `Reason unavailable.`
+
+A humidifier `Requested` chip means effective demand, not a completed service call,
+observed output, or measured moisture. `On` means Home Assistant reports the output
+on; physical moisture production is still not measured.
+
 ## Source Of Runtime Truth
 
-This page explains the current public model. Runtime behavior is defined by the
-repository source and design brief.
+This page explains the current public model. Runtime behavior is defined by tracked
+repository source and the public architecture contract.
 
 ---
 

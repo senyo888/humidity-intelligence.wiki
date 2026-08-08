@@ -52,6 +52,18 @@ entry-qualified names. Adding or removing entries regenerates the current naming
 shape, but superseded files can remain externally readable until an exact purge.
 Always use the newest notification's exact path rather than inferring a filename.
 
+The v2.0.10-beta.7 candidate keeps ventilation and humidifier chips in one
+horizontally scrollable Current Air Control row. Humidifier `On` and `Requested` use
+cyan; `Idle`, `Retrying`, `Stopping`, and `Isolated` amber; `Fault` and `Degraded` red;
+and `Unknown` grey. This is layout only: humidifier demand and observed output truth
+remain independent from the selected ventilation lane.
+
+Already-pasted Manual cards are static. To receive that template after an authorized
+candidate install and full Home Assistant restart, run `refresh_ui`, export with
+`dump_cards` or `view_cards`, replace the complete Manual-card YAML, and refresh the
+frontend if cached. No registered or YAML-mode dashboard document should be replaced
+with an HI card fragment.
+
 For visual examples, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
 documentation; canonical YAML and contribution review remain in the repository
 `ui-gallery/` directory.
@@ -83,10 +95,12 @@ Try:
 
 For service examples, see [Services Reference](Services-Reference).
 
-### A card is missing a chip or row
+### A card is missing a chip or still shows a separate humidifier row
 
 Check whether the source data is configured and available. Optional rows appear when
-their required backend or diagnostics truth is present.
+their required backend or diagnostics truth is present. A separate humidifier row is
+also evidence that the pasted Manual card predates the beta.7 template; follow the
+refresh, export, complete-replacement, and frontend-refresh sequence above.
 
 ### A card shows unavailable entities
 

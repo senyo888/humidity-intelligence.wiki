@@ -14,7 +14,7 @@ The repository remains the canonical source for dashboard YAML, preview assets,
 contribution rules, generated-card compatibility, and review history:
 
 - [Gallery source](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery)
-- [Generated card templates](https://github.com/senyo888/humidity-intelligence/tree/main/ui/cards)
+- [Generated card templates](https://github.com/senyo888/humidity-intelligence/tree/main/custom_components/humidity_intelligence/ui/cards)
 - [Contributing UI Gallery examples](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/CONTRIBUTING.md)
 
 This Wiki page is a visual navigation layer. It must not define new entity semantics,
@@ -24,13 +24,19 @@ requirements, or release state.
 For a real Home Assistant install, prefer cards exported by
 `humidity_intelligence.dump_cards` so placeholders match your generated entities.
 
+The current preview images predate v2.0.10-beta.7 and are layout references only.
+They do not prove the candidate's single Current Air Control chip row, cyan `On` and
+`Requested` chips, or final reason wording. Fresh candidate previews require
+separately authorized live install, restart, card replacement, and mobile/tablet
+playback before this Wiki can be updated honestly.
+
 ## Default V2 Mobile AQ
 
 ![Default V2 Mobile AQ](assets/ui-gallery/default-v2-mobile-aq.png)
 
 - Style: mobile-first V2 control surface with air-quality lane active state
 - Optimised for: phones and narrow dashboard panels
-- Source template: [`ui/cards/v2_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v2_mobile.yaml)
+- Source template: [`custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 - Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-mobile-aq), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-mobile-aq/card.yaml)
 
@@ -40,7 +46,7 @@ For a real Home Assistant install, prefer cards exported by
 
 - Style: tablet-friendly V2 control surface with Zone 2 active state
 - Optimised for: tablets, wall panels, and wider dashboard views
-- Source template: [`ui/cards/v2_tablet.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v2_tablet.yaml)
+- Source template: [`custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 - Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-tablet-zone-2), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-tablet-zone-2/card.yaml)
 
@@ -50,7 +56,7 @@ For a real Home Assistant install, prefer cards exported by
 
 - Style: legacy-compatible mobile layout with comfort band and humidity constellation
 - Optimised for: phones and users keeping a V1-style dashboard presentation
-- Source template: [`ui/cards/v1_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/ui/cards/v1_mobile.yaml)
+- Source template: [`custom_components/humidity_intelligence/ui/cards/v1_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v1_mobile.yaml)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 - Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v1-mobile), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v1-mobile/card.yaml)
 

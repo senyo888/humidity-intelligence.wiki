@@ -48,14 +48,14 @@ After HACS offers v2.0.9 and the matching GitHub Release is published:
 HACS availability follows the matching GitHub Release and HACS refresh state rather
 than repository metadata alone.
 
-## v2.0.10 Stable Source And Update Impact
+## v2.0.10 Published Stable And Update Impact
 
-Repository identity `2.0.10` is stable release-source metadata, not a published HACS
-claim. Published Stable remains v2.0.9 until the matching tag and GitHub Release exist.
-When v2.0.10 is published, install the exact
-`custom_components/humidity_intelligence/` package through HACS and fully restart Home
-Assistant. Do not copy the repository root into `custom_components`; docs, tests, site
-sources, workflows, and gallery examples are not part of the installable payload.
+v2.0.10 is the current published Stable GitHub Release and tag. HACS visibility can
+lag behind GitHub publication, so install the exact
+`custom_components/humidity_intelligence/` package through HACS when it is offered and
+fully restart Home Assistant. Do not copy the repository root into
+`custom_components`; docs, tests, site sources, workflows, and gallery examples are
+not part of the installable payload.
 
 The release requires no config-entry, entity-registry, stored-data, threshold,
 lane-order, or service-name migration. It adds humidifier-output reconciliation and
@@ -67,6 +67,23 @@ and a frontend refresh if cached.
 replaces, or removes a Home Assistant dashboard. Use `refresh_ui`, then `dump_cards`
 or `view_cards`, and paste the complete export into a Home Assistant Manual card.
 Existing dashboards and legacy identifiers are retained.
+
+## v2.0.11 Maintenance Candidate
+
+Repository metadata may show `2.0.11` while v2.0.10 remains the published Stable
+release. Candidate metadata alone does not make v2.0.11 a published GitHub Release or
+an available HACS update. Check GitHub Releases, the version HACS offers, and the
+version Home Assistant reports after restart.
+
+When v2.0.11 is published and installed, perform a full Home Assistant restart because
+the manifest and release-check service code changed. Then run `refresh_ui`, create a
+fresh `dump_cards` or `view_cards` export, replace the complete YAML in the existing
+Manual card, and refresh the frontend if cached.
+
+The candidate corrects the generated V2 Stability Score preview presentation. It
+changes no deterministic lane, output, entity ID or state, configuration, stored data,
+or service name, and requires no config-entry, entity-registry, threshold,
+lane-order, or dashboard-registration migration.
 
 ## If HACS Still Shows An Older Version
 

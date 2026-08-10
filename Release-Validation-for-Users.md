@@ -14,12 +14,34 @@ ordering. Use the guidance below after installing v2.0.9, and treat GitHub Relea
 HACS, and the version shown by Home Assistant after restart as the publication and
 installed-package records.
 
-When v2.0.10 is published, expect a full Home Assistant restart, clearer backend-owned
-reason text, deterministic humidifier-output reconciliation, and refreshed V2 cards.
-Configuration, stored data, entity identity/state, lane order, thresholds, and service
-names remain compatible. Existing Manual cards must be refreshed and replaced from a
-fresh export; `create_dashboard` now returns Manual-card guidance and performs no
-dashboard writes.
+For published v2.0.10, perform a full Home Assistant restart, then expect clearer
+backend-owned reason text, deterministic humidifier-output reconciliation, and
+refreshed V2 cards. Configuration, stored data, entity identity and state, lane order,
+thresholds, and service names remain compatible. Existing Manual cards must be
+refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
+guidance and performs no dashboard writes.
+
+## v2.0.11 Maintenance Candidate
+
+The repository may carry v2.0.11 candidate metadata before a release is published.
+v2.0.10 remains the published Stable release until a matching v2.0.11 GitHub Release
+exists and HACS offers the update.
+
+After v2.0.11 is published and installed:
+
+1. confirm that HACS offered v2.0.11
+2. perform a full Home Assistant restart; a config-entry reload is not sufficient
+3. confirm that Home Assistant reports v2.0.11 after restart
+4. run `refresh_ui`
+5. create a fresh `dump_cards` or `view_cards` export
+6. replace the complete YAML in the existing Manual card
+7. refresh the browser or app frontend if cached
+8. confirm that the Stability Score preview circle and wording are centred and that
+   the card still reflects backend truth
+
+The Stability Score correction is presentation-only. The card remains passive and
+does not calculate or influence a score. No config-entry, entity-registry, stored-data,
+threshold, lane-order, service-name, or dashboard-registration migration is required.
 
 ## After Updating
 

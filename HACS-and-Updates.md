@@ -68,7 +68,7 @@ replaces, or removes a Home Assistant dashboard. Use `refresh_ui`, then `dump_ca
 or `view_cards`, and paste the complete export into a Home Assistant Manual card.
 Existing dashboards and legacy identifiers are retained.
 
-## v2.0.11 Maintenance Candidate
+## v2.0.11 — Poetic Justice Maintenance Candidate
 
 Repository metadata may show `2.0.11` while v2.0.10 remains the published Stable
 release. Candidate metadata alone does not make v2.0.11 a published GitHub Release or

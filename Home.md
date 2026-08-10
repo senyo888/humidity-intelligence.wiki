@@ -14,7 +14,8 @@ The v2.0.10 tag and non-prerelease GitHub Release were published on 10 August
 check the version offered by HACS and the version actually installed in Home
 Assistant after a full restart.
 
-Repository metadata may now show the unpublished v2.0.11 maintenance candidate.
+Repository metadata may now show the unpublished v2.0.11 **Poetic Justice**
+maintenance candidate.
 That metadata is release-preparation evidence only; v2.0.10 remains the published
 Stable release until v2.0.11 receives its own tag, GitHub Release, and HACS
 availability.
@@ -26,6 +27,18 @@ v2.0.11 maintenance-candidate validation guidance, and Support Bundle Inspector
 guidance. Package availability begins only when the matching GitHub Release and HACS
 update path are available.
 
+## v2.0.11 — Poetic Justice (Maintenance Candidate)
+
+![Humidity Intelligence v2.0.11 Poetic Justice release banner](assets/release_banner/v2.0.11_release.png)
+
+Poetic Justice restores the familiar centred Stability Score preview presentation
+while preserving deterministic control, backend authority, entity IDs and states,
+and service names. It remains an unpublished maintenance candidate until the matching
+tag, GitHub Release, HACS update path, and exact installed-package validation are
+complete.
+
+## v2.0.10 — The Simple Reason (Published Stable)
+
 ![Humidity Intelligence v2.0.10 release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.10_release.png)
 
 [![Latest Release](https://img.shields.io/github/v/release/senyo888/Humidity-Intelligence?display_name=tag&sort=semver)](https://github.com/senyo888/Humidity-Intelligence/releases) [![Project Site](https://img.shields.io/badge/Project%20Site-GitHub%20Pages-5aa8d6)](https://senyo888.github.io/humidity-intelligence/) [![License](https://img.shields.io/github/license/senyo888/Humidity-Intelligence)](https://github.com/senyo888/Humidity-Intelligence/blob/main/LICENSE) [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/senyo888) [![Star Humidity Intelligence](https://img.shields.io/badge/Star%20%2F%20Support-Humidity%20Intelligence-2ea44f?logo=github&logoColor=white)](https://github.com/senyo888/humidity-intelligence)
@@ -33,9 +46,9 @@ update path are available.
 v2.0.10 is **The Simple Reason** release: deterministic control remains authoritative,
 while backend-owned explanations and humidifier device-condition wording are clearer
 throughout the V2 UI. The matching tag and non-prerelease GitHub Release are
-published. Repository metadata may now show the v2.0.11 maintenance candidate, but
-that candidate is not a published release or HACS update until its own release path
-is completed.
+published. Repository metadata may now show the v2.0.11 Poetic Justice maintenance
+candidate, but that candidate is not a published release or HACS update until its own
+release path is completed.
 
 Use this manual when you want to:
 

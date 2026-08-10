@@ -21,7 +21,7 @@ thresholds, and service names remain compatible. Existing Manual cards must be
 refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
 guidance and performs no dashboard writes.
 
-## v2.0.11 Maintenance Candidate
+## v2.0.11 — Poetic Justice Maintenance Candidate
 
 The repository may carry v2.0.11 candidate metadata before a release is published.
 v2.0.10 remains the published Stable release until a matching v2.0.11 GitHub Release

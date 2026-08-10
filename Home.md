@@ -20,6 +20,15 @@ This Wiki contains v2.0.9 migration guidance, v2.0.10 update guidance, validatio
 Support Bundle Inspector guidance. Package availability begins only when the matching
 GitHub Release and HACS update path are available.
 
+![Humidity Intelligence v2.0.10 release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.10_release.png)
+
+[![Latest Release](https://img.shields.io/github/v/release/senyo888/Humidity-Intelligence?display_name=tag&sort=semver)](https://github.com/senyo888/Humidity-Intelligence/releases) [![Project Site](https://img.shields.io/badge/Project%20Site-GitHub%20Pages-5aa8d6)](https://senyo888.github.io/humidity-intelligence/) [![License](https://img.shields.io/github/license/senyo888/Humidity-Intelligence)](https://github.com/senyo888/Humidity-Intelligence/blob/main/LICENSE) [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/senyo888) [![Star Humidity Intelligence](https://img.shields.io/badge/Star%20%2F%20Support-Humidity%20Intelligence-2ea44f?logo=github&logoColor=white)](https://github.com/senyo888/humidity-intelligence)
+
+v2.0.10 is **The Simple Reason** release: deterministic control remains authoritative,
+while backend-owned explanations and humidifier device-condition wording become
+clearer throughout the V2 UI. The GitHub Release, tag, and HACS publication remain
+pending until the draft is approved and published.
+
 Use this manual when you want to:
 
 - ask for help

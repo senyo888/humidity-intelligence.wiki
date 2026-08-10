@@ -55,17 +55,15 @@ The diagnostics flow is expected to redact sensitive values such as:
 - location-like fields
 - usernames, email, phone, host, IP, MAC, SSID, device ID, and unique ID fields
 
-Entity IDs may still be included because they are often needed to debug mappings and
-unavailable entities. If your entity names contain private information, sanitize them
-before posting publicly or say that you need a private-safe path.
+For v2.0.10, native diagnostics report mapped runtime entity health as aggregate
+availability counts. Mapping keys and mapped entity IDs are not retained, and
+`dump_diagnostics` omits mapping keys as well. This closes a key-redaction gap found
+during release forward validation; it does not change the runtime mapping itself.
 
-For v2.0.9 support exports, local diagnostics/service outputs favor sanitized
-structure, counts, statuses, summaries, and redaction over raw entity maps, state
-dumps, room names, or Lovelace resource URLs. `self_check` and release-validation
-reports may still include configured/generated entity IDs needed to debug missing
-mappings, so treat those exports as local/private until reviewed or sanitized. Native
-Home Assistant diagnostics and service exports still need a quick privacy review
-before public sharing.
+`self_check` and release-validation reports can still include configured/generated
+entity IDs needed to debug missing mappings. Treat those exports as local/private
+until reviewed or sanitized. Native Home Assistant diagnostics and service exports
+still need a quick privacy review before public sharing.
 
 ## HI Support Bundle Inspector
 

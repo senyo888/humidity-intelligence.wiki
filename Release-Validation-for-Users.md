@@ -14,6 +14,13 @@ ordering. Use the guidance below after installing v2.0.9, and treat GitHub Relea
 HACS, and the version shown by Home Assistant after restart as the publication and
 installed-package records.
 
+When v2.0.10 is published, expect a full Home Assistant restart, clearer backend-owned
+reason text, deterministic humidifier-output reconciliation, and refreshed V2 cards.
+Configuration, stored data, entity identity/state, lane order, thresholds, and service
+names remain compatible. Existing Manual cards must be refreshed and replaced from a
+fresh export; `create_dashboard` now returns Manual-card guidance and performs no
+dashboard writes.
+
 ## After Updating
 
 Check:

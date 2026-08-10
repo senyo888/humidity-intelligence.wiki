@@ -48,22 +48,25 @@ After HACS offers v2.0.9 and the matching GitHub Release is published:
 HACS availability follows the matching GitHub Release and HACS refresh state rather
 than repository metadata alone.
 
-## v2.0.10 Beta Candidate Boundary
+## v2.0.10 Stable Source And Update Impact
 
-Repository identity `2.0.10-beta.7` is an unreleased validation candidate, not a
-published HACS or Stable claim. If Senyo separately authorizes a candidate install,
-install the exact `custom_components/humidity_intelligence/` package as one coherent
-directory and fully restart Home Assistant. Do not copy the repository root into
-`custom_components`; docs, tests, site sources, workflows, and gallery examples are
-not part of the installable payload.
+Repository identity `2.0.10` is stable release-source metadata, not a published HACS
+claim. Published Stable remains v2.0.9 until the matching tag and GitHub Release exist.
+When v2.0.10 is published, install the exact
+`custom_components/humidity_intelligence/` package through HACS and fully restart Home
+Assistant. Do not copy the repository root into `custom_components`; docs, tests, site
+sources, workflows, and gallery examples are not part of the installable payload.
 
-The candidate requires no config-entry, entity-registry, stored-data, threshold,
-service, or lane migration. Its one-row/cyan V2 card change does require a fresh card
-export and complete Manual-card YAML replacement, followed by a frontend refresh if
-cached. Candidate install, restart, playback, and soak are optional advisory Lab
-activities, not promotion or release gates. Publication and Stable promotion remain
-governed by canonical validation, review, CI, version governance, and explicit
-maintainer approval.
+The release requires no config-entry, entity-registry, stored-data, threshold,
+lane-order, or service-name migration. It adds humidifier-output reconciliation and
+the additive `display_reason` presentation contract. The V2 one-row card change
+requires `refresh_ui`, a fresh card export, complete Manual-card YAML replacement,
+and a frontend refresh if cached.
+
+`create_dashboard` remains registered for call compatibility but no longer creates,
+replaces, or removes a Home Assistant dashboard. Use `refresh_ui`, then `dump_cards`
+or `view_cards`, and paste the complete export into a Home Assistant Manual card.
+Existing dashboards and legacy identifiers are retained.
 
 ## If HACS Still Shows An Older Version
 

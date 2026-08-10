@@ -121,6 +121,22 @@ A humidifier `Requested` chip means effective demand, not a completed service ca
 observed output, or measured moisture. `On` means Home Assistant reports the output
 on; physical moisture production is still not measured.
 
+## The simple reason
+
+These editorial comparisons use refreshed `2.0.10-beta.7` UI evidence to show the
+presentation change. They are not continuous playback records and do not change the
+deterministic decision underneath.
+
+![Alert reason before and after](assets/ui-gallery/comparison-alert-reason-before-after.png)
+
+The alert view now connects the trigger, resolved zone, selected response, and fixed
+priority in calm natural language.
+
+![Reason field before and after](assets/ui-gallery/comparison-reason-field-before-after.png)
+
+The general reason view separates what happened, why it happened, and what HI is
+doing while preserving backend-owned truth.
+
 ## Source Of Runtime Truth
 
 This page explains the current public model. Runtime behavior is defined by tracked

@@ -36,7 +36,7 @@ Notes:
 
 | Service | Use |
 | --- | --- |
-| `create_dashboard` | Admin-only creation of a Lovelace dashboard from a rendered HI layout. |
+| `create_dashboard` | Compatibility-only admin action that performs no writes and returns Manual-card guidance. |
 | `view_cards` | Admin-only single-layout export plus an exact file-path notification. |
 | `dump_cards` | Admin-only generated card export for Manual dashboards. |
 | `refresh_ui` | Rebuild entity mapping and the rendered in-memory card cache. |
@@ -81,6 +81,11 @@ data:
   title: Humidity Intelligence
   url_path: humidity-intelligence
 ```
+
+This retained service no longer creates, registers, replaces, or removes a dashboard.
+It fails safely with guidance for the supported Manual-card flow. Run `refresh_ui`,
+export with `dump_cards` or `view_cards`, then paste the complete YAML into a Home
+Assistant Manual card. Existing dashboards and legacy identifiers are retained.
 
 ### Refresh Rendered UI
 
@@ -171,7 +176,7 @@ data:
 ```
 
 `v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.9 beta/rc/stable line. It can verify generated-card visibility, cached
+v2.0.5-v2.0.10 beta/rc/stable line. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under

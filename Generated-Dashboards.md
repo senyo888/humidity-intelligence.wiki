@@ -52,21 +52,27 @@ entry-qualified names. Adding or removing entries regenerates the current naming
 shape, but superseded files can remain externally readable until an exact purge.
 Always use the newest notification's exact path rather than inferring a filename.
 
-The v2.0.10-beta.7 candidate keeps ventilation and humidifier chips in one
+The v2.0.10 generated cards keep ventilation and humidifier chips in one
 horizontally scrollable Current Air Control row. Humidifier `On` and `Requested` use
 cyan; `Idle`, `Retrying`, `Stopping`, and `Isolated` amber; `Fault` and `Degraded` red;
 and `Unknown` grey. This is layout only: humidifier demand and observed output truth
 remain independent from the selected ventilation lane.
 
-Already-pasted Manual cards are static. To receive that template after an authorized
-candidate install and full Home Assistant restart, run `refresh_ui`, export with
+Already-pasted Manual cards are static. After installing v2.0.10 and fully restarting
+Home Assistant, run `refresh_ui`, export with
 `dump_cards` or `view_cards`, replace the complete Manual-card YAML, and refresh the
 frontend if cached. No registered or YAML-mode dashboard document should be replaced
 with an HI card fragment.
 
-For visual examples, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
+`create_dashboard` is retained for call compatibility but is a no-write guidance
+action. HI does not create, register, replace, or remove Home Assistant dashboards;
+the supported workflow is the exported Manual-card YAML above.
+
+For exact live `2.0.10-beta.7` visual examples captured after that full replacement
+and refresh sequence, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
 documentation; canonical YAML and contribution review remain in the repository
-`ui-gallery/` directory.
+`ui-gallery/` directory. The captures demonstrate package-and-card UI truth, not
+soak or release approval.
 
 ## Optional Frontend Cards
 

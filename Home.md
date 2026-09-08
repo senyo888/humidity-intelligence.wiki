@@ -9,35 +9,46 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-The v2.0.10 tag and non-prerelease GitHub Release were published on 10 August
-2026. HACS visibility can lag behind GitHub publication, so users should still
-check the version offered by HACS and the version actually installed in Home
-Assistant after a full restart.
+The v2.0.11 **Poetic Justice** tag and non-prerelease GitHub Release were published
+on 11 August 2026. Humidity Intelligence was subsequently included in the HACS
+default integration repository and is available directly in HACS. Users should still
+check the version offered by HACS and the version actually installed in Home Assistant
+after a full restart.
 
-Repository metadata may now show the unpublished v2.0.11 **Poetic Justice**
-maintenance candidate.
-That metadata is release-preparation evidence only; v2.0.10 remains the published
-Stable release until v2.0.11 receives its own tag, GitHub Release, and HACS
-availability.
-When version state matters, check the repository README, `manifest.json`, changelog,
-GitHub Releases, and HACS first.
+For the latest published Stable version, use [GitHub Releases](https://github.com/senyo888/Humidity-Intelligence/releases/latest)
+and the versions offered in HACS. The source manifest identifies a package; a branch
+merge alone does not establish publication. After updating, verify the loaded
+integration identity as described in [HACS and Updates](HACS-and-Updates).
 
-This Wiki contains v2.0.9 migration guidance, published v2.0.10 update guidance,
-v2.0.11 maintenance-candidate validation guidance, and Support Bundle Inspector
-guidance. Package availability begins only when the matching GitHub Release and HACS
-update path are available.
+The README keeps its introduction and project support open, with later sections
+available through expandable headings. This Wiki remains the detailed support manual.
 
-## v2.0.11 — Poetic Justice (Maintenance Candidate)
+This Wiki contains v2.0.9 migration guidance, published v2.0.10 and v2.0.11 update
+guidance, v2.0.12 update and validation guidance, and Support Bundle
+Inspector guidance. Package availability begins only when the matching GitHub Release
+and HACS update path are available.
 
-![Humidity Intelligence v2.0.11 Poetic Justice release banner](assets/release_banner/v2.0.11_release.png)
+## v2.0.12 — Maintenance Update
+
+![Humidity Intelligence v2.0.12 release header celebrating repository-level HACS inclusion](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.12_release.png)
+
+Version v2.0.12 uses Home Assistant local time for configured time gates, makes timer
+countdown publication lifecycle-safe, and extends the existing release-check contract
+through v2.0.12. Manual override hands ordinary outputs back without resetting them,
+while retaining the CO emergency ventilation exception. Setup assistance supports
+Home Assistant 2026.9 child-device Area inheritance. Generated-card bytes are unchanged;
+no Manual-card re-export is required. See [the update checklist](Release-Validation-for-Users#v2012-update-validation).
+
+## v2.0.11 — Poetic Justice
+
+![Humidity Intelligence v2.0.11 Poetic Justice release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.11_release.png)
 
 Poetic Justice restores the familiar centred Stability Score preview presentation
 while preserving deterministic control, backend authority, entity IDs and states,
-and service names. It remains an unpublished maintenance candidate until the matching
-tag, GitHub Release, HACS update path, and exact installed-package validation are
-complete.
+and service names. Its matching tag and non-prerelease GitHub Release are published,
+and it is available through the HACS default integration listing.
 
-## v2.0.10 — The Simple Reason (Published Stable)
+## v2.0.10 — The Simple Reason
 
 ![Humidity Intelligence v2.0.10 release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.10_release.png)
 
@@ -46,9 +57,7 @@ complete.
 v2.0.10 is **The Simple Reason** release: deterministic control remains authoritative,
 while backend-owned explanations and humidifier device-condition wording are clearer
 throughout the V2 UI. The matching tag and non-prerelease GitHub Release are
-published. Repository metadata may now show the v2.0.11 Poetic Justice maintenance
-candidate, but that candidate is not a published release or HACS update until its own
-release path is completed.
+published.
 
 Use this manual when you want to:
 

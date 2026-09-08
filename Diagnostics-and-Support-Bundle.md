@@ -55,7 +55,7 @@ The diagnostics flow is expected to redact sensitive values such as:
 - location-like fields
 - usernames, email, phone, host, IP, MAC, SSID, device ID, and unique ID fields
 
-For v2.0.10, native diagnostics report mapped runtime entity health as aggregate
+Since v2.0.10, native diagnostics report mapped runtime entity health as aggregate
 availability counts. Mapping keys and mapped entity IDs are not retained, and
 `dump_diagnostics` omits mapping keys as well. This closes a key-redaction gap found
 during release forward validation; it does not change the runtime mapping itself.
@@ -64,6 +64,16 @@ during release forward validation; it does not change the runtime mapping itself
 entity IDs needed to debug missing mappings. Treat those exports as local/private
 until reviewed or sanitized. Native Home Assistant diagnostics and service exports
 still need a quick privacy review before public sharing.
+
+For v2.0.12, native diagnostics keep schema `1`, the same redaction and aggregate
+privacy boundaries, and the same Inspector compatibility. After a completed full
+restart, use `custom_components.humidity_intelligence.version` and
+`integration_manifest.version` as loader identity fields. HI's
+`data.integration.integration_version` rereads the on-disk manifest and is only a
+cross-check. Confirm the entry is loaded and entities/services are registered before
+collecting runtime evidence. The historical `v205_release_check` service now accepts the
+v2.0.5-v2.0.12 beta/rc/stable line; its name, admin gate, report path, runtime/device-
+read-only scope, and physical-output limitation remain unchanged.
 
 ## HI Support Bundle Inspector
 

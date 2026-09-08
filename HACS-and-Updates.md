@@ -6,13 +6,19 @@ HACS update visibility can lag behind GitHub release state. When Home Assistant 
 shows an older Humidity Intelligence version, start with the update path Home Assistant
 and HACS can actually see.
 
+[![Open your Home Assistant instance and open Humidity Intelligence inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=senyo888&repository=humidity-intelligence&category=integration)
+
+Humidity Intelligence is included in the HACS default integration repository. The
+button opens its HACS entry; select **Download** or **Update** there. It does not install
+or restart Home Assistant automatically.
+
 ## First Checks
 
 Check:
 
 - the installed Humidity Intelligence version in Home Assistant
 - the latest GitHub release
-- whether the repository is still added in HACS
+- whether Humidity Intelligence appears in the HACS Integrations list
 - whether HACS has refreshed repository information
 - whether Home Assistant has been restarted after install/update
 
@@ -21,8 +27,8 @@ Latest releases:
 [Humidity Intelligence releases](https://github.com/senyo888/humidity-intelligence/releases)
 
 The repository may stage a newer `manifest.json` version before a GitHub release is
-published. HACS users should treat GitHub Releases and the installed Home Assistant
-version as the user-facing publication evidence.
+published. GitHub Releases records publication; HACS shows offered versions, while Home Assistant
+loader diagnostics establish the loaded integration identity.
 
 For v2.0.8, the repository metadata may show Home Assistant Core `2026.7`
 percentage-unit compatibility before the matching GitHub Release is visible. After
@@ -48,9 +54,9 @@ After HACS offers v2.0.9 and the matching GitHub Release is published:
 HACS availability follows the matching GitHub Release and HACS refresh state rather
 than repository metadata alone.
 
-## v2.0.10 Published Stable And Update Impact
+## v2.0.10 Update Impact
 
-v2.0.10 is the current published Stable GitHub Release and tag. HACS visibility can
+v2.0.10 was published as a Stable GitHub Release and tag. HACS visibility can
 lag behind GitHub publication, so install the exact
 `custom_components/humidity_intelligence/` package through HACS when it is offered and
 fully restart Home Assistant. Do not copy the repository root into
@@ -68,22 +74,51 @@ replaces, or removes a Home Assistant dashboard. Use `refresh_ui`, then `dump_ca
 or `view_cards`, and paste the complete export into a Home Assistant Manual card.
 Existing dashboards and legacy identifiers are retained.
 
-## v2.0.11 — Poetic Justice Maintenance Candidate
+## v2.0.11 — Poetic Justice Published Stable
 
-Repository metadata may show `2.0.11` while v2.0.10 remains the published Stable
-release. Candidate metadata alone does not make v2.0.11 a published GitHub Release or
-an available HACS update. Check GitHub Releases, the version HACS offers, and the
-version Home Assistant reports after restart.
+v2.0.11 was published on 11 August 2026 with an immutable tag. Humidity
+Intelligence is available through the HACS default integration listing. Check the
+version HACS offers and the version Home Assistant reports after restart.
 
-When v2.0.11 is published and installed, perform a full Home Assistant restart because
+After v2.0.11 is installed, perform a full Home Assistant restart because
 the manifest and release-check service code changed. Then run `refresh_ui`, create a
 fresh `dump_cards` or `view_cards` export, replace the complete YAML in the existing
 Manual card, and refresh the frontend if cached.
 
-The candidate corrects the generated V2 Stability Score preview presentation. It
+The release corrects the generated V2 Stability Score preview presentation. It
 changes no deterministic lane, output, entity ID or state, configuration, stored data,
 or service name, and requires no config-entry, entity-registry, threshold,
 lane-order, or dashboard-registration migration.
+
+## v2.0.12 Update
+
+For the latest published Stable version, check [GitHub Releases](https://github.com/senyo888/Humidity-Intelligence/releases/latest)
+and the versions offered in HACS. Source metadata alone does not establish publication.
+
+After installing v2.0.12, perform a full Home Assistant restart and wait for startup to
+complete. Confirm the HI entry is loaded and its entities and services are registered.
+In native diagnostics, verify both loader identity fields:
+
+- `custom_components.humidity_intelligence.version`
+- `integration_manifest.version`
+
+HI's `data.integration.integration_version` rereads the manifest on disk; it is a
+cross-check, not independent proof that Home Assistant loaded that package. Then run
+`v205_release_check` and review its report. Native diagnostics retain schema `1`.
+
+**Restart evidence:** the exact final v2.0.12 package registered after one completed
+restart in the observed beta.4-to-Stable update. Two completed restarts were part of
+the approved beta.4 candidate-validation procedure, not a permanent Stable installation
+rule. This result is not a guarantee for every starting version or installation method.
+
+If registration is incomplete, capture setup errors and check for duplicate HI domains
+before deciding on another restart. Keep rollback copies outside `custom_components`;
+do not restart repeatedly without investigating the setup failure.
+
+No Manual-card re-export is required for v2.0.12 because generated-card bytes are
+unchanged. No config-entry, entity-registry, stored-data, threshold, lane-order,
+service-name, or dashboard migration is required. For upgrades crossing v2.0.9,
+external report/card consumers still need the owned-directory migration described above.
 
 ## If HACS Still Shows An Older Version
 

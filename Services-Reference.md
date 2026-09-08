@@ -176,7 +176,7 @@ data:
 ```
 
 `v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.10 beta/rc/stable line. It can verify generated-card visibility, cached
+v2.0.5-v2.0.12 beta/rc/stable line. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under
@@ -250,14 +250,14 @@ Use `dump_diagnostics` first when you want a troubleshooting snapshot before cle
 Ownership is deliberately narrow:
 
 - an `entry_id`-scoped purge may remove that entry's exact default/release-test card
-  exports and registered dashboard, but no reports
+  exports, but no reports or Home Assistant dashboards
 - only an unscoped all-entry purge may additionally remove the exact default
   diagnostics report and fixed self-check report
 - custom card exports, custom reports, release-check reports, and legacy config-root
   JSON/YAML remain retained
 
 Config-entry removal has a separate exact cleanup path: it removes only the deleted
-entry's default/release-test card exports and registered dashboard. It does not remove
+entry's default/release-test card exports. It does not remove Home Assistant dashboards,
 reports, custom exports, or legacy root files.
 
 ### Manually Remove A Retained File

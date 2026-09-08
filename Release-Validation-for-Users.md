@@ -21,13 +21,12 @@ thresholds, and service names remain compatible. Existing Manual cards must be
 refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
 guidance and performs no dashboard writes.
 
-## v2.0.11 — Poetic Justice Maintenance Candidate
+## v2.0.11 — Poetic Justice Published Stable
 
-The repository may carry v2.0.11 candidate metadata before a release is published.
-v2.0.10 remains the published Stable release until a matching v2.0.11 GitHub Release
-exists and HACS offers the update.
+v2.0.11 was published on 11 August 2026. Check the versions offered through the HACS
+default integration listing.
 
-After v2.0.11 is published and installed:
+After v2.0.11 is installed:
 
 1. confirm that HACS offered v2.0.11
 2. perform a full Home Assistant restart; a config-entry reload is not sufficient
@@ -43,6 +42,39 @@ The Stability Score correction is presentation-only. The card remains passive an
 does not calculate or influence a score. No config-entry, entity-registry, stored-data,
 threshold, lane-order, service-name, or dashboard-registration migration is required.
 
+## v2.0.12 Update Validation
+
+These checks describe v2.0.12. [GitHub Releases](https://github.com/senyo888/Humidity-Intelligence/releases/latest)
+and HACS establish publication and update availability; source metadata alone does not.
+After installing the package:
+
+1. confirm that HACS offered the expected v2.0.12 version
+2. perform a full Home Assistant restart; a config-entry reload is not sufficient
+3. wait for startup to complete, confirm the entry is loaded and entities/services
+   are registered, then verify both native diagnostic loader version fields listed
+   in [HACS and Updates](HACS-and-Updates#v2012-update); retain schema `1`
+4. run `humidity_intelligence.v205_release_check` and review the fresh report
+5. observe an ordinary configured time-gate window and confirm the gate reason matches
+   Home Assistant local time
+6. start and cancel a normal pause timer and confirm `remaining` updates without the
+   active lane/reason churning on countdown-only updates
+7. confirm normal lane/reason truth and configured outputs remain aligned
+
+No Manual-card re-export is required for v2.0.12 because generated-card bytes are
+unchanged. No config-entry, entity-registry, stored-data, threshold, lane-order,
+service-name, or dashboard migration is required.
+
+The exact final package registered after one completed restart in the observed
+beta.4-to-Stable update. Beta.4 used two completed restarts as a candidate-validation
+procedure; this is not a permanent Stable installation rule. Keep disk inventory,
+each restart's loaded identity, registration, and later runtime checks separate.
+If registration fails, capture setup errors and investigate before another restart.
+
+When checking Manual mode during an ordinary safe operating period, observe that
+ordinary output control is handed back without resetting devices, the reason explains
+Manual, and normal AUTO resumes when Manual is released. CO remains the configured
+emergency ventilation exception; do not deliberately create a CO condition for testing.
+
 ## After Updating
 
 Check:
@@ -54,6 +86,8 @@ Check:
 5. The generated dashboard still renders.
 6. The reason panel matches the active runtime state.
 7. Native diagnostics can be downloaded if support is needed.
+8. `v205_release_check` accepts the installed version when release validation is
+   requested.
 
 ## HACS Visibility
 
@@ -117,6 +151,11 @@ details:
 Generated dashboards stay useful when they mirror backend state. If the dashboard looks
 more confident than the runtime state, report it.
 
+v2.0.12 does not change generated-card source bytes, so the update alone requires no
+`refresh_ui`, new export, or Manual-card replacement. If exported YAML differs
+unexpectedly, check package identity, options, mappings, and entry changes, and collect
+diagnostics before replacing it.
+
 For v2.0.8 generated-card changes, expect the default V2 control row to show the
 passive Stability preview badge instead of the old Pause LIVE tile. Refresh or
 re-export generated cards and update pasted Manual-card YAML if the dashboard still
@@ -162,6 +201,8 @@ Check the normal surfaces you already trust:
 - configured outputs
 - unavailable configured entities
 - diagnostics warnings
+- installed HI version and diagnostics schema
+- release-check result when requested
 
 Normal user validation works through ordinary runtime surfaces. Keep safety and
 emergency scenarios real-world safe; diagnostics and reason text are the right support

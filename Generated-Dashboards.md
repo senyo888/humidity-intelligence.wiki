@@ -6,6 +6,13 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
+## v2.0.12 Update
+
+v2.0.12 changes no generated-card bytes. Existing Manual cards need no re-export for
+this update. The humanised Manual explanation comes from backend reason text.
+After installing the package, fully restart Home Assistant and verify loaded identity
+and registration using [HACS and Updates](HACS-and-Updates#v2012-update).
+
 ## Core Rule
 
 Generated dashboards are designed to reflect backend truth.

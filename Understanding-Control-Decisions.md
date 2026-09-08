@@ -53,6 +53,18 @@ Examples:
 When a gate takes authority, the UI is expected to show gate truth so the visible
 reason matches the active decision.
 
+## Manual Output Handover
+
+In v2.0.12, Manual cancels pending ordinary output work and hands control back without
+resetting configured fans, switches, humidifiers, or visual alerts. Humidifier
+reconciliation reports observed-only `manual_hold`; it does not claim an HI command.
+Turning Manual off restores normal AUTO ownership. The reason field explains the
+handover and how to return to AUTO.
+
+CO emergency remains the sole ventilation exception while Manual is active, using
+only configured emergency ventilation outputs. Certified carbon-monoxide alarms
+remain the primary detection and alerting system.
+
 ## Alert Decisions Need Context
 
 Humidity, mould, and condensation alerts are useful only when HI can explain where the

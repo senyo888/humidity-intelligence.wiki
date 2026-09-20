@@ -5,13 +5,27 @@
 This walkthrough is for a normal Home Assistant install where Humidity Intelligence is
 already installed and you are setting it up through the integration UI.
 
-The exact form labels can change between releases. Treat this page as the practical
-manual, while the current README and integration UI carry the release-specific setup
-truth. A documentation issue helps bring the manual back into sync when wording drifts.
+## Version-specific labels
 
-In v2.0.8, setup starts with a welcome page before Frontend Dependencies. That page
-explains the staged setup method so users can save a small, reliable first sensor set
-before deeper Options tuning.
+Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.6** candidate
+uses the labels below; installing it on a main Home Assistant instance does not
+make it a published Stable release.
+
+| Published Stable label | Beta.6 label |
+| --- | --- |
+| Frontend Dependencies | Dashboard add-ons |
+| Global Gates | Operating schedule & limits |
+| Telemetry Inputs / Telemetry Options | Sensors / Sensor settings |
+| Temperature Slope | Temperature change settings |
+| Thresholds & Comfort | Comfort and thresholds |
+| Humidifiers (options menu) | Humidifier control |
+| Air Quality (options menu) | Air quality control |
+| Finish (final options action) | Save changes |
+
+The remaining screenshots show earlier interfaces and are not beta.6 screenshots.
+Stored keys, defaults, strict thresholds and deterministic control are unchanged.
+The first-run welcome page still supports starting with a small sensor set and
+returning to settings for further configuration. Advanced sections remain collapsible.
 
 ## Before You Start
 
@@ -40,10 +54,10 @@ Use the integration entry to open the options workflow.
 Humidity Intelligence setup is deliberately staged:
 
 1. welcome and setup strategy
-2. frontend dependency awareness
-3. global gates
-4. telemetry inputs
-5. temperature slope
+2. Dashboard add-ons
+3. Operating schedule & limits
+4. Sensors
+5. Temperature change settings
 6. zones, starting with optional level display labels
 7. humidifiers
 8. air quality
@@ -65,7 +79,9 @@ such as `/config/humidity_intelligence_cards_v2_mobile.yaml`. HI no longer refre
 that root file. Refresh File Editor after export and use only the new notified
 `/config/humidity_intelligence/ui/...` path.
 
-## Frontend Dependencies
+<a id="frontend-dependencies"></a>
+
+## Dashboard add-ons
 
 This step helps you understand which optional Lovelace cards Home Assistant can see.
 
@@ -76,9 +92,13 @@ resource information, treat that as a UI support signal first.
 If frontend dependency detection is incomplete, continue setup and use generated dashboard
 troubleshooting later. Optional cards must not block the backend control engine.
 
-## Global Gates
+<a id="global-gates"></a>
 
-Global gates decide whether Humidity Intelligence is allowed to act.
+## Operating schedule & limits
+
+This page configures operating schedules, presence conditions and target profiles.
+CO Emergency remains independent and highest priority; these settings are not a
+promise that emergency ventilation stops outside ordinary operating conditions.
 
 Common examples:
 
@@ -101,7 +121,9 @@ refresh, generated-card output detail visibility, and custom humidity target ban
 
 <img src="assets/configuration/options-global-gates-advanced.png" width="760" alt="Global gates advanced tuning options">
 
-## Telemetry Inputs
+<a id="telemetry-inputs"></a>
+
+## Sensors
 
 Telemetry is where HI learns what the home is doing.
 
@@ -127,7 +149,9 @@ generated dashboards.
 
 <img src="assets/configuration/setup-add-telemetry-sensor.png" width="560" alt="Add telemetry sensor form">
 
-## Thresholds and Comfort
+<a id="thresholds-and-comfort"></a>
+
+## Comfort and thresholds
 
 Review comfort mode before tuning individual thresholds. Seasonal mode is the normal
 starting point.
@@ -140,7 +164,9 @@ profile-relative.
 
 <img src="assets/configuration/options-thresholds-comfort-advanced.png" width="760" alt="Thresholds and comfort advanced tuning options">
 
-## Temperature Slope
+<a id="temperature-slope"></a>
+
+## Temperature change settings
 
 Temperature slope helps HI understand direction alongside the current reading.
 
@@ -260,6 +286,30 @@ Advanced visual-indicator controls include thresholds, power entity selection, f
 and flash duration.
 
 <img src="assets/configuration/options-visual-indicator-rule-advanced.png" width="760" alt="Visual indicator rule advanced tuning options">
+
+## Beta.6 monitoring and saving changes
+
+Open **Configure -> Output monitoring -> Monitoring and dashboard view** to enable
+optional monitoring and choose native or adaptive Outputs presentation. Use **Add a
+monitoring rule** to select an output, source, meaning and exact rule. Numeric rules
+use strict below/above comparisons: equality does not match and units are not
+converted. HI does not infer a filter threshold from the source name.
+
+A saved **Filter replacement** meaning is neutral. **Filter replacement suggested**
+appears only when its rule matches. Faults stay explicit, and absent or unavailable
+readings do not establish device health. For current details and resource setup, see
+the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md).
+
+Sensor **Keep sensor changes** and rule confirmation stage edits only. Monitoring
+**Keep changes and return** retains its draft in the main settings session. Only
+**Save changes** persists the options. **Discard this visit's monitoring edits**
+discards that visit's edits while preserving earlier staged settings.
+
+On sensor Cancel confirmation, **Keep editing** returns to the originating form
+with entered values retained. **Close without saving** discards the unsaved session.
+Home Assistant's own close button bypasses this custom confirmation. Saving options
+uses the existing integration reload, which resets in-memory history; it does not
+restart Home Assistant.
 
 ## After Setup
 

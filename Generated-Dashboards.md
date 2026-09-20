@@ -6,6 +6,21 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
+## Unpublished beta.6 candidate
+
+Beta.6 retains backend-owned Stability collection and compact Outputs with native
+controls in an on-demand window. Maintenance suggestions, neutral configured-rule
+names and detail labels are clearer; the frontend does not reinterpret source rules.
+This candidate is not a published Stable release or a HACS update.
+
+Install the complete candidate package and restart Home Assistant. Refresh its
+frontend resource, regenerate mobile/tablet exports and replace the corresponding
+Manual-card content while preserving dashboard-owned styling and unrelated cards.
+Restart resets in-memory Stability collection. No configuration migration is required.
+See the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md)
+for the resource URL, native fallback and rollback instructions. The Stable preview
+description and screenshots below describe earlier releases, not beta.6 UI evidence.
+
 ## v2.0.12 Update
 
 v2.0.12 changes no generated-card bytes. Existing Manual cards need no re-export for

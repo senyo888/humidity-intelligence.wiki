@@ -7,11 +7,11 @@ already installed and you are setting it up through the integration UI.
 
 ## Version-specific labels
 
-Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.6** candidate
+Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.11** candidate
 uses the labels below; installing it on a main Home Assistant instance does not
 make it a published Stable release.
 
-| Published Stable label | Beta.6 label |
+| Earlier label | Current v2.1 label |
 | --- | --- |
 | Frontend Dependencies | Dashboard add-ons |
 | Global Gates | Operating schedule & limits |
@@ -22,8 +22,10 @@ make it a published Stable release.
 | Air Quality (options menu) | Air quality control |
 | Finish (final options action) | Save changes |
 
-The remaining screenshots show earlier interfaces and are not beta.6 screenshots.
-Stored keys, defaults, strict thresholds and deterministic control are unchanged.
+The configuration screenshots below show an earlier layout. The written guidance
+reflects the current v2.1 configuration options. Existing runtime keys and strict
+control thresholds remain compatible; optional output-monitoring settings add their
+own saved rules.
 The first-run welcome page still supports starting with a small sensor set and
 returning to settings for further configuration. Advanced sections remain collapsible.
 
@@ -47,6 +49,8 @@ Open **Settings -> Devices & services -> Humidity Intelligence**.
 
 <img src="assets/configuration/ha-integration-entry-overview-v207.png" width="760" alt="Humidity Intelligence integration overview">
 
+*Earlier layout; written guidance reflects current options.*
+
 Use the integration entry to open the options workflow.
 
 ## The Setup Shape
@@ -62,12 +66,22 @@ Humidity Intelligence setup is deliberately staged:
 7. humidifiers
 8. air quality
 9. alerts
-10. dashboard and post-configuration workflow
+10. **UI Cards**: choose which Manual-card layouts to export
 
 Essentials stay visible first. Expert controls sit in advanced sections so a normal
-setup stays approachable.
+setup stays approachable. **V2 Tablet** is the default export; V2 Mobile, the retained
+deprecated V1 Mobile skin and the View Cards Button are also choices. HI exports
+card fragments; create or open the dashboard in Home Assistant and paste a complete
+fragment into a Manual card. Setup does not create or replace a dashboard.
 
 <img src="assets/configuration/options-menu-configuration-workflow.png" width="560" alt="Humidity Intelligence options menu">
+
+*Earlier menu layout. Current settings include Output monitoring and Save changes.*
+
+After setup, **Configure** opens **Settings** with these sections: Dashboard add-ons,
+Sensors, Operating schedule & limits, Comfort and thresholds, Zones, Humidifier
+control, Air quality control, Alerts, Temperature change settings, Output monitoring,
+and Save changes. Section edits stay in the session until **Save changes**.
 
 When first-run or options regeneration writes card YAML, HI posts the exact
 `/config/humidity_intelligence/ui/...` paths in a notification. Multi-entry
@@ -116,10 +130,14 @@ and generated dashboard should say so.
 
 <img src="assets/configuration/options-global-gates-essential.png" width="760" alt="Global gates essential options">
 
+*Earlier layout; written guidance reflects current options.*
+
 Advanced global-gate controls include the control-loop interval, startup UI mapping
 refresh, generated-card output detail visibility, and custom humidity target bands.
 
 <img src="assets/configuration/options-global-gates-advanced.png" width="760" alt="Global gates advanced tuning options">
+
+*Earlier layout; written guidance reflects current options.*
 
 <a id="telemetry-inputs"></a>
 
@@ -127,15 +145,17 @@ refresh, generated-card output detail visibility, and custom humidity target ban
 
 Telemetry is where HI learns what the home is doing.
 
-At minimum, configure humidity and temperature sensors for active levels. Add
-air-quality telemetry only where you have suitable Home Assistant entities.
+For useful environmental control, configure humidity and temperature sensors for
+active levels. Setup can save a small initial sensor set; missing evidence remains
+explicit until configured inputs are available. Add air-quality telemetry only
+where you have suitable Home Assistant entities.
 
 For each sensor, keep these stable:
 
 - entity
 - type
 - level
-- room label
+- friendly area name (the stored room label)
 
 Assign every sensor to a level and room, even if you mostly care about whole-house
 averages. That gives HI better context for diagnostics, generated cards, and alert
@@ -143,26 +163,36 @@ source explanation.
 
 <img src="assets/configuration/setup-telemetry-inputs-empty.png" width="560" alt="Telemetry inputs before sensors are added">
 
+*Earlier layout; written guidance reflects current options.*
+
 When adding a telemetry sensor, choose the Home Assistant entity, sensor type, level, and
 room label deliberately. Use labels that will still make sense in support reports and
 generated dashboards.
 
 <img src="assets/configuration/setup-add-telemetry-sensor.png" width="560" alt="Add telemetry sensor form">
 
+*Earlier layout; written guidance reflects current options.*
+
 <a id="thresholds-and-comfort"></a>
 
 ## Comfort and thresholds
 
-Review comfort mode before tuning individual thresholds. Seasonal mode is the normal
-starting point.
+This options page sets **Temperature comfort mode** and its custom temperature band.
+Its advanced section also edits the two zones' saved trigger thresholds. Humidity
+seasonal/custom profile selection and custom humidity bands are under **Operating
+schedule & limits**. Keep seasonal profiles unless a deliberate custom band is needed.
 
 <img src="assets/configuration/options-thresholds-comfort-essential.png" width="760" alt="Thresholds and comfort essential options">
+
+*Earlier layout; written guidance reflects current options.*
 
 Advanced threshold controls are for deliberate tuning after observing real behavior.
 Custom comfort values and deterministic zone thresholds should stay explainable and
 profile-relative.
 
 <img src="assets/configuration/options-thresholds-comfort-advanced.png" width="760" alt="Thresholds and comfort advanced tuning options">
+
+*Earlier layout; written guidance reflects current options.*
 
 <a id="temperature-slope"></a>
 
@@ -184,6 +214,8 @@ configured temperature sensors or saved source defaults instead of trapping setu
 hidden validation error.
 
 <img src="assets/configuration/options-temperature-slope-advanced.png" width="760" alt="Temperature slope advanced options">
+
+*Earlier layout; written guidance reflects current options.*
 
 ## Zones
 
@@ -229,11 +261,15 @@ mould-risk, or humidity danger.
 
 <img src="assets/configuration/options-zone-essential.png" width="760" alt="Zone essential options">
 
+*Earlier layout; written guidance reflects current options.*
+
 Advanced zone controls include normal and boost fan levels plus the Current Air Control
 label used by generated cards. These labels are display truth only; they do not create
 new lane decisions.
 
 <img src="assets/configuration/options-zone-advanced.png" width="760" alt="Zone advanced tuning options">
+
+*Earlier layout; written guidance reflects current options.*
 
 ## Humidifiers
 
@@ -245,10 +281,14 @@ dashboard logic.
 
 <img src="assets/configuration/options-humidifier-lane-essential.png" width="760" alt="Humidifier lane essential options">
 
+*Earlier layout; written guidance reflects current options.*
+
 Advanced humidifier controls include lane removal and target-band adjustment. Use them
 only when the humidifier should intentionally offset the active comfort band.
 
 <img src="assets/configuration/options-humidifier-lane-advanced.png" width="760" alt="Humidifier lane advanced tuning options">
+
+*Earlier layout; written guidance reflects current options.*
 
 ## Air Quality
 
@@ -263,10 +303,14 @@ priority issue is active, normal AQ response may wait.
 
 <img src="assets/configuration/options-air-quality-lane-essential.png" width="760" alt="Air quality lane essential options">
 
+*Earlier layout; written guidance reflects current options.*
+
 Advanced AQ controls include lane removal, run duration, fan level, and trigger thresholds.
 Keep AQ thresholds aligned with the sensor semantics you actually trust in Home Assistant.
 
 <img src="assets/configuration/options-air-quality-lane-advanced.png" width="760" alt="Air quality lane advanced tuning options">
+
+*Earlier layout; written guidance reflects current options.*
 
 ## Alerts
 
@@ -282,12 +326,16 @@ They are a notification surface, not a second control engine.
 
 <img src="assets/configuration/options-visual-indicator-rule-essential.png" width="760" alt="Visual indicator rule essential options">
 
+*Earlier layout; written guidance reflects current options.*
+
 Advanced visual-indicator controls include thresholds, power entity selection, flash mode,
 and flash duration.
 
 <img src="assets/configuration/options-visual-indicator-rule-advanced.png" width="760" alt="Visual indicator rule advanced tuning options">
 
-## Beta.6 monitoring and saving changes
+*Earlier layout; written guidance reflects current options.*
+
+## Output monitoring and reusable meanings
 
 Open **Configure -> Output monitoring -> Monitoring and dashboard view** to enable
 optional monitoring and choose native or adaptive Outputs presentation. Use **Add a
@@ -300,6 +348,26 @@ appears only when its rule matches. Faults stay explicit, and absent or unavaila
 readings do not establish device health. For current details and resource setup, see
 the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md).
 
+Monitoring starts disabled with native presentation. Adaptive presentation needs
+the packaged `/humidity_intelligence/hi-adaptive-output-card.js` dashboard resource
+registered as a JavaScript module, plus a fresh card export and complete YAML
+replacement. Monitoring never commands devices or changes lane priority.
+
+**Manage reusable meanings** opens the entry's **Reusable monitoring meanings**
+library. Add a plain-text name, an existing classification and optional **What to do**
+guidance; each source keeps its own exact detection rule. Names allow up to 80
+characters, guidance up to 240 characters and the library up to 32 meanings. Rename,
+reclassification and deletion show affected rules for review. An in-use meaning
+needs an explicit replacement or removal of its rules. Missing definitions and
+unavailable sources remain incomplete evidence, never clear monitoring.
+
+**Import companion rules** is an explicit, previewed import from an eligible
+companion bound to this HI entry. It does not modify or disable the companion and
+does not import its pending historical observation custody. Validate any migration
+before separately changing companion operation.
+
+## Saving and cancelling
+
 Sensor **Keep sensor changes** and rule confirmation stage edits only. Monitoring
 **Keep changes and return** retains its draft in the main settings session. Only
 **Save changes** persists the options. **Discard this visit's monitoring edits**
@@ -311,19 +379,37 @@ Home Assistant's own close button bypasses this custom confirmation. Saving opti
 uses the existing integration reload, which resets in-memory history; it does not
 restart Home Assistant.
 
+**Return without changing** cancels a nested meaning editor. Leaving the monitoring
+preview confirmation unchecked discards only that proposed change. Renamed entities
+or changed registry identities need explicit review; a saved meaning cannot confer
+another device's identity or rule.
+
+Stability has no frontend score-setting form. It reads configured environmental
+evidence and saved thresholds; the [Stability guide](Stability-Score) explains its
+baseline, availability, rounding and caps. Neither a custom monitoring meaning nor
+its guidance changes that calculation. To change only the badge display, hold the
+Stability badge itself. The preference belongs to your signed-in account and HI
+entry, rather than this settings form; tap details and backend collection continue.
+
 ## After Setup
 
 After setup:
 
 1. confirm the integration loads in **Settings -> Devices & services**
 2. check the main HI entities
-3. open the generated dashboard
-4. run the supported card export or refresh flow if needed
+3. open the notified YAML export and add or replace a Manual card in your dashboard
+4. refresh/export and replace the complete pasted YAML after relevant mapping or UI changes
 5. download diagnostics if anything looks off
 
 For UI-specific symptoms, see [Troubleshooting Generated UI](Troubleshooting-Generated-UI).
 
 For support reports, see [Getting Help](Getting-Help).
+
+The current flow is defined by repository
+[config_flow.py](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/config_flow.py),
+[monitoring options](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/adaptive_output/options.py)
+and [form labels](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/strings.json).
+Those sources own behavior; this walkthrough is support guidance.
 
 ---
 

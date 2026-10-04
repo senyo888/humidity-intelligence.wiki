@@ -12,6 +12,15 @@ Humidity Intelligence is included in the HACS default integration repository. Th
 button opens its HACS entry; select **Download** or **Update** there. It does not install
 or restart Home Assistant automatically.
 
+## Current candidate boundary
+
+Published Stable is v2.0.12. The public patch branch carries the unpublished
+v2.1.0-beta.11 source, advancing beta.10 with score-presentation polish. A source
+push does not create a GitHub Release or HACS update. After any authorized candidate installation, verify
+the loaded package, regenerate and replace changed Manual cards, and refresh the
+frontend. Restart/reload resets in-memory Stability history. See
+[candidate validation](Release-Validation-for-Users#v21-candidate-checks).
+
 ## First Checks
 
 Check:

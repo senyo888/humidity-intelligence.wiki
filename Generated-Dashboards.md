@@ -6,12 +6,14 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
-## Unpublished beta.6 candidate
+## Unpublished v2.1 candidate
 
-Beta.6 retains backend-owned Stability collection and compact Outputs with native
-controls in an on-demand window. Maintenance suggestions, neutral configured-rule
-names and detail labels are clearer; the frontend does not reinterpret source rules.
-This candidate is not a published Stable release or a HACS update.
+The v2.1.0-beta.11 source includes backend-owned Stability scores and history,
+recorded environmental badge charts, optional adaptive Outputs with native controls,
+and reusable monitoring meanings. Current source polish simplifies the expanded
+score explanation and improves the existing score-history view. All scoring,
+deductions, ceilings and reasons stay backend-owned. Published Stable remains
+v2.0.12; source changes alone do not establish a release or HACS update.
 
 Install the complete candidate package and restart Home Assistant. Refresh its
 frontend resource, regenerate mobile/tablet exports and replace the corresponding
@@ -19,7 +21,17 @@ Manual-card content while preserving dashboard-owned styling and unrelated cards
 Restart resets in-memory Stability collection. No configuration migration is required.
 See the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md)
 for the resource URL, native fallback and rollback instructions. The Stable preview
-description and screenshots below describe earlier releases, not beta.6 UI evidence.
+description below concerns earlier releases. See [Stability Score](Stability-Score)
+for the current explanation and history view.
+
+The small **UI current** indicator compares the rendered layout revision with the
+backend-compatible target. Amber means a known mismatch; grey means verification is
+unavailable. It cannot prove that you replaced YAML, cleared cache or refreshed
+mapping choices. Use the [UI revision contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/ui-revision-status.md).
+
+HI-owned details and adaptive Outputs retain touch/keyboard opening, manual
+dismissal and two-minute inactivity closing. Native Home Assistant more-info and
+the shared native Outputs expander keep their own behavior.
 
 ## v2.0.12 Update
 
@@ -90,11 +102,9 @@ with an HI card fragment.
 action. HI does not create, register, replace, or remove Home Assistant dashboards;
 the supported workflow is the exported Manual-card YAML above.
 
-For exact live `2.0.10-beta.7` visual examples captured after that full replacement
-and refresh sequence, see [UI Gallery](UI-Gallery). The Wiki Gallery is browseable
-documentation; canonical YAML and contribution review remain in the repository
-`ui-gallery/` directory. The captures demonstrate package-and-card UI truth, not
-soak or release approval.
+Browse [UI Gallery](UI-Gallery) to choose a layout and see the card in use.
+Canonical YAML and contribution review remain in the repository's `ui-gallery/`
+directory.
 
 ## Optional Frontend Cards
 
@@ -105,10 +115,16 @@ When a frontend dependency is missing or Home Assistant exposes limited Lovelace
 resource information, start with the dashboard/support path first. The backend control
 engine has its own runtime evidence surfaces.
 
-The default V2 control row uses a passive Stability preview badge instead of the old
-Pause LIVE tile. The badge reads future diagnostics when present, degrades when absent,
-while score calculation, lane selection, sensor creation, and output writes stay with
-the backend/runtime paths.
+Published v2.0.x cards use the passive Stability preview. The v2.1 candidate uses
+backend schema 3/formula 4 and opens score details in a native dialog, with Diagnostics
+more-info as the compatibility fallback. See [Stability Score](Stability-Score) for
+deductions, collection, real history, gaps and reset behavior. Missing or malformed
+payloads show no score; the card never derives a replacement value.
+
+Hold Stability to switch between its normal display and **Disabled**. The badge
+stays visible, and tap details, scoring and history continue. Home Assistant saves
+the choice for your account and that HI entry across your sessions. Hold again to
+restore it; other accounts and entries are unaffected.
 
 ## Common Symptoms
 

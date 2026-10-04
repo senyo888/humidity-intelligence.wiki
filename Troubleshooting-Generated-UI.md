@@ -13,6 +13,29 @@ If the UI looks wrong, start by separating three things:
 
 That keeps a dashboard symptom from being misread as a control-engine failure.
 
+## v2.1 score and history checks
+
+Check the headline and the explanation separately: total deductions produce the
+calculated score, while clamping, integer rounding and protective ceilings explain
+the displayed score. A higher ceiling never raises a lower score. Missing arithmetic
+or history stays unavailable; it should not be repaired with a card-side calculation.
+
+Score history contains only retained ten-minute observations and resets on
+restart/reload. Gaps and partial coverage are expected when observations are missing;
+other badge charts can still have Recorder history. Open a fresh details snapshot
+after new evidence arrives. If a dialog does not open, use Diagnostics more-info and
+check [the current interaction contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/ui-interactions.md).
+
+The UI revision indicator verifies rendered layout compatibility, not pasted-YAML
+replacement, mapping freshness or cache clearance. Follow the full
+[refresh/export sequence](Generated-Dashboards) for a changed card.
+
+If Stability says **Disabled**, hold the badge to restore the score display. This
+is your saved display preference for that HI entry; it does not stop collection,
+history or control. Tap still opens details. **Display preference unavailable** or
+**Save unconfirmed** means the choice could not be read or confirmed; check the
+connection and retry. Do not treat those labels as a device fault or health result.
+
 ## Quick Checks
 
 1. Check the active HI runtime mode and reason text.
@@ -96,8 +119,8 @@ Before deleting one:
 5. refresh the file view and verify the current card/report remains available
 
 Do not delete an entire owned directory, use wildcards, follow a symlink/non-regular
-object, or manually delete `/config/dashboards/<url_path>.yaml`. Registered dashboards
-must be removed through HI's previewed cleanup or Home Assistant dashboard management.
+object, or manually delete `/config/dashboards/<url_path>.yaml`. Manage registered
+dashboards through Home Assistant; HI's file purge does not remove dashboards.
 Deleting an otherwise unused retained file does not require a restart.
 
 If a v2.0.8 dashboard still shows the old Pause LIVE tile, you are looking at stale

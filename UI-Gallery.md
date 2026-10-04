@@ -24,63 +24,54 @@ requirements, or release state.
 For a real Home Assistant install, prefer cards exported by
 `humidity_intelligence.dump_cards` so placeholders match your generated entities.
 
-The V2 dashboard previews below are exact live `2.0.10-beta.7` captures. Home
-Assistant was restarted, the beta.7 cards were freshly exported with `dump_cards` or
-`view_cards`, the complete Manual-card YAML was replaced, and the
-dashboard/browser cache was refreshed before capture.
-
-They are package-and-card UI evidence only. They do not prove soak completion,
-Stable approval, release approval, or HACS publication. The two before/after images
-are editorial comparisons built from refreshed beta.7 UI evidence, not continuous
-playback records.
+See the [UI guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/README.md)
+for current card behavior and the
+[candidate gallery](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery)
+for the matching YAML.
 
 ## Default V2 Mobile AQ
 
-![Default V2 Mobile AQ](assets/ui-gallery/default-v2-mobile-aq.png)
+![Air-quality response](assets/ui-v2.1/air-quality-response.png)
 
-- Style: mobile-first V2 control surface with air-quality lane active state
-- Optimised for: phones and narrow dashboard panels
-- Source template: [`custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml)
+- Example: V2 Mobile YAML, optimised for phones and narrow dashboard panels
+- Shown here: air-quality response
+- [Current template](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml)
+- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-mobile-aq)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
-- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-mobile-aq), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-mobile-aq/card.yaml)
 
 ## Default V2 Tablet Zone 1 Cooking
 
-![Default V2 Tablet Zone 1 Cooking](assets/ui-gallery/default-v2-tablet-zone-1-cooking.jpg)
-
-- Style: tablet-friendly V2 control surface with the Zone 1 cooking lane selected
-- Optimised for: tablets, wall panels, and wider dashboard views
-- Source template: [`custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml`](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml)
+- Example: V2 Tablet YAML for tablets, wall panels and wider dashboard views
+- [Current template](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml)
+- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-tablet-zone-1-cooking)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
-- Canonical files: [example notes](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-tablet-zone-1-cooking), [card YAML](https://github.com/senyo888/humidity-intelligence/blob/main/ui-gallery/default-v2-tablet-zone-1-cooking/card.yaml)
 
-## The simple reason
+## Everyday monitoring and humidification
 
-The alert logic and deterministic lane order are unchanged. These editorial
-comparisons show how beta.7 connects the same backend facts into explanations that
-are easier to scan.
+Normal monitoring keeps the readings and reason visible even when no ventilation
+response is selected. Humidifier demand is independent of the ventilation lane.
 
-![Alert reason before and after](assets/ui-gallery/comparison-alert-reason-before-after.png)
+<img src="assets/ui-v2.1/normal-monitoring.png" width="320" alt="Normal monitoring with environmental readings and Stability score">
+<img src="assets/ui-v2.1/humidification-active.png" width="320" alt="Humidification active while ventilation remains in Normal">
 
-*The same alert decision: what triggered it, which zone responds, and why HI selected it.*
+## Output monitoring
 
-![Reason field before and after](assets/ui-gallery/comparison-reason-field-before-after.png)
+The output summary shows what Home Assistant reports and highlights configured
+monitoring conditions. Missing monitoring remains visible; an On state alone does
+not prove the device is physically doing its job.
 
-*What happened, why it happened, and what HI is doing.*
+<img src="assets/ui-v2.1/output-monitoring-summary.png" width="320" alt="Output monitoring summary showing active outputs and reported conditions">
 
-## More 2.0.10-beta.7 states
+For alerts and operating gates, see [Understanding Control Decisions](Understanding-Control-Decisions).
+For collection progress, deductions and history, see [Stability Score](Stability-Score).
 
-| State | Public preview |
-| --- | --- |
-| Manual override — HI steps back and says so | <img src="assets/ui-gallery/mobile-manual-override-active.jpg" width="260" alt="Live beta.7 Manual override state"> |
-| Disabled — automatic control is intentionally off | <img src="assets/ui-gallery/mobile-automatic-control-disabled.jpg" width="260" alt="Live beta.7 automatic control disabled state"> |
-| Output fault — uncertainty remains visible | <img src="assets/ui-gallery/tablet-aq-humidifier-fault.jpg" width="260" alt="Live beta.7 AQ response with a humidifier output fault"> |
-| Bathroom response — room, zone, and observed output together | <img src="assets/ui-gallery/mobile-zone2-bathroom-output-on.jpg" width="260" alt="Live beta.7 Zone 2 bathroom response with observed output on"> |
-| High-humidity alert — danger, source, zone, and response stay explicit | <img src="assets/ui-gallery/mobile-high-humidity-alert.jpg" width="260" alt="Live beta.7 high-humidity alert response"> |
-| Monitoring honestly when an output is unknown | <img src="assets/ui-gallery/mobile-monitoring-output-unknown.jpg" width="260" alt="Live beta.7 monitoring state with an unknown humidifier output"> |
+<details>
+<summary>Earlier layout previews</summary>
 
-The Monitoring/Unknown source is lower resolution, so it is supporting state evidence
-rather than a primary README or site image.
+- [v2.0.10-beta.7 Mobile AQ layout](assets/ui-gallery/default-v2-mobile-aq.png)
+- [v2.0.10-beta.7 Tablet cooking layout](assets/ui-gallery/default-v2-tablet-zone-1-cooking.jpg)
+
+</details>
 
 ## Default V1 Mobile
 

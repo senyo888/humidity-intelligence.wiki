@@ -21,6 +21,33 @@ thresholds, and service names remain compatible. Existing Manual cards must be
 refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
 guidance and performs no dashboard writes.
 
+## v2.1 candidate checks
+
+The v2.1.0-beta.11 candidate remains unpublished. If you are testing it, use these
+checks after installing the complete package.
+
+- Verify the loaded complete package identity and registration after restart.
+- Export and replace complete mobile/tablet Manual-card YAML, refresh the frontend,
+  and compare the rendered revision with the backend-compatible target.
+- Confirm the headline, individual deductions, total and single calculation agree
+  with backend evidence; read rounding, clamp and ceiling explanations separately.
+- Check the existing score-history expander at narrow and wide widths, including
+  real gaps, partial, empty and unavailable states. Restart/reload resets this
+  history; never seed a live instance to simulate evidence.
+- Hold Stability to disable and restore its display. Confirm the badge stays visible,
+  tap still opens details, and the preference survives refresh for the same user and
+  HI entry. Other accounts/entries and backend history/control must remain unaffected.
+  Read/save failures need explicit status feedback rather than an apparent success.
+- Verify existing native controls, touch/keyboard opening and dismissal, and
+  optional monitoring/custom meanings without using a display check to actuate outputs.
+- Keep exact source/package validation, user-reported behavior and fresh runtime
+  observation separate.
+
+No configuration/entity migration is required by the presentation polish. Canonical
+tests, review, version/UI governance and explicit maintainer decisions determine
+release readiness. HA Lab evidence is optional advisory context and cannot become
+a release, promotion, tag, merge or publication gate.
+
 ## v2.0.11 — Poetic Justice Published Stable
 
 v2.0.11 was published on 11 August 2026. Check the versions offered through the HACS

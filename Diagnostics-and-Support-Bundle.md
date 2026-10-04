@@ -7,6 +7,22 @@ reason text, generated dashboard state, and diagnostics. When something is confu
 the diagnostics bundle gives maintainers the fastest clean view of what Home Assistant
 and Humidity Intelligence can actually see.
 
+## v2.1 candidate evidence
+
+The unpublished v2.1.0-beta.11 candidate adds backend-owned Stability and optional
+output-monitoring evidence while retaining native diagnostics schema `1` and its
+privacy boundary. The existing `v205_release_check` name also accepts the v2.1.0
+beta/rc/stable version line; this support does not establish publication.
+
+On the live Diagnostics entity, Stability details include a dedicated unrecorded
+payload for score history and a compact readable summary. Downloaded support
+diagnostics remain sanitized; they are not a raw history archive. Review score
+availability, deductions, rounding/ceilings and evidence separately from control
+reason and observed output state. Missing evidence is not a healthy result.
+Use [Stability Score](Stability-Score) and the
+[output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md)
+for interpretation. Restart/reload clears in-memory Stability history.
+
 ## Download Diagnostics
 
 In Home Assistant:
@@ -28,8 +44,8 @@ The diagnostics bundle helps answer practical questions quickly:
 - which Humidity Intelligence version is installed
 - which Home Assistant version is running
 - which feature areas are configured
-- which telemetry, gate, zone, humidifier, air-quality, alert, and output entities are
-  selected
+- configuration and aggregate availability for telemetry, gates, zones, humidifiers,
+  air quality, alerts and outputs, within the diagnostics redaction boundary
 - whether configured entities are unavailable or unknown
 - what runtime mode/lane is currently active
 - what the reason text says
@@ -72,7 +88,7 @@ restart, use `custom_components.humidity_intelligence.version` and
 `data.integration.integration_version` rereads the on-disk manifest and is only a
 cross-check. Confirm the entry is loaded and entities/services are registered before
 collecting runtime evidence. The historical `v205_release_check` service now accepts the
-v2.0.5-v2.0.12 beta/rc/stable line; its name, admin gate, report path, runtime/device-
+v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
 read-only scope, and physical-output limitation remain unchanged.
 
 ## HI Support Bundle Inspector

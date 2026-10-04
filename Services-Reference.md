@@ -176,7 +176,7 @@ data:
 ```
 
 `v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.12 beta/rc/stable line. It can verify generated-card visibility, cached
+v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under

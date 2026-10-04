@@ -9,9 +9,8 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-The v2.0.11 **Poetic Justice** tag and non-prerelease GitHub Release were published
-on 11 August 2026. Humidity Intelligence was subsequently included in the HACS
-default integration repository and is available directly in HACS. Users should still
+Published Stable is **v2.0.12**, released on 9 September 2026. Humidity Intelligence
+is included in the HACS default integration repository. Users should still
 check the version offered by HACS and the version actually installed in Home Assistant
 after a full restart.
 
@@ -20,13 +19,23 @@ and the versions offered in HACS. The source manifest identifies a package; a br
 merge alone does not establish publication. After updating, verify the loaded
 integration identity as described in [HACS and Updates](HACS-and-Updates).
 
-The README keeps its introduction and project support open, with later sections
-available through expandable headings. This Wiki remains the detailed support manual.
+The README provides installation and current release summaries. This Wiki remains
+the detailed support manual.
 
 This Wiki contains v2.0.9 migration guidance, published v2.0.10 and v2.0.11 update
 guidance, v2.0.12 update and validation guidance, and Support Bundle
 Inspector guidance. Package availability begins only when the matching GitHub Release
 and HACS update path are available.
+
+## v2.1 — Unpublished candidate
+
+The public candidate is v2.1.0-beta.11. It includes backend-owned observational
+[Stability scores and history](Stability-Score), optional output monitoring and
+reusable meanings, recorded badge histories and V2 touch interactions. Current
+source polish simplifies score deductions and improves the score-history expander.
+See [Configuration Walkthrough](Configuration-Walkthrough) for current settings and
+[Generated Dashboards](Generated-Dashboards) for export and compatibility guidance.
+The candidate remains separate from published Stable and HACS availability.
 
 ## v2.0.12 — Maintenance Update
 
@@ -105,6 +114,9 @@ the repository when behavior matters.
 
 - [Understanding Control Decisions](Understanding-Control-Decisions)
   How HI chooses one explainable lane per cycle.
+
+- [Stability Score](Stability-Score)
+  How v2.1 collection, deductions, ceilings, movement and recorded history are shown.
 
 - [Why Environmental Stability Matters](Why-Environmental-Stability-Matters)
   Why humidity, condensation, dry air, sleep comfort, and property protection

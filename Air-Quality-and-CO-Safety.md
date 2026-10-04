@@ -81,6 +81,16 @@ reliable sensor is configured.
 CO2 and carbon monoxide are separate telemetry types with different safety meanings.
 Treating them separately keeps the reason panel clearer.
 
+## AQ evidence in the v2.1 Stability score
+
+The unpublished v2.1 candidate observes enabled individual CO2, PM2.5 and VOC
+conditions per level, using configured IAQ only when that level has no individual
+conditions enabled. Missing selected inputs remain incomplete evidence. Routine
+non-CO AQ adds a recoverable deduction of up to 12 points; six observed-clear hours
+remove it and missing evidence pauses recovery. CO and danger protections retain
+their separate ceilings. These scoring rules do not change the engine's configured
+AQ triggers, lane priority or output commands. See [Stability Score](Stability-Score).
+
 ## Carbon Monoxide Safety
 
 > [!WARNING]

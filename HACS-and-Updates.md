@@ -14,11 +14,13 @@ or restart Home Assistant automatically.
 
 ## Current candidate boundary
 
-Published Stable is v2.0.12. The public patch branch carries the unpublished
-v2.1.0-beta.11 source, advancing beta.10 with score-presentation polish. A source
-push does not create a GitHub Release or HACS update. After any authorized candidate installation, verify
+Published Stable is v2.0.12. The v2.1.0-beta.12 source candidate updates the Autumn
+target band and recent Stability movement, with UI revision 7 for both V2 layouts.
+A source push does not create a GitHub Release or HACS update. After any authorized
+candidate installation, fully restart Home Assistant and verify
 the loaded package, regenerate and replace changed Manual cards, and refresh the
-frontend. Restart/reload resets in-memory Stability history. See
+frontend. No configuration migration is required. Restart/reload resets in-memory
+Stability history. See
 [candidate validation](Release-Validation-for-Users#v21-candidate-checks).
 
 ## First Checks

@@ -9,7 +9,7 @@ and Humidity Intelligence can actually see.
 
 ## v2.1 candidate evidence
 
-The unpublished v2.1.0-beta.11 candidate adds backend-owned Stability and optional
+The unpublished v2.1.0-beta.12 candidate includes backend-owned Stability and optional
 output-monitoring evidence while retaining native diagnostics schema `1` and its
 privacy boundary. The existing `v205_release_check` name also accepts the v2.1.0
 beta/rc/stable version line; this support does not establish publication.

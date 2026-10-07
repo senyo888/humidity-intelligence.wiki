@@ -23,12 +23,18 @@ guidance and performs no dashboard writes.
 
 ## v2.1 candidate checks
 
-The v2.1.0-beta.11 candidate remains unpublished. If you are testing it, use these
+The v2.1.0-beta.12 candidate remains unpublished. If you are testing it, use these
 checks after installing the complete package.
 
 - Verify the loaded complete package identity and registration after restart.
 - Export and replace complete mobile/tablet Manual-card YAML, refresh the frontend,
-  and compare the rendered revision with the backend-compatible target.
+  and verify revision 7 for both V2 layouts against the backend-compatible target.
+- Check the active target profile: Autumn is 50–60%, above 60% is above target and
+  humidity danger remains at 64%. Custom 50–60% derives 67.5% high risk; it is a
+  different profile. There is no new danger-threshold override.
+- Compare recent net score movement and its actual reference time with the latest
+  update colour. Expiry alone must not claim a new measured improvement. Use existing
+  observations; do not seed scores or alter household humidity for this check.
 - Confirm the headline, individual deductions, total and single calculation agree
   with backend evidence; read rounding, clamp and ceiling explanations separately.
 - Check the existing score-history expander at narrow and wide widths, including
@@ -43,7 +49,8 @@ checks after installing the complete package.
 - Keep exact source/package validation, user-reported behavior and fresh runtime
   observation separate.
 
-No configuration/entity migration is required by the presentation polish. Canonical
+No configuration/entity migration is required. The revised Autumn band can change
+target-relative mould interpretation and humidifier start/recovery. Canonical
 tests, review, version/UI governance and explicit maintainer decisions determine
 release readiness. HA Lab evidence is optional advisory context and cannot become
 a release, promotion, tag, merge or publication gate.

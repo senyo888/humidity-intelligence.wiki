@@ -2,8 +2,8 @@
 
 # Stability Score
 
-This guide describes the implemented v2.1.0-beta.11 candidate and its current source
-polish. Published Stable remains v2.0.12. The
+This guide describes the unpublished v2.1.0-beta.12 candidate. Published Stable
+remains v2.0.12. The
 [canonical Stability contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/stability-score-accepted-baseline.md)
 owns calculation and compatibility; this Wiki explains the user experience.
 
@@ -85,10 +85,25 @@ ceilings. The canonical contract contains the exact lookback and coverage rules.
 
 ## Movement and score history
 
-The retained movement arc tracks signed score movement, not elapsed time. A rise
-uses green; a fall uses orange/red. Intensity follows the point change per update,
-independently of which side of the ring the arc occupies. Missing required evidence
-breaks the comparison chain; recovery starts a new valid comparison baseline.
+The arc compares the current displayed score with an actual recorded reference
+within the last 60 minutes. Clockwise means a net gain; counterclockwise means a net
+loss. The backend keeps the first publication in each ten-minute slot, at most
+seven references, and uses the oldest one still in the window. The details show
+its timestamp and the actual comparison interval; a full hour is not assumed.
+
+LED colour describes the **latest update**: green for a rise, orange/red for a fall,
+and neutral for unchanged. For example, 49 → 54 → 52 gives a recent net gain of
+3 points but a latest fall of 2 points, so a clockwise arc can be orange. This is
+an illustrative score sequence, not a humidity measurement or a scoring formula.
+The headline and halo still describe the 72-hour composite score; recent improvement
+can coexist with a Poor score or poor current humidity. Read the humidity and reason
+panels for current conditions.
+
+Older references expire on the next backend update. That can change the arc without
+a new score change; the details explain the advancing reference, and an unchanged
+latest score stays neutral. Missing scores or a publication gap over eleven minutes
+start a fresh baseline. Scoring, sampled history and the saved display preference
+are unchanged.
 
 Open the existing **Score history** expander at the bottom of the details to inspect
 recorded ten-minute samples. The graph and time context use only available
@@ -108,7 +123,8 @@ After updating the integration, fully restart Home Assistant, run
 `refresh_ui`, obtain fresh `dump_cards` or `view_cards` exports, replace the complete
 Manual-card YAML and refresh the frontend. Restore package and saved dashboard YAML
 separately for rollback. No configuration or entity migration is required by the
-score-presentation polish.
+beta.12 update. Both V2 layouts use UI revision 7, superseding revisions 1–6;
+stamp schema/generator 1 and Stability schema 3/formula 4 remain.
 
 Use [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) for support.
 Check screenshots and exports for private information before sharing. The score

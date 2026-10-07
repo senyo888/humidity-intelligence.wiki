@@ -8,10 +8,11 @@ configured telemetry, mappings, diagnostics, and reason text.
 
 ## Unpublished v2.1 candidate
 
-The v2.1.0-beta.11 source includes backend-owned Stability scores and history,
+The v2.1.0-beta.12 source includes backend-owned Stability scores and history,
 recorded environmental badge charts, optional adaptive Outputs with native controls,
-and reusable monitoring meanings. Current source polish simplifies the expanded
-score explanation and improves the existing score-history view. All scoring,
+and reusable monitoring meanings. Its Stability arc shows recent net score change
+over at most 60 minutes, while LED colour describes the latest update. The halo
+still classifies the 72-hour score; current humidity has its own display. All scoring,
 deductions, ceilings and reasons stay backend-owned. Published Stable remains
 v2.0.12; source changes alone do not establish a release or HACS update.
 
@@ -25,7 +26,8 @@ description below concerns earlier releases. See [Stability Score](Stability-Sco
 for the current explanation and history view.
 
 The small **UI current** indicator compares the rendered layout revision with the
-backend-compatible target. Amber means a known mismatch; grey means verification is
+backend-compatible target. Beta.12 uses revision 7 for both V2 layouts, superseding
+revisions 1–6; stamp schema and generator remain 1. Amber means a known mismatch; grey means verification is
 unavailable. It cannot prove that you replaced YAML, cleared cache or refreshed
 mapping choices. Use the [UI revision contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/ui-revision-status.md).
 

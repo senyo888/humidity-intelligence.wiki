@@ -7,7 +7,7 @@ already installed and you are setting it up through the integration UI.
 
 ## Version-specific labels
 
-Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.11** candidate
+Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.12** candidate
 uses the labels below; installing it on a main Home Assistant instance does not
 make it a published Stable release.
 
@@ -23,9 +23,10 @@ make it a published Stable release.
 | Finish (final options action) | Save changes |
 
 The configuration screenshots below show an earlier layout. The written guidance
-reflects the current v2.1 configuration options. Existing runtime keys and strict
-control thresholds remain compatible; optional output-monitoring settings add their
-own saved rules.
+reflects the current v2.1 configuration options. Existing saved keys remain
+compatible. Beta.12 changes the built-in Autumn target band; optional output
+monitoring retains its own saved rules. Screenshot values are examples, not current
+profile defaults.
 The first-run welcome page still supports starting with a small sensor set and
 returning to settings for further configuration. Advanced sections remain collapsible.
 
@@ -124,6 +125,19 @@ Common examples:
 
 Start with recommended defaults unless you already know the home needs a different
 control window or target profile.
+
+For the beta.12 built-in **Autumn** profile, 50–60% is in target, readings above 60%
+are above target, and 64% or higher meets the humidity-danger threshold. Automatic
+mode selects Autumn during September–November; explicit Autumn selection uses the
+same profile. The target band affects humidifier start/recovery and target-relative
+mould interpretation. No new danger-threshold setting is added.
+
+Use **Custom** only when you want its separate profile calculation. Under advanced
+settings, a custom low of 50% and high of 60% derives high risk at **67.5%**, rather
+than the built-in Autumn value. Return to the settings menu and use **Save changes**
+to persist the staged settings. Existing custom bands keep their derivation. HI profile
+boundaries are not universal safe humidity cutoffs; current readings, temperature,
+condensation/mould context and backend reasons remain relevant.
 
 Important: gates are visible runtime truth. If a gate blocks control, the reason panel
 and generated dashboard should say so.

@@ -29,10 +29,11 @@ and HACS update path are available.
 
 ## v2.1 — Unpublished candidate
 
-The public candidate is v2.1.0-beta.11. It includes backend-owned observational
+The current source candidate is v2.1.0-beta.12. It includes backend-owned observational
 [Stability scores and history](Stability-Score), optional output monitoring and
-reusable meanings, recorded badge histories and V2 touch interactions. Current
-source polish simplifies score deductions and improves the score-history expander.
+reusable meanings, recorded badge histories and V2 touch interactions. Beta.12 sets
+Autumn targets to 50–60% with danger still at 64%, and bounds recent score movement
+to actual references within 60 minutes. Both V2 layouts use UI revision 7.
 See [Configuration Walkthrough](Configuration-Walkthrough) for current settings and
 [Generated Dashboards](Generated-Dashboards) for export and compatibility guidance.
 The candidate remains separate from published Stable and HACS availability.

@@ -101,7 +101,11 @@ uses target-relative states such as:
 - above target
 - high risk
 
-That keeps the reason panel closer to how the home actually behaves across seasons.
+In beta.12, built-in Autumn uses 50–60% as its target band. Above 60% is above
+target; 64% or higher meets the humidity-danger threshold. These profile boundaries
+are not universal safe cutoffs. A custom 50–60% band derives 67.5% high risk and is
+not equivalent to selecting Autumn. See [profile settings](Configuration-Walkthrough#operating-schedule--limits).
+Lane selection still depends on backend evidence, source/zone resolution and gates.
 
 ## Air Quality Is Real But Lower Priority
 

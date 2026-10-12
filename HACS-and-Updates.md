@@ -14,14 +14,11 @@ or restart Home Assistant automatically.
 
 ## v2.1.0 Update
 
-Release preparation uses the reviewed v2.1.0 source on `main`. Published Stable
-remains **v2.0.12** while that release is being prepared. The
-[tag records](https://github.com/senyo888/humidity-intelligence/tags) identify source;
-[GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases) record
-publication. A source tag or draft Release is not a published update. Check the
-published release and the version offered in HACS before downloading.
+**[v2.1.0 — Stability Score](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**
+was published on 12 October 2026 and is the current Stable release. HACS visibility
+can lag behind publication. Check that HACS offers **v2.1.0** before downloading.
 
-When the final package is available:
+To update:
 
 1. Keep a restorable backup of the complete prior package, relevant entry settings,
    monitoring custody and saved dashboard/card YAML. Keep package backups outside

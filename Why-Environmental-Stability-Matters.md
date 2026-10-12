@@ -34,8 +34,9 @@ imbalance, and an improving condition from one that has stayed consistently sett
 The useful part is the explanation: open the badge to inspect deductions, evidence
 and recorded history. Missing observations stay visible, so the score can be read in
 context rather than treated as a guarantee. Current alerts, device status and HI's
-reason for controlling an output remain separate. This is part of the v2.1 release
-source being prepared for publication; check GitHub Releases and HACS for availability.
+reason for controlling an output remain separate. This is included in
+[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0), published
+on 12 October 2026. Check the version offered in HACS before updating.
 
 ## Why Evenings And Nights Matter
 

@@ -25,9 +25,9 @@ guidance and performs no dashboard writes.
 
 ## v2.1.0 Update Validation
 
-Published Stable remains v2.0.12 while the v2.1.0 release is being prepared. Check
-[GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases) and HACS
-for availability. After installing the complete package, perform a **full Home
+[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) is the
+current Stable release, published on 12 October 2026. Confirm that HACS offers the
+expected version. After installing the complete package, perform a **full Home
 Assistant restart** and verify both loader identity fields in
 [HACS and Updates](HACS-and-Updates#v210-update). RC.1 installation reports do not
 establish final-package registration.

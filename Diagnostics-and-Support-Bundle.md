@@ -27,7 +27,9 @@ Stability uses schema 3/formula 4, separately from native diagnostics schema 1.
 `count/303` measures progress toward the sample minimum, not guaranteed eligibility;
 `count/432` is rolling coverage. Native Activity is not a telemetry panel. Detailed
 local monitoring payloads can contain entity references; review or sanitize exports
-before sharing. Published Stable remains v2.0.12 while v2.1.0 awaits publication.
+before sharing. The current Stable release is
+[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0), published
+on 12 October 2026.
 
 ## Download Diagnostics
 

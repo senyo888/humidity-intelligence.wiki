@@ -9,7 +9,8 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-Published Stable is **v2.0.12**, released on 9 September 2026. Humidity Intelligence
+Published Stable is **[v2.1.0 — Stability Score](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**,
+released on 12 October 2026. Humidity Intelligence
 is included in the HACS default integration repository. Users should still
 check the version offered by HACS and the version actually installed in Home Assistant
 after a full restart.
@@ -22,13 +23,11 @@ integration identity as described in [HACS and Updates](HACS-and-Updates).
 The README introduces HI and the current release. This Wiki contains the longer
 configuration, migration, service and troubleshooting guides.
 
-Published Stable remains **v2.0.12** while the **v2.1.0 release is being prepared**.
-Package availability begins only when the matching GitHub Release and HACS update
-path are available. A tag or unpublished release draft is not a published release.
-
-Preparation checkpoint, 12 October 2026: the [v2.1.0 source tag](https://github.com/senyo888/humidity-intelligence/tree/v2.1.0)
-identifies reviewed main commit `6da820967173d3d29910c909a3a2a688965aa3ac`. Its GitHub
-Release is saved as an unpublished draft, with **Publish release** left to Senyo.
+The [v2.1.0 release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)
+was published on 12 October 2026 at 17:28 UTC. Its immutable
+[source tag](https://github.com/senyo888/humidity-intelligence/tree/v2.1.0) identifies
+reviewed commit `6da820967173d3d29910c909a3a2a688965aa3ac`. HACS visibility can lag
+behind publication; check the version offered before updating.
 
 ## v2.1.0 — Stability Score
 
@@ -48,7 +47,9 @@ compatible with the final version and need no extra export solely for the versio
 bump. See [HACS and Updates](HACS-and-Updates#v210-update) and
 [Generated Dashboards](Generated-Dashboards#v210-card-update).
 
-## v2.0.12 — Maintenance Update
+<a id="v2012--maintenance-update"></a>
+
+## Previous release: v2.0.12 — Maintenance Update
 
 ![Humidity Intelligence v2.0.12 release header celebrating repository-level HACS inclusion](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.12_release.png)
 

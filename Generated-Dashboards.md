@@ -8,10 +8,9 @@ configured telemetry, mappings, diagnostics, and reason text.
 
 ## v2.1.0 Card Update
 
-The v2.1.0 release source uses V2 Mobile and Tablet revision **9**, with UI stamp
-schema/generator **1**. It is being prepared for publication; published Stable remains
-v2.0.12. [GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases)
-and HACS establish availability.
+[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0),
+published on 12 October 2026, uses V2 Mobile and Tablet revision **9**, with UI stamp
+schema/generator **1**. Check that HACS offers the expected version before updating.
 
 **Earlier saved cards must be replaced; updating the package or refreshing the
 browser does not update pasted YAML.** After installing the complete package and

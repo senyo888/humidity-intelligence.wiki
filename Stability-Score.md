@@ -2,10 +2,9 @@
 
 # Stability Score
 
-This guide describes the v2.1.0 release source being prepared for publication,
-with schema 3/formula 4 and V2 UI revision 9. Published Stable remains v2.0.12.
-Check [GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases)
-and HACS for availability. The
+This guide describes **[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**,
+published on 12 October 2026, with schema 3/formula 4 and V2 UI revision 9. Check the
+version offered in HACS before updating. The
 [canonical Stability contract](https://github.com/senyo888/humidity-intelligence/blob/main/docs/stability-score-accepted-baseline.md)
 owns calculation and compatibility; this Wiki explains the user experience.
 

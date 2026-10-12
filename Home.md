@@ -26,6 +26,10 @@ Published Stable remains **v2.0.12** while the **v2.1.0 release is being prepare
 Package availability begins only when the matching GitHub Release and HACS update
 path are available. A tag or unpublished release draft is not a published release.
 
+Preparation checkpoint, 12 October 2026: the [v2.1.0 source tag](https://github.com/senyo888/humidity-intelligence/tree/v2.1.0)
+identifies reviewed main commit `6da820967173d3d29910c909a3a2a688965aa3ac`. Its GitHub
+Release is saved as an unpublished draft, with **Publish release** left to Senyo.
+
 ## v2.1.0 — Stability Score
 
 ![Humidity Intelligence v2.1 Stability Score release header](https://raw.githubusercontent.com/senyo888/humidity-intelligence/main/assets/release_banner/v2.1_release.png)

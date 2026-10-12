@@ -7,9 +7,10 @@ already installed and you are setting it up through the integration UI.
 
 ## Version-specific labels
 
-Published Stable remains **v2.0.12**. The unpublished **v2.1.0-beta.12** candidate
-uses the labels below; installing it on a main Home Assistant instance does not
-make it a published Stable release.
+Published Stable remains **v2.0.12** while the **v2.1.0 release is being prepared**.
+The reviewed release source uses the labels below; installing a package or creating
+a source tag does not establish a published release. Check GitHub Releases and HACS
+for availability.
 
 | Earlier label | Current v2.1 label |
 | --- | --- |
@@ -24,8 +25,8 @@ make it a published Stable release.
 
 The configuration screenshots below show an earlier layout. The written guidance
 reflects the current v2.1 configuration options. Existing saved keys remain
-compatible. Beta.12 changes the built-in Autumn target band; optional output
-monitoring retains its own saved rules. Screenshot values are examples, not current
+compatible. V2.1 retains the built-in Autumn target change introduced in beta.12;
+optional output monitoring retains its own saved rules. Screenshot values are examples, not current
 profile defaults.
 The first-run welcome page still supports starting with a small sensor set and
 returning to settings for further configuration. Advanced sections remain collapsible.
@@ -126,7 +127,7 @@ Common examples:
 Start with recommended defaults unless you already know the home needs a different
 control window or target profile.
 
-For the beta.12 built-in **Autumn** profile, 50–60% is in target, readings above 60%
+For the v2.1 built-in **Autumn** profile, 50–60% is in target, readings above 60%
 are above target, and 64% or higher meets the humidity-danger threshold. Automatic
 mode selects Autumn during September–November; explicit Autumn selection uses the
 same profile. The target band affects humidifier start/recovery and target-relative
@@ -360,7 +361,7 @@ converted. HI does not infer a filter threshold from the source name.
 A saved **Filter replacement** meaning is neutral. **Filter replacement suggested**
 appears only when its rule matches. Faults stay explicit, and absent or unavailable
 readings do not establish device health. For current details and resource setup, see
-the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md).
+the [canonical output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/main/docs/output-observation.md).
 
 Monitoring starts disabled with native presentation. Adaptive presentation needs
 the packaged `/humidity_intelligence/hi-adaptive-output-card.js` dashboard resource
@@ -405,6 +406,27 @@ its guidance changes that calculation. To change only the badge display, hold th
 Stability badge itself. The preference belongs to your signed-in account and HI
 entry, rather than this settings form; tap details and backend collection continue.
 
+See [Output Monitoring](Output-Monitoring) for resource setup, source recovery and
+rollback with custom meanings.
+
+## Stability Input Coverage
+
+[Stability Score](Stability-Score) uses existing seasonal/custom targets, room/level
+humidity, risk/drift telemetry and configured AQ conditions. Formula 4 uses individual
+AQ measurements before composite IAQ. Missing hardware, unmapped conditions and
+unavailable evidence remain distinct. Restart/reload requires a new baseline of at
+least 303 valid samples plus the other evidence requirements; rolling coverage uses
+432 ten-minute buckets. No V2 configuration migration is required.
+
+## House Humidity Drift 7d
+
+Create or verify the Home Assistant Statistics helper using the actual registered
+HI House Average Humidity entity, a mean characteristic and seven-day max age.
+The expected helper entity is `sensor.house_humidity_mean_7d`; do not create a
+duplicate if it already exists. See the [helper setup details](Migration-Guide-V1-to-V2#house-humidity-drift-7d).
+Allow real history to accumulate; unknown, unavailable and insufficient coverage
+stay explicit in Diagnostics and Repairs.
+
 ## After Setup
 
 After setup:
@@ -420,9 +442,9 @@ For UI-specific symptoms, see [Troubleshooting Generated UI](Troubleshooting-Gen
 For support reports, see [Getting Help](Getting-Help).
 
 The current flow is defined by repository
-[config_flow.py](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/config_flow.py),
-[monitoring options](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/adaptive_output/options.py)
-and [form labels](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/strings.json).
+[config_flow.py](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/config_flow.py),
+[monitoring options](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/adaptive_output/options.py)
+and [form labels](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/strings.json).
 Those sources own behavior; this walkthrough is support guidance.
 
 ---

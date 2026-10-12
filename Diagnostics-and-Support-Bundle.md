@@ -7,9 +7,9 @@ reason text, generated dashboard state, and diagnostics. When something is confu
 the diagnostics bundle gives maintainers the fastest clean view of what Home Assistant
 and Humidity Intelligence can actually see.
 
-## v2.1 candidate evidence
+## v2.1 Evidence
 
-The unpublished v2.1.0-beta.12 candidate includes backend-owned Stability and optional
+The v2.1.0 release source includes backend-owned Stability and optional
 output-monitoring evidence while retaining native diagnostics schema `1` and its
 privacy boundary. The existing `v205_release_check` name also accepts the v2.1.0
 beta/rc/stable version line; this support does not establish publication.
@@ -20,8 +20,14 @@ diagnostics remain sanitized; they are not a raw history archive. Review score
 availability, deductions, rounding/ceilings and evidence separately from control
 reason and observed output state. Missing evidence is not a healthy result.
 Use [Stability Score](Stability-Score) and the
-[output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md)
+[output-monitoring guide](Output-Monitoring)
 for interpretation. Restart/reload clears in-memory Stability history.
+
+Stability uses schema 3/formula 4, separately from native diagnostics schema 1.
+`count/303` measures progress toward the sample minimum, not guaranteed eligibility;
+`count/432` is rolling coverage. Native Activity is not a telemetry panel. Detailed
+local monitoring payloads can contain entity references; review or sanitize exports
+before sharing. Published Stable remains v2.0.12 while v2.1.0 awaits publication.
 
 ## Download Diagnostics
 
@@ -81,7 +87,7 @@ entity IDs needed to debug missing mappings. Treat those exports as local/privat
 until reviewed or sanitized. Native Home Assistant diagnostics and service exports
 still need a quick privacy review before public sharing.
 
-For v2.0.12, native diagnostics keep schema `1`, the same redaction and aggregate
+The v2.1.0 source retains native diagnostics schema `1`, the same redaction and aggregate
 privacy boundaries, and the same Inspector compatibility. After a completed full
 restart, use `custom_components.humidity_intelligence.version` and
 `integration_manifest.version` as loader identity fields. HI's

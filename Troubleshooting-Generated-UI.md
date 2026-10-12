@@ -24,7 +24,7 @@ Score history contains only retained ten-minute observations and resets on
 restart/reload. Gaps and partial coverage are expected when observations are missing;
 other badge charts can still have Recorder history. Open a fresh details snapshot
 after new evidence arrives. If a dialog does not open, use Diagnostics more-info and
-check [the current interaction contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/ui-interactions.md).
+check [the current interaction contract](https://github.com/senyo888/humidity-intelligence/blob/main/docs/ui-interactions.md).
 
 The UI revision indicator verifies rendered layout compatibility, not pasted-YAML
 replacement, mapping freshness or cache clearance. Follow the full
@@ -36,12 +36,17 @@ history or control. Tap still opens details. **Display preference unavailable** 
 **Save unconfirmed** means the choice could not be read or confirmed; check the
 connection and retry. Do not treat those labels as a device fault or health result.
 
+Final v2.1.0 uses V2 revision 9. Follow the [card update sequence](Generated-Dashboards#v210-card-update)
+for earlier cards; existing RC.1 revision-9 cards remain compatible. Tap, Enter and
+a short Space press open details; hold or hold Space changes presentation only.
+Close, Escape and backdrop dismissal remain available.
+
 ## Quick Checks
 
 1. Check the active HI runtime mode and reason text.
 2. Check whether the relevant configured entities are available.
-3. Run the supported dashboard refresh or export service from the README.
-4. Reload the dashboard.
+3. Run `refresh_ui`, then export with `view_cards` or `dump_cards`.
+4. Replace the complete saved Manual-card YAML, save and reload the dashboard.
 5. Clear browser or app cache if an old layout still appears.
 6. Download native Home Assistant diagnostics if the issue continues.
 
@@ -89,10 +94,10 @@ This is usually one of:
 
 Try:
 
-1. run `humidity_intelligence.dump_cards`, or use `view_cards` if you want an exact
-   path notification
+1. after loading the updated package, run `humidity_intelligence.refresh_ui`, then
+   `dump_cards` or `view_cards` for an exact path notification
 2. open the new file under `/config/humidity_intelligence/ui/`
-3. paste the refreshed YAML into the relevant Manual card
+3. replace the complete YAML in every affected saved Manual card
 4. reload the dashboard
 5. after package replacement, fully restart Home Assistant if updated Python/service
    behavior has not loaded; config-entry reload is suitable only after the updated

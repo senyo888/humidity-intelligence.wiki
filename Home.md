@@ -19,24 +19,30 @@ and the versions offered in HACS. The source manifest identifies a package; a br
 merge alone does not establish publication. After updating, verify the loaded
 integration identity as described in [HACS and Updates](HACS-and-Updates).
 
-The README provides installation and current release summaries. This Wiki remains
-the detailed support manual.
+The README introduces HI and the current release. This Wiki contains the longer
+configuration, migration, service and troubleshooting guides.
 
-This Wiki contains v2.0.9 migration guidance, published v2.0.10 and v2.0.11 update
-guidance, v2.0.12 update and validation guidance, and Support Bundle
-Inspector guidance. Package availability begins only when the matching GitHub Release
-and HACS update path are available.
+Published Stable remains **v2.0.12** while the **v2.1.0 release is being prepared**.
+Package availability begins only when the matching GitHub Release and HACS update
+path are available. A tag or unpublished release draft is not a published release.
 
-## v2.1 — Unpublished candidate
+## v2.1.0 — Stability Score
 
-The current source candidate is v2.1.0-beta.12. It includes backend-owned observational
-[Stability scores and history](Stability-Score), optional output monitoring and
-reusable meanings, recorded badge histories and V2 touch interactions. Beta.12 sets
-Autumn targets to 50–60% with danger still at 64%, and bounds recent score movement
-to actual references within 60 minutes. Both V2 layouts use UI revision 7.
-See [Configuration Walkthrough](Configuration-Walkthrough) for current settings and
-[Generated Dashboards](Generated-Dashboards) for export and compatibility guidance.
-The candidate remains separate from published Stable and HACS availability.
+![Humidity Intelligence v2.1 Stability Score release header](https://raw.githubusercontent.com/senyo888/humidity-intelligence/main/assets/release_banner/v2.1_release.png)
+
+[Stability Score](Stability-Score) adds a longer view of environmental conditions:
+a backend score, its supporting evidence, recent movement and recorded history.
+Optional [output monitoring](Output-Monitoring) brings reported device conditions and
+gaps in monitoring into the dashboard. Control still follows HI's defined priorities.
+The built-in autumn target band is 50–60%, with humidity danger at 64%; existing
+custom profiles keep their derivation.
+
+**When updating from an earlier V2 version, restart Home Assistant, refresh and
+export the cards, then replace the complete saved Manual-card YAML.** Earlier V2
+revisions are superseded by revision 9. Existing RC.1 revision-9 cards remain
+compatible with the final version and need no extra export solely for the version
+bump. See [HACS and Updates](HACS-and-Updates#v210-update) and
+[Generated Dashboards](Generated-Dashboards#v210-card-update).
 
 ## v2.0.12 — Maintenance Update
 
@@ -96,6 +102,15 @@ the repository when behavior matters.
 - [Generated Dashboards](Generated-Dashboards)  
   How generated cards, dashboard exports, and optional frontend cards fit together.
 
+- [Stability Score](Stability-Score)
+  Understand the score, evidence, recent movement and history.
+
+- [Output Monitoring](Output-Monitoring)
+  Configure optional device observation and the adaptive Outputs view.
+
+- [Migration Guide — V1 to V2](Migration-Guide-V1-to-V2)
+  Replace the template-based V1 backend with the structured integration.
+
 - [UI Gallery](UI-Gallery)
   Browse reusable mobile, tablet, and legacy-compatible Humidity Intelligence card examples.
 
@@ -115,9 +130,6 @@ the repository when behavior matters.
 
 - [Understanding Control Decisions](Understanding-Control-Decisions)
   How HI chooses one explainable lane per cycle.
-
-- [Stability Score](Stability-Score)
-  How v2.1 collection, deductions, ceilings, movement and recorded history are shown.
 
 - [Why Environmental Stability Matters](Why-Environmental-Stability-Matters)
   Why humidity, condensation, dry air, sleep comfort, and property protection

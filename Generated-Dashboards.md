@@ -6,34 +6,48 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
-## Unpublished v2.1 candidate
+## v2.1.0 Card Update
 
-The v2.1.0-beta.12 source includes backend-owned Stability scores and history,
-recorded environmental badge charts, optional adaptive Outputs with native controls,
-and reusable monitoring meanings. Its Stability arc shows recent net score change
-over at most 60 minutes, while LED colour describes the latest update. The halo
-still classifies the 72-hour score; current humidity has its own display. All scoring,
-deductions, ceilings and reasons stay backend-owned. Published Stable remains
-v2.0.12; source changes alone do not establish a release or HACS update.
+The v2.1.0 release source uses V2 Mobile and Tablet revision **9**, with UI stamp
+schema/generator **1**. It is being prepared for publication; published Stable remains
+v2.0.12. [GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases)
+and HACS establish availability.
 
-Install the complete candidate package and restart Home Assistant. Refresh its
-frontend resource, regenerate mobile/tablet exports and replace the corresponding
-Manual-card content while preserving dashboard-owned styling and unrelated cards.
-Restart resets in-memory Stability collection. No configuration migration is required.
-See the [candidate output-monitoring guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/output-observation.md)
-for the resource URL, native fallback and rollback instructions. The Stable preview
-description below concerns earlier releases. See [Stability Score](Stability-Score)
-for the current explanation and history view.
+**Earlier saved cards must be replaced; updating the package or refreshing the
+browser does not update pasted YAML.** After installing the complete package and
+fully restarting Home Assistant:
 
-The small **UI current** indicator compares the rendered layout revision with the
-backend-compatible target. Beta.12 uses revision 7 for both V2 layouts, superseding
-revisions 1–6; stamp schema and generator remain 1. Amber means a known mismatch; grey means verification is
-unavailable. It cannot prove that you replaced YAML, cleared cache or refreshed
-mapping choices. Use the [UI revision contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/ui-revision-status.md).
+1. Run `humidity_intelligence.refresh_ui` to rebuild mappings and the rendered cache.
+2. Use `humidity_intelligence.view_cards` for each required layout, or `dump_cards`
+   for exports. `view_cards` posts the exact written path in a notification.
+3. Open the new export under `/config/humidity_intelligence/ui/`.
+4. Replace the **complete YAML** in each saved Mobile or Tablet Manual card and save.
+   Include duplicate cards on other dashboards; each saved copy needs replacement.
+5. Refresh the browser or Companion app. Clear its cache only if the old renderer
+   remains, then check the card and its footer.
 
-HI-owned details and adaptive Outputs retain touch/keyboard opening, manual
-dismissal and two-minute inactivity closing. Native Home Assistant more-info and
-the shared native Outputs expander keep their own behavior.
+Existing RC.1 revision-9 cards remain compatible with final v2.1.0 and need no extra
+export for the version bump alone. Re-export is still needed after UI-affecting options
+or mappings change. V1 Mobile needs fresh YAML if it lacks the RC.1 Drift detail fix.
+Pasting replacement YAML alone needs no Home Assistant restart; loading the new package
+does. Restart/reload clears in-memory Stability history.
+
+### Read the revision footer
+
+| Status | Meaning |
+| --- | --- |
+| UI current | This card's declared revision matches the backend target for its layout. |
+| UI update | The backend explicitly supersedes this revision; export and replace the card. |
+| UI differs | Revisions differ without an established upgrade relationship; use the matching backend export. |
+| UI unverified | Revision evidence is missing, unsupported, disconnected or cannot be associated with this card. |
+
+The footer does not verify saved YAML bytes, custom edits, mappings, other clients or
+release availability. See the [canonical revision contract](https://github.com/senyo888/humidity-intelligence/blob/main/docs/ui-revision-status.md).
+
+V2 HI-owned details and expanded adaptive Outputs retain touch/keyboard opening,
+manual dismissal and two-minute inactivity closing. V1 Drift remains an untimed
+snapshot. Native Home Assistant more-info and the shared native Outputs expander
+keep their own behavior.
 
 ## v2.0.12 Update
 
@@ -117,7 +131,7 @@ When a frontend dependency is missing or Home Assistant exposes limited Lovelace
 resource information, start with the dashboard/support path first. The backend control
 engine has its own runtime evidence surfaces.
 
-Published v2.0.x cards use the passive Stability preview. The v2.1 candidate uses
+Published v2.0.x cards use the passive Stability preview. The v2.1.0 release source uses
 backend schema 3/formula 4 and opens score details in a native dialog, with Diagnostics
 more-info as the compatibility fallback. See [Stability Score](Stability-Score) for
 deductions, collection, real history, gaps and reset behavior. Missing or malformed
@@ -127,6 +141,9 @@ Hold Stability to switch between its normal display and **Disabled**. The badge
 stays visible, and tap details, scoring and history continue. Home Assistant saves
 the choice for your account and that HI entry across your sessions. Hold again to
 restore it; other accounts and entries are unaffected.
+
+Optional [output monitoring](Output-Monitoring) keeps native controls available in
+its adaptive view. See that guide for resource setup, native fallback and rollback.
 
 ## Common Symptoms
 

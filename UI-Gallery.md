@@ -24,10 +24,16 @@ requirements, or release state.
 For a real Home Assistant install, prefer cards exported by
 `humidity_intelligence.dump_cards` so placeholders match your generated entities.
 
-See the [UI guide](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/README.md)
+See the [UI guide](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/README.md)
 for current card behavior and the
-[candidate gallery](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery)
+[canonical gallery](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery)
 for the matching YAML.
+
+These screenshots retain an earlier v2.1 layout and readings. Their autumn target
+range of 47–58% is historical; current source uses 50–60%, with humidity danger at
+64%. They illustrate the interface and do not establish current package installation
+or complete runtime validation. Use [Generated Dashboards](Generated-Dashboards#v210-card-update)
+for revision-9 exports and saved-card replacement.
 
 ## Default V2 Mobile AQ
 
@@ -35,15 +41,15 @@ for the matching YAML.
 
 - Example: V2 Mobile YAML, optimised for phones and narrow dashboard panels
 - Shown here: air-quality response
-- [Current template](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml)
-- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-mobile-aq)
+- [Current template](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_mobile.yaml)
+- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-mobile-aq)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 
 ## Default V2 Tablet Zone 1 Cooking
 
 - Example: V2 Tablet YAML for tablets, wall panels and wider dashboard views
-- [Current template](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml)
-- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/senyo888-patch-1/ui-gallery/default-v2-tablet-zone-1-cooking)
+- [Current template](https://github.com/senyo888/humidity-intelligence/blob/main/custom_components/humidity_intelligence/ui/cards/v2_tablet.yaml)
+- [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-tablet-zone-1-cooking)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 
 ## Everyday monitoring and humidification

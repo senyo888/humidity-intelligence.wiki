@@ -65,7 +65,10 @@ entry or using a custom basename, prefer one of those notified paths instead of
 inferring a filename.
 
 After changing options, output-detail visibility, optional card rows, or mappings,
-export fresh YAML and paste it into the relevant Manual card.
+export fresh YAML and replace the complete YAML in the relevant Manual card. For the
+v2.1 update, earlier V2 revisions require fresh revision-9 exports and full saved-card
+replacement. Existing RC.1 revision-9 cards remain compatible with the final version
+bump. See [the card update sequence](Generated-Dashboards#v210-card-update).
 
 External `dump_cards`, `view_cards`, and `create_dashboard` calls require an
 authenticated admin user context. Contextless background automations/scripts are

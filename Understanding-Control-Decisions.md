@@ -11,12 +11,14 @@ the reason so you can see why the selected state won.
 
 ## Observational features in v2.1
 
-The unpublished v2.1 candidate adds [Stability Score](Stability-Score), recorded
+The v2.1.0 release source includes [Stability Score](Stability-Score), recorded
 histories and optional output monitoring alongside this control model. They explain
 observed evidence and never select lanes or create output commands. A monitor's
 custom meaning or guidance does not alter detection rules, isolation or device
 ownership. A calculated score, displayed score, active lane and observed output
-state answer different questions; none substitutes for the backend reason.
+state answer different questions; none substitutes for the backend reason. Formula
+4 can use individual AQ measurements while the engine still selects an IAQ-driven
+response. A high score does not override CO-first control or certified alarms.
 
 ## The Short Version
 
@@ -101,7 +103,7 @@ uses target-relative states such as:
 - above target
 - high risk
 
-In beta.12, built-in Autumn uses 50–60% as its target band. Above 60% is above
+In v2.1, built-in Autumn uses 50–60% as its target band. Above 60% is above
 target; 64% or higher meets the humidity-danger threshold. These profile boundaries
 are not universal safe cutoffs. A custom 50–60% band derives 67.5% high risk and is
 not equivalent to selecting Autumn. See [profile settings](Configuration-Walkthrough#operating-schedule--limits).
@@ -147,6 +149,9 @@ observed output, or measured moisture. `On` means Home Assistant reports the out
 on; physical moisture production is still not measured.
 
 ## Conditions and response
+
+These earlier v2.1 captures retain their original readings and layout; the written
+profile and interaction guidance reflects current source.
 
 A humidity alert identifies the affected zone and selected response. An operating
 time gate explains why automatic control is waiting. The reason panel keeps the

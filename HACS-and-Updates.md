@@ -12,16 +12,60 @@ Humidity Intelligence is included in the HACS default integration repository. Th
 button opens its HACS entry; select **Download** or **Update** there. It does not install
 or restart Home Assistant automatically.
 
-## Current candidate boundary
+## v2.1.0 Update
 
-Published Stable is v2.0.12. The v2.1.0-beta.12 source candidate updates the Autumn
-target band and recent Stability movement, with UI revision 7 for both V2 layouts.
-A source push does not create a GitHub Release or HACS update. After any authorized
-candidate installation, fully restart Home Assistant and verify
-the loaded package, regenerate and replace changed Manual cards, and refresh the
-frontend. No configuration migration is required. Restart/reload resets in-memory
-Stability history. See
-[candidate validation](Release-Validation-for-Users#v21-candidate-checks).
+Release preparation uses the reviewed v2.1.0 source on `main`. Published Stable
+remains **v2.0.12** while that release is being prepared. The
+[tag records](https://github.com/senyo888/humidity-intelligence/tags) identify source;
+[GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases) record
+publication. A source tag or draft Release is not a published update. Check the
+published release and the version offered in HACS before downloading.
+
+When the final package is available:
+
+1. Keep a restorable backup of the complete prior package, relevant entry settings,
+   monitoring custody and saved dashboard/card YAML. Keep package backups outside
+   `custom_components` so Home Assistant cannot discover a duplicate HI integration.
+2. Update the complete integration through HACS, then **fully restart Home Assistant**.
+   A config-entry reload cannot activate newly installed Python or manifest metadata.
+3. Wait for startup, confirm the entry and entities/services are registered, and check
+   native diagnostics fields `custom_components.humidity_intelligence.version` and
+   `integration_manifest.version` for the expected version. The on-disk manifest alone
+   does not prove loaded identity.
+4. **For earlier V2 cards, run `refresh_ui`, export with `view_cards` or `dump_cards`,
+   and replace the complete YAML in every saved Mobile/Tablet Manual card.** Refresh
+   the browser or Companion app afterwards. Exporting a file or refreshing the client
+   alone cannot replace old saved YAML.
+5. Check the revision footer and the [post-update checklist](Release-Validation-for-Users#v210-update-validation).
+
+Both final V2 layouts use revision **9**, superseding revisions 1–8. Existing RC.1
+revision-9 cards remain compatible and need no additional export solely for the final
+version bump. V1 Mobile also needs replacement YAML for the RC.1 Drift detail fix if
+that correction is absent from its saved card. See [Generated Dashboards](Generated-Dashboards).
+
+No V2 configuration, stored-data or entity-registry migration is required. Restart or
+entry reload resets the in-memory Stability history and starts collection again.
+Installing the final package is a separate operation from completing RC.1 validation;
+an earlier package's report does not establish that the final version is loaded.
+
+### Manual Package Update
+
+For a manual installation, replace only the complete
+`custom_components/humidity_intelligence/` component directory. Do not copy the
+repository root or create a nested `humidity_intelligence/custom_components` tree.
+The repository also contains documentation, tests and site sources outside the
+installable package. Template-based V1 users must follow the
+[V1-to-V2 migration guide](Migration-Guide-V1-to-V2).
+
+Back up the existing component outside `custom_components`, replace it as one coherent
+package, and **fully restart Home Assistant**. Verify loaded identity, then follow
+the card update sequence above when upgrading an older saved layout. Existing V2
+configuration entries and entity IDs remain; a config-entry reload alone is insufficient.
+
+Rollback restores the prior complete package followed by a restart, and separately
+restores saved cards. If downgrading across custom monitoring meanings, restore
+matching entry settings and monitoring custody as well, even when the meaning library
+is empty; see [Output Monitoring](Output-Monitoring#rollback).
 
 ## First Checks
 

@@ -83,13 +83,16 @@ Treating them separately keeps the reason panel clearer.
 
 ## AQ evidence in the v2.1 Stability score
 
-The unpublished v2.1 candidate observes enabled individual CO2, PM2.5 and VOC
+The v2.1.0 release source uses schema 3/formula 4 and observes enabled individual CO2, PM2.5 and VOC
 conditions per level, using configured IAQ only when that level has no individual
 conditions enabled. Missing selected inputs remain incomplete evidence. Routine
-non-CO AQ adds a recoverable deduction of up to 12 points; six observed-clear hours
+non-CO AQ adds a recoverable additional deduction of up to 12 points; six observed-clear hours
 remove it and missing evidence pauses recovery. CO and danger protections retain
 their separate ceilings. These scoring rules do not change the engine's configured
-AQ triggers, lane priority or output commands. See [Stability Score](Stability-Score).
+AQ triggers, lane priority or output commands. Current backend CO emergency caps
+the score at 0; current condensation/mould Danger or CO warning caps it at 54.
+A high score is not proof of safe current air. See [Stability Score](Stability-Score)
+and the canonical contract for exact deductions, evidence rules and ceilings.
 
 ## Carbon Monoxide Safety
 

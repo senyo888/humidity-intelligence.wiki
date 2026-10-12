@@ -2,9 +2,11 @@
 
 # Stability Score
 
-This guide describes the unpublished v2.1.0-beta.12 candidate. Published Stable
-remains v2.0.12. The
-[canonical Stability contract](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/stability-score-accepted-baseline.md)
+This guide describes the v2.1.0 release source being prepared for publication,
+with schema 3/formula 4 and V2 UI revision 9. Published Stable remains v2.0.12.
+Check [GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases)
+and HACS for availability. The
+[canonical Stability contract](https://github.com/senyo888/humidity-intelligence/blob/main/docs/stability-score-accepted-baseline.md)
 owns calculation and compatibility; this Wiki explains the user experience.
 
 Stability observes environmental evidence. It cannot choose a ventilation lane,
@@ -21,7 +23,9 @@ of 432. Reaching the sample target cannot override another missing-evidence gate
 Blue collection marks show valid-sample progress. A separate thin red track shows
 known failed or missed scheduled buckets; the backend never invents offline or
 pre-setup failures. Restart or integration reload resets baseline, failure history,
-AQ recovery, movement and score history. There is no Recorder backfill.
+AQ recovery, movement and score history. There is no Recorder backfill. Without gaps,
+303 samples take 50h20m after the first observation. A genuine backend score of zero
+remains valid; a missing score is a different state.
 
 <img src="assets/ui-v2.1/baseline-collection.png" width="320" alt="Stability collecting its baseline, with 4 of 303 valid samples">
 
@@ -36,9 +40,11 @@ AQ recovery, movement and score history. There is no Recorder backfill.
 
 AQ scoring uses enabled individual CO2, PM2.5 and VOC conditions per level; IAQ is
 the fallback only when no individual conditions are enabled for that level. Missing
-configured evidence stays missing. Routine non-CO AQ adds at most 12 points of
-deduction, recovering over six observed-clear hours; missing evidence pauses that
-recovery. This scoring selection does not change engine AQ triggers or CO protection.
+configured evidence stays missing. Routine non-CO AQ adds an additional deduction
+of up to 12 points, recovering over six observed-clear hours; missing evidence pauses that
+recovery. Historical AQ and combined recovery still contribute separately, so twelve
+points is not a limit on all AQ influence. This selection does not change engine AQ
+triggers or CO protection.
 
 ## Choosing the badge display
 
@@ -119,12 +125,18 @@ remain a snapshot until reopened.
 
 ## Updating and support
 
-After updating the integration, fully restart Home Assistant, run
-`refresh_ui`, obtain fresh `dump_cards` or `view_cards` exports, replace the complete
-Manual-card YAML and refresh the frontend. Restore package and saved dashboard YAML
-separately for rollback. No configuration or entity migration is required by the
-beta.12 update. Both V2 layouts use UI revision 7, superseding revisions 1–6;
-stamp schema/generator 1 and Stability schema 3/formula 4 remain.
+After installing the complete package, **fully restart Home Assistant**. For earlier
+V2 cards, **run `refresh_ui`, obtain fresh `dump_cards` or `view_cards` exports, then
+replace the complete YAML in every saved Manual card** and refresh the frontend.
+Both V2 layouts use revision 9, superseding revisions 1–8; existing RC.1 revision-9
+cards remain compatible and need no extra export for the final version bump alone.
+Stamp schema/generator 1 and Stability schema 3/formula 4 remain. No V2 configuration
+or entity migration is required. See the [card update sequence](Generated-Dashboards#v210-card-update).
+
+Restore package and saved dashboard YAML separately for rollback; keep package
+backups outside `custom_components`. Restart/reload resets history. Synthetic replay
+and browser fixtures do not establish live observations or physical-client behavior.
+Lab evidence is advisory, never a mandatory release gate.
 
 Use [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle) for support.
 Check screenshots and exports for private information before sharing. The score

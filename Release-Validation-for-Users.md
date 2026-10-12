@@ -21,14 +21,26 @@ thresholds, and service names remain compatible. Existing Manual cards must be
 refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
 guidance and performs no dashboard writes.
 
-## v2.1 candidate checks
+<a id="v21-candidate-checks"></a>
 
-The v2.1.0-beta.12 candidate remains unpublished. If you are testing it, use these
-checks after installing the complete package.
+## v2.1.0 Update Validation
+
+Published Stable remains v2.0.12 while the v2.1.0 release is being prepared. Check
+[GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases) and HACS
+for availability. After installing the complete package, perform a **full Home
+Assistant restart** and verify both loader identity fields in
+[HACS and Updates](HACS-and-Updates#v210-update). RC.1 installation reports do not
+establish final-package registration.
 
 - Verify the loaded complete package identity and registration after restart.
-- Export and replace complete mobile/tablet Manual-card YAML, refresh the frontend,
-  and verify revision 7 for both V2 layouts against the backend-compatible target.
+- **For older V2 cards, run `refresh_ui`, export with `view_cards` or `dump_cards`,
+  and replace the complete YAML in every saved Mobile/Tablet Manual card.** Save and
+  refresh the frontend; verify revision 9, superseding revisions 1–8. Existing RC.1
+  revision-9 cards remain compatible and need no extra export solely for the final
+  version bump. See [Generated Dashboards](Generated-Dashboards#v210-card-update).
+- Run `v205_release_check` from an authenticated admin session. Its historical name
+  is unchanged; v2.1 accepts v2.1.0 beta/rc/stable and validates native/adaptive Outputs
+  according to configuration. Review warnings individually; unavailable is not healthy.
 - Check the active target profile: Autumn is 50–60%, above 60% is above target and
   humidity danger remains at 64%. Custom 50–60% derives 67.5% high risk; it is a
   different profile. There is no new danger-threshold override.
@@ -49,11 +61,17 @@ checks after installing the complete package.
 - Keep exact source/package validation, user-reported behavior and fresh runtime
   observation separate.
 
-No configuration/entity migration is required. The revised Autumn band can change
+Check collection progress toward 303 valid samples and coverage out of 432; the
+sample count alone does not satisfy every evidence requirement. No configuration
+or entity migration is required. The revised Autumn band can change
 target-relative mould interpretation and humidifier start/recovery. Canonical
 tests, review, version/UI governance and explicit maintainer decisions determine
 release readiness. HA Lab evidence is optional advisory context and cannot become
 a release, promotion, tag, merge or publication gate.
+
+Keep the prior complete package, entry settings, monitoring custody and saved cards
+together for [rollback](HACS-and-Updates#v210-update). Package and dashboard rollback
+are separate; restart/reload clears in-memory Stability history.
 
 ## v2.0.11 — Poetic Justice Published Stable
 

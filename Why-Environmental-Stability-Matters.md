@@ -24,6 +24,19 @@ Environmental instability usually shows up as:
 
 The dashboard number matters, but the pattern matters more.
 
+## What Stability Score Adds
+
+[Stability Score](Stability-Score) puts current readings alongside a rolling 72-hour
+view of target adherence, steadiness, room balance, moisture risk, configured air
+quality and recovery. It helps distinguish a brief fluctuation from recurring
+imbalance, and an improving condition from one that has stayed consistently settled.
+
+The useful part is the explanation: open the badge to inspect deductions, evidence
+and recorded history. Missing observations stay visible, so the score can be read in
+context rather than treated as a guarantee. Current alerts, device status and HI's
+reason for controlling an output remain separate. This is part of the v2.1 release
+source being prepared for publication; check GitHub Releases and HACS for availability.
+
 ## Why Evenings And Nights Matter
 
 Many homes load themselves with moisture just before people go to sleep.

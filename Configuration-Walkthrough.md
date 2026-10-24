@@ -7,8 +7,8 @@ already installed and you are setting it up through the integration UI.
 
 ## Version-specific labels
 
-**[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)** is
-the current Stable release, published on 12 October 2026. It uses the labels below.
+**[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)** is
+the current Stable release, published on 24 October 2026. It retains the v2.1 labels below.
 Check the version offered in HACS before updating.
 
 | Earlier label | Current v2.1 label |

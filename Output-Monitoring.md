@@ -3,8 +3,9 @@
 # Output Monitoring
 
 Optional output monitoring adds reported device conditions and gaps in monitoring to
-HI's dashboard. It is included in **[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**,
-published on 12 October 2026. Check the version offered in HACS before updating.
+HI's dashboard. Introduced in v2.1.0, it remains available in
+**[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**.
+Check the version offered in HACS before updating.
 
 Monitoring is disabled by default and native Outputs remains the default view. The
 observer reads configured outputs and diagnostic sources. It does not select control
@@ -68,7 +69,7 @@ is unavailable.
 After choosing or changing the view, use the fresh generated export and replace the
 complete saved Manual-card YAML. If regeneration is incomplete, use `refresh_ui` then
 `dump_cards` or `view_cards`. Refresh the client after resource changes. Follow the
-[card update sequence](Generated-Dashboards#v210-card-update).
+[card update sequence](Generated-Dashboards#v211-card-update).
 
 If the resource fails to load, select native presentation, save, export again and
 replace the card. If moving from a companion prototype, disable that companion and

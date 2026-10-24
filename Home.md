@@ -10,7 +10,7 @@ integration or checking the current release. This Wiki is for the longer, practi
 guides that help once you are using it in a real Home Assistant home.
 
 Current Stable is **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**,
-dated 24 October 2026. Humidity Intelligence is included in the HACS default
+published on 24 October 2026. Humidity Intelligence is included in the HACS default
 integration repository. Check the version offered by HACS and the version actually
 loaded in Home Assistant after a full restart; those are separate observations.
 
@@ -46,7 +46,6 @@ was published on 12 October 2026 at 17:28 UTC. Its immutable
 reviewed commit `6da820967173d3d29910c909a3a2a688965aa3ac`. HACS visibility can lag
 behind publication; check the version offered before updating.
 
-
 ![Humidity Intelligence v2.1 Stability Score release header](https://raw.githubusercontent.com/senyo888/humidity-intelligence/main/assets/release_banner/v2.1_release.png)
 
 [Stability Score](Stability-Score) adds a longer view of environmental conditions:
@@ -64,37 +63,14 @@ bump. See [HACS and Updates](HACS-and-Updates#v210-update) and
 [Generated Dashboards](Generated-Dashboards#v210-card-update).
 
 <a id="v2012--maintenance-update"></a>
+<a id="previous-release-v2012--maintenance-update"></a>
+<a id="v2011--poetic-justice"></a>
+<a id="v2010--the-simple-reason"></a>
 
-## Previous release: v2.0.12 — Maintenance Update
-
-![Humidity Intelligence v2.0.12 release header celebrating repository-level HACS inclusion](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.12_release.png)
-
-Version v2.0.12 uses Home Assistant local time for configured time gates, makes timer
-countdown publication lifecycle-safe, and extends the existing release-check contract
-through v2.0.12. Manual override hands ordinary outputs back without resetting them,
-while retaining the CO emergency ventilation exception. Setup assistance supports
-Home Assistant 2026.9 child-device Area inheritance. Generated-card bytes are unchanged;
-no Manual-card re-export is required. See [the update checklist](Release-Validation-for-Users#v2012-update-validation).
-
-## v2.0.11 — Poetic Justice
-
-![Humidity Intelligence v2.0.11 Poetic Justice release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.11_release.png)
-
-Poetic Justice restores the familiar centred Stability Score preview presentation
-while preserving deterministic control, backend authority, entity IDs and states,
-and service names. Its matching tag and non-prerelease GitHub Release are published,
-and it is available through the HACS default integration listing.
-
-## v2.0.10 — The Simple Reason
-
-![Humidity Intelligence v2.0.10 release banner](https://raw.githubusercontent.com/senyo888/Humidity-Intelligence/main/assets/release_banner/v2.0.10_release.png)
+For older releases, use the [complete changelog](https://github.com/senyo888/humidity-intelligence/blob/main/CHANGELOG.md)
+or [GitHub release history](https://github.com/senyo888/humidity-intelligence/releases).
 
 [![Latest Release](https://img.shields.io/github/v/release/senyo888/Humidity-Intelligence?display_name=tag&sort=semver)](https://github.com/senyo888/Humidity-Intelligence/releases) [![Project Site](https://img.shields.io/badge/Project%20Site-GitHub%20Pages-5aa8d6)](https://senyo888.github.io/humidity-intelligence/) [![License](https://img.shields.io/github/license/senyo888/Humidity-Intelligence)](https://github.com/senyo888/Humidity-Intelligence/blob/main/LICENSE) [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/senyo888) [![Star Humidity Intelligence](https://img.shields.io/badge/Star%20%2F%20Support-Humidity%20Intelligence-2ea44f?logo=github&logoColor=white)](https://github.com/senyo888/humidity-intelligence)
-
-v2.0.10 is **The Simple Reason** release: deterministic control remains authoritative,
-while backend-owned explanations and humidifier device-condition wording are clearer
-throughout the V2 UI. The matching tag and non-prerelease GitHub Release are
-published.
 
 Use this manual when you want to:
 

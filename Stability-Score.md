@@ -2,8 +2,8 @@
 
 # Stability Score
 
-This guide describes **[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**,
-published on 12 October 2026, with schema 3/formula 4 and V2 UI revision 9. Check the
+This guide describes **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**,
+published on 24 October 2026, retaining schema 3/formula 4 and using V2 UI revision 13. Check the
 version offered in HACS before updating. The
 [canonical Stability contract](https://github.com/senyo888/humidity-intelligence/blob/main/docs/stability-score-accepted-baseline.md)
 owns calculation and compatibility; this Wiki explains the user experience.
@@ -127,10 +127,10 @@ remain a snapshot until reopened.
 After installing the complete package, **fully restart Home Assistant**. For earlier
 V2 cards, **run `refresh_ui`, obtain fresh `dump_cards` or `view_cards` exports, then
 replace the complete YAML in every saved Manual card** and refresh the frontend.
-Both V2 layouts use revision 9, superseding revisions 1–8; existing RC.1 revision-9
-cards remain compatible and need no extra export for the final version bump alone.
+Both V2 layouts use revision 13, superseding revisions 1–12; existing beta.4 and RC.1
+revision-13 cards remain compatible and need no extra export for the version bump alone.
 Stamp schema/generator 1 and Stability schema 3/formula 4 remain. No V2 configuration
-or entity migration is required. See the [card update sequence](Generated-Dashboards#v210-card-update).
+or entity migration is required. See the [card update sequence](Generated-Dashboards#v211-card-update).
 
 Restore package and saved dashboard YAML separately for rollback; keep package
 backups outside `custom_components`. Restart/reload resets history. Synthetic replay

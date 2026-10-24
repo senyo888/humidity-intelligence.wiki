@@ -32,9 +32,11 @@ available.
 
 ## Why is a chip or dashboard row missing?
 
-Usually because the source data is outside the current configuration, unavailable,
-optional, or absent from the current generated-card mapping. Optional UI stays safest
-when it appears only with real source truth behind it.
+For V2 humidity and temperature chips in v2.1.1, unconfigured levels are omitted;
+configured sensors that become unavailable remain visible. A missing required mapping
+prevents a verified export. Optional rows follow their own available source evidence.
+Check [generated dashboard guidance](Generated-Dashboards) and diagnostics before
+adding a placeholder sensor or second level.
 
 ## What does output detail visibility change?
 
@@ -69,9 +71,10 @@ may contain more local context. Review it carefully before sharing.
 
 ## HACS still shows an old version. What should I check?
 
-HACS and Home Assistant update state can be stale even when the GitHub release exists.
-Refresh HACS repository information, update or re-download through HACS, restart Home
-Assistant, and then check the installed version again.
+Compare the published version in GitHub Releases with the version HACS offers.
+If HACS still shows an older release, refresh its repository information and check
+again. A metadata refresh does not install HI. Once HACS offers the intended version,
+follow the [upgrade steps](V2.1.1), then verify the loaded identity after a full restart.
 
 ## Where did `dump_cards` put my YAML?
 

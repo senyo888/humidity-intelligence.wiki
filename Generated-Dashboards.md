@@ -8,11 +8,12 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
-## v2.1.0 Card Update
+## v2.1.1 Card Update
 
-[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0),
-published on 12 October 2026, uses V2 Mobile and Tablet revision **9**, with UI stamp
-schema/generator **1**. Check that HACS offers the expected version before updating.
+[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1),
+published on 24 October 2026, uses V2 Mobile and Tablet revision **13**, superseding
+revisions 1–12, with UI stamp schema/generator **1**. Existing beta.4 and RC.1
+revision-13 cards remain compatible. Check the version HACS offers before updating.
 
 **Earlier saved cards must be replaced; updating the package or refreshing the
 browser does not update pasted YAML.** After installing the complete package and
@@ -27,13 +28,25 @@ fully restarting Home Assistant:
 5. Refresh the browser or Companion app. Clear its cache only if the old renderer
    remains, then check the card and its footer.
 
-Existing v2.1.0-rc.1 revision-9 cards remain compatible with final v2.1.0 and need no extra
-export for the version bump alone. Re-export is still needed after UI-affecting options
-or mappings change. V1 Mobile needs fresh YAML if it lacks the v2.1.0-rc.1 Drift detail fix.
-Pasting replacement YAML alone needs no Home Assistant restart; loading the new package
-does. Restart/reload clears in-memory Stability history.
+The final version bump alone does not require replacing compatible beta.4 or RC.1
+revision-13 cards. Re-export is still needed after UI-affecting options or mappings
+change. Pasting replacement YAML alone needs no Home Assistant restart; loading a new
+package does. Restart/reload clears in-memory Stability history.
 
-### Read the revision footer
+Single-level homes need no dummy second level. Humidity and temperature chips follow
+saved Options: unconfigured levels are omitted, configured unavailable inputs stay
+visible, and missing required mappings prevent a verified export.
+
+<a id="v210-card-update"></a>
+
+### Historical v2.1.0 card update
+
+V2.1.0 used revision 9, superseding revisions 1–8, with stamp schema/generator 1.
+Its RC.1 revision-9 cards stayed compatible with final v2.1.0. V1 Mobile needed fresh
+YAML if it lacked that RC's Drift detail fix. For the current package, follow the
+[v2.1.1 sequence above](#v211-card-update).
+
+## Read the revision footer
 
 | Status | Meaning |
 | --- | --- |
@@ -161,8 +174,9 @@ For service examples, see [Services Reference](Services-Reference).
 
 ### A card is missing a chip or still shows a separate humidifier row
 
-Check whether the source data is configured and available. Optional rows appear when
-their required backend or diagnostics truth is present. A separate humidifier row is
+Check configuration and mapping evidence first. V2 humidity and temperature chips
+omit unconfigured levels but retain configured unavailable inputs. Other optional rows
+follow their own backend or diagnostics evidence. A separate humidifier row is
 also evidence that the pasted Manual card predates the beta.7 template; follow the
 refresh, export, complete-replacement, and frontend-refresh sequence above.
 

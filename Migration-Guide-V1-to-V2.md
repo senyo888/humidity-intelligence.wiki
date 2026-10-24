@@ -81,7 +81,7 @@ files under `/config/www/` or `/config/lovelace/`. Preserve unrelated dashboard 
 Use Home Assistant's supported dashboard editing/reload flow for the affected view.
 
 The V2-generated `v1_mobile` compatibility skin is a separate, retained presentation
-option. It remains exportable in v2.1.0 but is deprecated for new dashboards; prefer
+option. It remains exportable in v2.1.1 but is deprecated for new dashboards; prefer
 V2 Mobile or Tablet. Removing the old V1 backend does not require deleting that
 V2-generated skin.
 

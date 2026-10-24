@@ -10,39 +10,22 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
-The v2.0.9 package changes generated-artifact paths and external writer authority
-without changing stored HI configuration, entity semantics, or deterministic lane
-ordering. Use the guidance below after installing v2.0.9, and treat GitHub Releases,
-HACS, and the version shown by Home Assistant after restart as the publication and
-installed-package records.
+## v2.1.1 Update Validation
 
-For published v2.0.10, perform a full Home Assistant restart, then expect clearer
-backend-owned reason text, deterministic humidifier-output reconciliation, and
-refreshed V2 cards. Configuration, stored data, entity identity and state, lane order,
-thresholds, and service names remain compatible. Existing Manual cards must be
-refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
-guidance and performs no dashboard writes.
-
-<a id="v21-candidate-checks"></a>
-
-## v2.1.0 Update Validation
-
-[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) was
-published on 12 October 2026. This section preserves that release’s validation steps;
-for the current release, use [v2.1.1 upgrade guidance](V2.1.1). Confirm that HACS offers
-the expected version. After installing the complete package, perform a **full Home
-Assistant restart** and verify both loader identity fields in
-[HACS and Updates](HACS-and-Updates#v210-update). v2.1.0-rc.1 installation reports do not
-establish final-package registration.
+[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1) was
+published on 24 October 2026. Confirm that HACS offers the intended version. After
+installing the complete package, perform a **full Home Assistant restart** and verify
+both loader identity fields in [HACS and Updates](HACS-and-Updates#v211-update).
+Earlier candidate reports do not establish final-package registration.
 
 - Verify the loaded complete package identity and registration after restart.
 - **For older V2 cards, run `refresh_ui`, export with `view_cards` or `dump_cards`,
   and replace the complete YAML in every saved Mobile/Tablet Manual card.** Save and
-  refresh the frontend; verify revision 9, superseding revisions 1–8. Existing v2.1.0-rc.1
-  revision-9 cards remain compatible and need no extra export solely for the final
-  version bump. See [Generated Dashboards](Generated-Dashboards#v210-card-update).
+  refresh the frontend; verify revision 13, superseding revisions 1–12. Existing beta.4
+  and RC.1 revision-13 cards remain compatible and need no extra export solely for the
+  final version bump. See [Generated Dashboards](Generated-Dashboards#v211-card-update).
 - Run `v205_release_check` from an authenticated admin session. Its historical name
-  is unchanged; v2.1 accepts v2.1.0 beta/rc/stable and validates native/adaptive Outputs
+  is unchanged; v2.1.1 accepts the v2.1.0 and v2.1.1 beta/rc/stable lines and validates native/adaptive Outputs
   according to configuration. Review warnings individually; unavailable is not healthy.
 - Check the active target profile: Autumn is 50–60%, above 60% is above target and
   humidity danger remains at 64%. Custom 50–60% derives 67.5% high risk; it is a
@@ -66,15 +49,40 @@ establish final-package registration.
 
 Check collection progress toward 303 valid samples and coverage out of 432; the
 sample count alone does not satisfy every evidence requirement. No configuration
-or entity migration is required. The revised Autumn band can change
-target-relative mould interpretation and humidifier start/recovery. Canonical
+or entity migration is required. When upgrading from before v2.1.0, the Autumn band
+introduced in that release can change target-relative mould interpretation and
+humidifier start/recovery. V2.1.1 retains those targets and thresholds. Canonical
 tests, review, version/UI governance and explicit maintainer decisions determine
 release readiness. HA Lab evidence is optional advisory context and cannot become
 a release, promotion, tag, merge or publication gate.
 
 Keep the prior complete package, entry settings, monitoring custody and saved cards
-together for [rollback](HACS-and-Updates#v210-update). Package and dashboard rollback
+together for [rollback](HACS-and-Updates#v211-update). Package and dashboard rollback
 are separate; restart/reload clears in-memory Stability history.
+
+<a id="v21-candidate-checks"></a>
+<a id="v210-update-validation"></a>
+
+## Historical v2.1.0 validation
+
+V2.1.0 used V2 revision 9, superseding 1–8; its RC.1 revision-9 cards remained compatible
+with the final v2.1.0 version. Those reports retain their original package scope.
+Use the [current checklist](#v211-update-validation) for v2.1.1, including revision 13.
+
+## Earlier update context
+
+The v2.0.9 package changes generated-artifact paths and external writer authority
+without changing stored HI configuration, entity semantics, or deterministic lane
+ordering. Use the guidance below after installing v2.0.9, and treat GitHub Releases,
+HACS, and the version shown by Home Assistant after restart as the publication and
+installed-package records.
+
+For published v2.0.10, perform a full Home Assistant restart, then expect clearer
+backend-owned reason text, deterministic humidifier-output reconciliation, and
+refreshed V2 cards. Configuration, stored data, entity identity and state, lane order,
+thresholds, and service names remain compatible. Existing Manual cards must be
+refreshed and replaced from a fresh export; `create_dashboard` returns Manual-card
+guidance and performs no dashboard writes.
 
 ## v2.0.11 — Poetic Justice Published Stable
 
@@ -150,9 +158,11 @@ If HACS still shows an older version:
 
 1. refresh HACS repository information
 2. re-check the offered version
-3. update or re-download through HACS
-4. restart Home Assistant
-5. check the installed version again
+
+If the intended version is still absent, record the older offer; do not treat
+reinstalling it as evidence that HACS has discovered the new release. Once the intended
+version is offered and you choose to install it, update the complete package, fully
+restart Home Assistant and verify the loaded identity.
 
 See [HACS and Updates](HACS-and-Updates) for the longer support path.
 

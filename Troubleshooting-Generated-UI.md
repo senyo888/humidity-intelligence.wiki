@@ -38,8 +38,8 @@ history or control. Tap still opens details. **Display preference unavailable** 
 **Save unconfirmed** means the choice could not be read or confirmed; check the
 connection and retry. Do not treat those labels as a device fault or health result.
 
-Final v2.1.0 uses V2 revision 9. Follow the [card update sequence](Generated-Dashboards#v210-card-update)
-for earlier cards; existing v2.1.0-rc.1 revision-9 cards remain compatible. Tap, Enter and
+V2.1.1 uses V2 revision 13. Follow the [card update sequence](Generated-Dashboards#v211-card-update)
+for revisions 1–12; existing beta.4 and RC.1 revision-13 cards remain compatible. Tap, Enter and
 a short Space press open details; hold or hold Space changes presentation only.
 Close, Escape and backdrop dismissal remain available.
 
@@ -132,22 +132,20 @@ Deleting an otherwise unused retained file does not require a restart.
 
 If a v2.0.8 dashboard still shows the old Pause LIVE tile, you are looking at stale
 generated YAML or dashboard/browser cache. The default V2 control row should now use a
-passive Stability preview badge.
+Stability badge backed by the current score and evidence. Its display controls do not
+change environmental control.
 
 ## Missing Chips Or Rows
 
 Missing optional UI is usually safer than fake UI.
 
-A chip or row may be hidden because:
+For V2 humidity and temperature chips, v2.1.1 omits unconfigured levels and retains
+configured sensors that become unavailable. Missing required mappings prevent a verified
+export; adding a dummy second level does not fix the mapping.
 
-- the source telemetry is outside the current configuration
-- the source entity is unavailable
-- the optional row is disabled
-- diagnostics still need the required mapping
-- the current layout uses a different optional display set
-
-The generated UI stays trustworthy by showing rows only when the required source truth
-is available.
+Other optional rows can be hidden when disabled, outside the selected layout, or lacking
+their required backend or diagnostics evidence. Check saved Options, diagnostics and a
+fresh export to distinguish an unconfigured source from an unavailable configured source.
 
 ## Wrong Room, Zone, Or Source Label
 

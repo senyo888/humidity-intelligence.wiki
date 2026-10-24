@@ -11,10 +11,10 @@ and Humidity Intelligence can actually see.
 
 ## v2.1 Evidence
 
-The v2.1.0 release source includes backend-owned Stability and optional
-output-monitoring evidence while retaining native diagnostics schema `1` and its
-privacy boundary. The existing `v205_release_check` name also accepts the v2.1.0
-beta/rc/stable version line; this support does not establish publication.
+V2.1.1 retains backend-owned Stability and optional output-monitoring evidence,
+native diagnostics schema `1` and its privacy boundary. The existing
+`v205_release_check` name accepts the v2.1.0 and v2.1.1 beta/rc/stable lines;
+accepted version metadata alone does not prove a loaded installation.
 
 On the live Diagnostics entity, Stability details include a dedicated unrecorded
 payload for score history and a compact readable summary. Downloaded support
@@ -91,14 +91,14 @@ entity IDs needed to debug missing mappings. Treat those exports as local/privat
 until reviewed or sanitized. Native Home Assistant diagnostics and service exports
 still need a quick privacy review before public sharing.
 
-The v2.1.0 source retains native diagnostics schema `1`, the same redaction and aggregate
+V2.1.1 retains native diagnostics schema `1`, the same redaction and aggregate
 privacy boundaries, and the same Inspector compatibility. After a completed full
 restart, use `custom_components.humidity_intelligence.version` and
 `integration_manifest.version` as loader identity fields. HI's
 `data.integration.integration_version` rereads the on-disk manifest and is only a
 cross-check. Confirm the entry is loaded and entities/services are registered before
 collecting runtime evidence. The historical `v205_release_check` service now accepts the
-v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
+v2.0.5-v2.0.12 plus v2.1.0 and v2.1.1 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
 read-only scope, and physical-output limitation remain unchanged.
 
 ## HI Support Bundle Inspector

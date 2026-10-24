@@ -14,12 +14,12 @@ Humidity Intelligence is included in the HACS default integration repository. Th
 button opens its HACS entry; select **Download** or **Update** there. It does not install
 or restart Home Assistant automatically.
 
-## v2.1.0 Update
+## v2.1.1 Update
 
-**[v2.1.0 — Stability Score](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**
-was published on 12 October 2026. The steps below preserve that release’s revision-9
-upgrade guidance. For the current release, use [v2.1.1 upgrade guidance](V2.1.1) and
-check that HACS offers **v2.1.1** before downloading.
+**[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**
+was published on 24 October 2026. Check that HACS offers **v2.1.1** before downloading.
+See [complete changes and compatibility](V2.1.1). A repository-information refresh
+checks metadata; it does not install the package or establish loaded identity.
 
 To update:
 
@@ -36,16 +36,16 @@ To update:
    and replace the complete YAML in every saved Mobile/Tablet Manual card.** Refresh
    the browser or Companion app afterwards. Exporting a file or refreshing the client
    alone cannot replace old saved YAML.
-5. Check the revision footer and the [post-update checklist](Release-Validation-for-Users#v210-update-validation).
+5. Check the revision footer and the [post-update checklist](Release-Validation-for-Users#v211-update-validation).
 
-Both final V2 layouts use revision **9**, superseding revisions 1–8. Existing v2.1.0-rc.1
-revision-9 cards remain compatible and need no additional export solely for the final
-version bump. V1 Mobile also needs replacement YAML for the v2.1.0-rc.1 Drift detail fix if
-that correction is absent from its saved card. See [Generated Dashboards](Generated-Dashboards).
+Both V2 layouts use revision **13**, superseding revisions 1–12. Existing beta.4 and
+RC.1 revision-13 cards remain compatible and need no extra export solely for the final
+version bump. Earlier saved V2 cards need complete replacement. See
+[Generated Dashboards](Generated-Dashboards#v211-card-update).
 
 No V2 configuration, stored-data or entity-registry migration is required. Restart or
 entry reload resets the in-memory Stability history and starts collection again.
-Installing the final package is a separate operation from completing v2.1.0-rc.1 validation;
+Installing the final package is a separate operation from completing earlier candidate validation;
 an earlier package's report does not establish that the final version is loaded.
 
 ### Manual Package Update
@@ -66,6 +66,15 @@ Rollback restores the prior complete package followed by a restart, and separate
 restores saved cards. If downgrading across custom monitoring meanings, restore
 matching entry settings and monitoring custody as well, even when the meaning library
 is empty; see [Output Monitoring](Output-Monitoring#rollback).
+
+<a id="v210-update"></a>
+
+### Historical v2.1.0 update
+
+V2.1.0 was published on 12 October 2026. Its V2 layouts used revision 9, superseding
+1–8; v2.1.0-rc.1 revision-9 cards stayed compatible with that final version. V1 Mobile
+needed fresh YAML if it lacked the RC's Drift detail fix. These are historical
+compatibility facts. Follow the [v2.1.1 steps](#v211-update) for the current package.
 
 ## First Checks
 
@@ -177,23 +186,28 @@ external report/card consumers still need the owned-directory migration describe
 
 ## If HACS Still Shows An Older Version
 
-Try this sequence:
+Check discovery first:
 
 1. Open HACS.
 2. Open the Humidity Intelligence integration entry.
 3. Use the HACS option to update or refresh repository information if available.
 4. Re-check the version HACS offers.
-5. Download/update through HACS.
-6. Restart Home Assistant after the update.
-7. Check the integration version again.
+
+If the intended version is still absent, record the GitHub release version and HACS's
+offered version separately. Reinstalling an older offer does not verify pickup of the
+new release.
+
+Once HACS offers the intended version and you choose to install it, download/update
+through HACS, fully restart Home Assistant, and verify the loaded identity using the
+[update steps](#v211-update).
 
 Always perform a full Home Assistant restart after replacing the integration package.
 A config-entry reload alone cannot activate newly installed Python modules or changed
 service schemas; use entry reload only after the updated package code is already
 loaded.
 
-When the GitHub release exists and Home Assistant still offers an older version, stale
-local HACS/Home Assistant update state is the most useful first thing to clear.
+GitHub publication and HACS discovery are separate observations. A metadata refresh
+does not install a package or prove which Python code Home Assistant has loaded.
 
 ## What To Include In A HACS Issue
 

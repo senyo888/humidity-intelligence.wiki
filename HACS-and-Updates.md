@@ -2,7 +2,7 @@
 
 # HACS and Updates
 
-For unpublished v2.1.1 changes, see [Stable preparation and card guidance](V2.1.1). Published Stable remains v2.1.0.
+For v2.1.1 Stable, see [release and card upgrade guidance](V2.1.1). Check the version offered by HACS separately from the version loaded after a restart.
 
 HACS update visibility can lag behind GitHub release state. When Home Assistant still
 shows an older Humidity Intelligence version, start with the update path Home Assistant
@@ -17,8 +17,9 @@ or restart Home Assistant automatically.
 ## v2.1.0 Update
 
 **[v2.1.0 — Stability Score](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**
-was published on 12 October 2026 and is the current Stable release. HACS visibility
-can lag behind publication. Check that HACS offers **v2.1.0** before downloading.
+was published on 12 October 2026. The steps below preserve that release’s revision-9
+upgrade guidance. For the current release, use [v2.1.1 upgrade guidance](V2.1.1) and
+check that HACS offers **v2.1.1** before downloading.
 
 To update:
 

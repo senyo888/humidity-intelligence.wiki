@@ -2,7 +2,7 @@
 
 # Services Reference
 
-Unpublished Stable source guidance: [v2.1.1 Stable preparation](V2.1.1).
+Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
 
 Humidity Intelligence services are available from Home Assistant **Developer Tools ->
 Actions** under the `humidity_intelligence` domain.
@@ -181,9 +181,8 @@ data:
   filename: humidity_intelligence_v205_release_check.json
 ```
 
-In published v2.1.0, `v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions. The unpublished v2.1.1 source
-extends this range through v2.1.1 beta/rc/stable. It can verify generated-card visibility, cached
+In v2.1.1, `v205_release_check` keeps its historical service name while validating
+v2.0.5-v2.0.12, v2.1.0 beta/rc/stable and v2.1.1 beta/rc/stable versions. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under

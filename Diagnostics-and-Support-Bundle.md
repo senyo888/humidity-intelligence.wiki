@@ -2,7 +2,7 @@
 
 # Diagnostics and Support Bundle
 
-Unpublished Stable source guidance: [v2.1.1 Stable preparation](V2.1.1).
+Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
 
 Humidity Intelligence is built to explain itself through Home Assistant entities,
 reason text, generated dashboard state, and diagnostics. When something is confusing,
@@ -30,8 +30,8 @@ Stability uses schema 3/formula 4, separately from native diagnostics schema 1.
 `count/432` is rolling coverage. Native Activity is not a telemetry panel. Detailed
 local monitoring payloads can contain entity references; review or sanitize exports
 before sharing. The current Stable release is
-[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0), published
-on 12 October 2026.
+[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1), dated
+24 October 2026. See [upgrade and loaded-version guidance](V2.1.1).
 
 ## Download Diagnostics
 

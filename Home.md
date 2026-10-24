@@ -9,23 +9,36 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-Published Stable is **[v2.1.0 — Stability Score](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)**,
-released on 12 October 2026. Humidity Intelligence
-is included in the HACS default integration repository. Users should still
-check the version offered by HACS and the version actually installed in Home Assistant
-after a full restart.
-
-For the latest published Stable version, use [GitHub Releases](https://github.com/senyo888/Humidity-Intelligence/releases/latest)
-and the versions offered in HACS. The source manifest identifies a package; a branch
-merge alone does not establish publication. After updating, verify the loaded
-integration identity as described in [HACS and Updates](HACS-and-Updates).
+Current Stable is **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**,
+dated 24 October 2026. Humidity Intelligence is included in the HACS default
+integration repository. Check the version offered by HACS and the version actually
+loaded in Home Assistant after a full restart; those are separate observations.
 
 The README introduces HI and the current release. This Wiki contains the longer
 configuration, migration, service and troubleshooting guides.
 
-**In preparation: [v2.1.1 Stable source](V2.1.1).** Upgrade guidance covers
-single-level exports, revision-13 cards, optional HACS update status and report fixes.
-V2.1.0 remains the published Stable release.
+## v2.1.1 — Single-level dashboards and clearer update status
+
+![Humidity Intelligence v2.1.1 release header](https://raw.githubusercontent.com/senyo888/humidity-intelligence/main/assets/release_banner/v2.1.1_release.png)
+
+Single-level homes no longer need a dummy second level. Dashboard telemetry follows
+saved Options, configured unavailable inputs remain visible, and optional HACS update
+information stays separate from the UI revision status. Outputs text, calculated
+temperature trends and self-check reports are also corrected. Minute-based trend
+sampling can affect slope-dependent decisions; control priorities remain unchanged.
+
+See [v2.1.1 upgrade guidance](V2.1.1) for the full changes and rollback steps.
+Install the complete package and restart Home Assistant. From v2.1.0 or older card
+revisions, refresh, export and replace the complete saved Manual-card YAML. Existing
+beta.4 and RC.1 revision-13 cards remain compatible. No configuration or entity
+migration is required; restarting clears in-memory Stability history.
+
+For the latest available version, check [GitHub Releases](https://github.com/senyo888/humidity-intelligence/releases/latest)
+and HACS. See [HACS and Updates](HACS-and-Updates) to verify the loaded identity.
+
+<a id="v210--stability-score"></a>
+
+## Previous release: v2.1.0 — Stability Score
 
 The [v2.1.0 release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)
 was published on 12 October 2026 at 17:28 UTC. Its immutable
@@ -33,7 +46,6 @@ was published on 12 October 2026 at 17:28 UTC. Its immutable
 reviewed commit `6da820967173d3d29910c909a3a2a688965aa3ac`. HACS visibility can lag
 behind publication; check the version offered before updating.
 
-## v2.1.0 — Stability Score
 
 ![Humidity Intelligence v2.1 Stability Score release header](https://raw.githubusercontent.com/senyo888/humidity-intelligence/main/assets/release_banner/v2.1_release.png)
 
@@ -44,7 +56,7 @@ gaps in monitoring into the dashboard. Control still follows HI's defined priori
 The built-in autumn target band is 50–60%, with humidity danger at 64%; existing
 custom profiles keep their derivation.
 
-**When updating from an earlier V2 version, restart Home Assistant, refresh and
+**For the historical v2.1.0 upgrade, restart Home Assistant, refresh and
 export the cards, then replace the complete saved Manual-card YAML.** Earlier V2
 revisions are superseded by revision 9. Existing v2.1.0-rc.1 revision-9 cards remain
 compatible with the final version and need no extra export solely for the version

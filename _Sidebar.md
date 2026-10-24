@@ -1,7 +1,7 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
-- [v2.1.1 preparation and upgrade guidance](V2.1.1)
+- [v2.1.1 release and upgrade guidance](V2.1.1)
 - [Getting Help](Getting-Help)
 - [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)
 - [Generated Dashboards](Generated-Dashboards)

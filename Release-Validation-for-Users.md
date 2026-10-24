@@ -2,7 +2,7 @@
 
 # Release Validation for Users
 
-Unpublished Stable source guidance: [v2.1.1 Stable preparation](V2.1.1).
+Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 
@@ -27,9 +27,10 @@ guidance and performs no dashboard writes.
 
 ## v2.1.0 Update Validation
 
-[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) is the
-current Stable release, published on 12 October 2026. Confirm that HACS offers the
-expected version. After installing the complete package, perform a **full Home
+[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) was
+published on 12 October 2026. This section preserves that release’s validation steps;
+for the current release, use [v2.1.1 upgrade guidance](V2.1.1). Confirm that HACS offers
+the expected version. After installing the complete package, perform a **full Home
 Assistant restart** and verify both loader identity fields in
 [HACS and Updates](HACS-and-Updates#v210-update). v2.1.0-rc.1 installation reports do not
 establish final-package registration.

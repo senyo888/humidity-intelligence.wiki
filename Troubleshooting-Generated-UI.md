@@ -2,7 +2,7 @@
 
 # Troubleshooting Generated UI
 
-The [unpublished v2.1.1 source](V2.1.1) corrects single-level exports and explains revision-13 compatibility and the separate HACS footer status.
+[v2.1.1 Stable](V2.1.1) corrects single-level exports and explains revision-13 compatibility and the separate HACS footer status.
 
 Generated dashboards are display surfaces. They should show what Humidity Intelligence
 knows from backend telemetry, mappings, diagnostics, and runtime state.

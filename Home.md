@@ -23,6 +23,10 @@ integration identity as described in [HACS and Updates](HACS-and-Updates).
 The README introduces HI and the current release. This Wiki contains the longer
 configuration, migration, service and troubleshooting guides.
 
+**In preparation: [v2.1.1-rc.1](V2.1.1-Release-Candidate).** Candidate guidance covers
+single-level exports, revision-13 cards, optional HACS update status and report fixes.
+V2.1.0 remains the published Stable release.
+
 The [v2.1.0 release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0)
 was published on 12 October 2026 at 17:28 UTC. Its immutable
 [source tag](https://github.com/senyo888/humidity-intelligence/tree/v2.1.0) identifies
@@ -42,7 +46,7 @@ custom profiles keep their derivation.
 
 **When updating from an earlier V2 version, restart Home Assistant, refresh and
 export the cards, then replace the complete saved Manual-card YAML.** Earlier V2
-revisions are superseded by revision 9. Existing RC.1 revision-9 cards remain
+revisions are superseded by revision 9. Existing v2.1.0-rc.1 revision-9 cards remain
 compatible with the final version and need no extra export solely for the version
 bump. See [HACS and Updates](HACS-and-Updates#v210-update) and
 [Generated Dashboards](Generated-Dashboards#v210-card-update).

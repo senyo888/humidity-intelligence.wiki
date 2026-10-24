@@ -2,6 +2,8 @@
 
 # Diagnostics and Support Bundle
 
+Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+
 Humidity Intelligence is built to explain itself through Home Assistant entities,
 reason text, generated dashboard state, and diagnostics. When something is confusing,
 the diagnostics bundle gives maintainers the fastest clean view of what Home Assistant

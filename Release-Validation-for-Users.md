@@ -2,6 +2,8 @@
 
 # Release Validation for Users
 
+Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+
 This page is a user-safe checklist for after updating Humidity Intelligence.
 
 The maintainer release process stays in the repository release governance, version
@@ -29,13 +31,13 @@ guidance and performs no dashboard writes.
 current Stable release, published on 12 October 2026. Confirm that HACS offers the
 expected version. After installing the complete package, perform a **full Home
 Assistant restart** and verify both loader identity fields in
-[HACS and Updates](HACS-and-Updates#v210-update). RC.1 installation reports do not
+[HACS and Updates](HACS-and-Updates#v210-update). v2.1.0-rc.1 installation reports do not
 establish final-package registration.
 
 - Verify the loaded complete package identity and registration after restart.
 - **For older V2 cards, run `refresh_ui`, export with `view_cards` or `dump_cards`,
   and replace the complete YAML in every saved Mobile/Tablet Manual card.** Save and
-  refresh the frontend; verify revision 9, superseding revisions 1–8. Existing RC.1
+  refresh the frontend; verify revision 9, superseding revisions 1–8. Existing v2.1.0-rc.1
   revision-9 cards remain compatible and need no extra export solely for the final
   version bump. See [Generated Dashboards](Generated-Dashboards#v210-card-update).
 - Run `v205_release_check` from an authenticated admin session. Its historical name

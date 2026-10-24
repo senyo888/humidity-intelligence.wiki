@@ -1,6 +1,7 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
+- [v2.1.1 candidate guidance](V2.1.1-Release-Candidate)
 - [Getting Help](Getting-Help)
 - [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)
 - [Generated Dashboards](Generated-Dashboards)

@@ -2,6 +2,8 @@
 
 # HACS and Updates
 
+For unpublished v2.1.1 changes, see [candidate update and card guidance](V2.1.1-Release-Candidate). Published Stable remains v2.1.0.
+
 HACS update visibility can lag behind GitHub release state. When Home Assistant still
 shows an older Humidity Intelligence version, start with the update path Home Assistant
 and HACS can actually see.
@@ -35,14 +37,14 @@ To update:
    alone cannot replace old saved YAML.
 5. Check the revision footer and the [post-update checklist](Release-Validation-for-Users#v210-update-validation).
 
-Both final V2 layouts use revision **9**, superseding revisions 1–8. Existing RC.1
+Both final V2 layouts use revision **9**, superseding revisions 1–8. Existing v2.1.0-rc.1
 revision-9 cards remain compatible and need no additional export solely for the final
-version bump. V1 Mobile also needs replacement YAML for the RC.1 Drift detail fix if
+version bump. V1 Mobile also needs replacement YAML for the v2.1.0-rc.1 Drift detail fix if
 that correction is absent from its saved card. See [Generated Dashboards](Generated-Dashboards).
 
 No V2 configuration, stored-data or entity-registry migration is required. Restart or
 entry reload resets the in-memory Stability history and starts collection again.
-Installing the final package is a separate operation from completing RC.1 validation;
+Installing the final package is a separate operation from completing v2.1.0-rc.1 validation;
 an earlier package's report does not establish that the final version is loaded.
 
 ### Manual Package Update

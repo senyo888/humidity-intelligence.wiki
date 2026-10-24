@@ -2,6 +2,8 @@
 
 # Generated Dashboards
 
+Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
@@ -25,9 +27,9 @@ fully restarting Home Assistant:
 5. Refresh the browser or Companion app. Clear its cache only if the old renderer
    remains, then check the card and its footer.
 
-Existing RC.1 revision-9 cards remain compatible with final v2.1.0 and need no extra
+Existing v2.1.0-rc.1 revision-9 cards remain compatible with final v2.1.0 and need no extra
 export for the version bump alone. Re-export is still needed after UI-affecting options
-or mappings change. V1 Mobile needs fresh YAML if it lacks the RC.1 Drift detail fix.
+or mappings change. V1 Mobile needs fresh YAML if it lacks the v2.1.0-rc.1 Drift detail fix.
 Pasting replacement YAML alone needs no Home Assistant restart; loading the new package
 does. Restart/reload clears in-memory Stability history.
 

@@ -2,6 +2,8 @@
 
 # Services Reference
 
+Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+
 Humidity Intelligence services are available from Home Assistant **Developer Tools ->
 Actions** under the `humidity_intelligence` domain.
 
@@ -67,7 +69,7 @@ inferring a filename.
 After changing options, output-detail visibility, optional card rows, or mappings,
 export fresh YAML and replace the complete YAML in the relevant Manual card. For the
 v2.1 update, earlier V2 revisions require fresh revision-9 exports and full saved-card
-replacement. Existing RC.1 revision-9 cards remain compatible with the final version
+replacement. Existing v2.1.0-rc.1 revision-9 cards remain compatible with the final version
 bump. See [the card update sequence](Generated-Dashboards#v210-card-update).
 
 External `dump_cards`, `view_cards`, and `create_dashboard` calls require an
@@ -159,7 +161,7 @@ emergency stays the highest-priority safety lane.
 | Service | Use |
 | --- | --- |
 | `self_check` | Validate mappings, telemetry setup, drift-helper status, frontend dependency status, and local HI snapshot status. |
-| `v205_release_check` | Run a read-only release-validation support report. |
+| `v205_release_check` | Validate the installed package without controlling devices; rebuild the in-memory mapping/card cache and write a private report and notification. |
 | `dump_diagnostics` | Export fuller local diagnostics for maintainer/debug workflows. |
 
 ```yaml
@@ -174,12 +176,14 @@ Treat it as local/private until reviewed or sanitized.
 ```yaml
 service: humidity_intelligence.v205_release_check
 data:
-  write_test_exports: true
+  write_test_exports: false
+  require_local_hi_snapshot: false
   filename: humidity_intelligence_v205_release_check.json
 ```
 
-`v205_release_check` keeps its historical service name while validating the
-v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions. It can verify generated-card visibility, cached
+In published v2.1.0, `v205_release_check` keeps its historical service name while validating the
+v2.0.5-v2.0.12 and v2.1.0 beta/rc/stable versions. The unpublished v2.1.1 candidate
+extends this range through v2.1.1 beta/rc/stable. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under
@@ -188,6 +192,11 @@ writes scoped and unscoped test card exports under
 `/config/humidity_intelligence/ui/` to confirm export-scope behavior. It is
 runtime/device read-only: output service calls, helper changes, dashboard mutation,
 and Home Assistant reloads stay outside this validation service.
+
+The report-only example disables test exports and the local snapshot requirement.
+The check still rebuilds its in-memory mapping/card cache, writes its private report
+and posts a notification. Preserve existing fixed-name reports before recollecting;
+generated exports do not replace saved Manual cards automatically.
 
 ```yaml
 service: humidity_intelligence.dump_diagnostics

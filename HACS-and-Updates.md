@@ -2,7 +2,7 @@
 
 # HACS and Updates
 
-For unpublished v2.1.1 changes, see [candidate update and card guidance](V2.1.1-Release-Candidate). Published Stable remains v2.1.0.
+For unpublished v2.1.1 changes, see [Stable preparation and card guidance](V2.1.1). Published Stable remains v2.1.0.
 
 HACS update visibility can lag behind GitHub release state. When Home Assistant still
 shows an older Humidity Intelligence version, start with the update path Home Assistant

@@ -2,7 +2,7 @@
 
 # Generated Dashboards
 
-Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+Unpublished Stable source guidance: [v2.1.1 Stable preparation](V2.1.1).
 
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
 runtime truth used by the backend. The dashboard works as a display surface for

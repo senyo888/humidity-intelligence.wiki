@@ -23,7 +23,7 @@ integration identity as described in [HACS and Updates](HACS-and-Updates).
 The README introduces HI and the current release. This Wiki contains the longer
 configuration, migration, service and troubleshooting guides.
 
-**In preparation: [v2.1.1-rc.1](V2.1.1-Release-Candidate).** Candidate guidance covers
+**In preparation: [v2.1.1 Stable source](V2.1.1).** Upgrade guidance covers
 single-level exports, revision-13 cards, optional HACS update status and report fixes.
 V2.1.0 remains the published Stable release.
 

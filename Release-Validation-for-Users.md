@@ -2,7 +2,7 @@
 
 # Release Validation for Users
 
-Unpublished candidate guidance: [v2.1.1 RC](V2.1.1-Release-Candidate).
+Unpublished Stable source guidance: [v2.1.1 Stable preparation](V2.1.1).
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 

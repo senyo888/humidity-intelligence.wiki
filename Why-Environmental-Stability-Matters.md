@@ -35,8 +35,8 @@ The useful part is the explanation: open the badge to inspect deductions, eviden
 and recorded history. Missing observations stay visible, so the score can be read in
 context rather than treated as a guarantee. Current alerts, device status and HI's
 reason for controlling an output remain separate. This is included in
-[v2.1.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0), published
-on 12 October 2026. Check the version offered in HACS before updating.
+[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1), published
+on 24 October 2026. Check the version offered in HACS before updating.
 
 ## Why Evenings And Nights Matter
 

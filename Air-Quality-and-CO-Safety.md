@@ -81,9 +81,11 @@ reliable sensor is configured.
 CO2 and carbon monoxide are separate telemetry types with different safety meanings.
 Treating them separately keeps the reason panel clearer.
 
-## AQ evidence in the v2.1 Stability score
+<a id="aq-evidence-in-the-v21-stability-score"></a>
 
-The v2.1.0 release source uses schema 3/formula 4 and observes enabled individual CO2, PM2.5 and VOC
+## AQ evidence in the v2.1.1 Stability score
+
+V2.1.1 uses schema 3/formula 4 and observes enabled individual CO2, PM2.5 and VOC
 conditions per level, using configured IAQ only when that level has no individual
 conditions enabled. Missing selected inputs remain incomplete evidence. Routine
 non-CO AQ adds a recoverable additional deduction of up to 12 points; six observed-clear hours

@@ -60,6 +60,12 @@ Keep the prior complete package, entry settings, monitoring custody and saved ca
 together for [rollback](HACS-and-Updates#v211-update). Package and dashboard rollback
 are separate; restart/reload clears in-memory Stability history.
 
+<details>
+<summary>Earlier release validation records</summary>
+
+These records retain their original version and card-compatibility scope. Use the
+[v2.1.1 checklist](#v211-update-validation) for the current release.
+
 <a id="v21-candidate-checks"></a>
 <a id="v210-update-validation"></a>
 
@@ -133,6 +139,8 @@ procedure; this is not a permanent Stable installation rule. Keep disk inventory
 each restart's loaded identity, registration, and later runtime checks separate.
 If registration fails, capture setup errors and investigate before another restart.
 
+</details>
+
 When checking Manual mode during an ordinary safe operating period, observe that
 ordinary output control is handed back without resetting devices, the reason explains
 Manual, and normal AUTO resumes when Manual is released. CO remains the configured
@@ -168,7 +176,9 @@ See [HACS and Updates](HACS-and-Updates) for the longer support path.
 
 ## V2.0.9 Generated-Artifact Migration
 
-After installing the v2.0.9 package and fully restarting Home Assistant:
+For an upgrade from v2.0.8 or earlier, migrate any external consumers of legacy
+config-root reports or cards. After installing the current complete package and
+fully restarting Home Assistant:
 
 1. run the required writer action from an authenticated admin UI or API session
 2. verify fresh JSON under `/config/humidity_intelligence/exports/` or card YAML under
@@ -216,21 +226,17 @@ details:
 Generated dashboards stay useful when they mirror backend state. If the dashboard looks
 more confident than the runtime state, report it.
 
-v2.0.12 does not change generated-card source bytes, so the update alone requires no
-`refresh_ui`, new export, or Manual-card replacement. If exported YAML differs
-unexpectedly, check package identity, options, mappings, and entry changes, and collect
-diagnostics before replacing it.
-
-For v2.0.8 generated-card changes, expect the default V2 control row to show the
-passive Stability preview badge instead of the old Pause LIVE tile. Refresh or
-re-export generated cards and update pasted Manual-card YAML if the dashboard still
-shows the older surface.
+V2.1.1 uses V2 UI revision **13**. Older revisions require fresh exports and complete
+saved-card replacement; v2.1.1-beta.4 and v2.1.1-rc.1 revision-13 cards remain
+compatible. If exported YAML differs unexpectedly, check package identity, saved
+Options, mappings and entry changes, then collect diagnostics. An older passive
+Stability preview or Pause LIVE tile is not the current V2.1.1 card surface.
 
 ## Home Assistant 2026.7 Percentage Units
 
-v2.0.8 updates computed humidity, target, drift, and delta sensors to use Home
-Assistant's `UnitOfRatio.PERCENTAGE` unit enumerator on Core `2026.7`, with a legacy
-`%` fallback for older supported Core versions.
+HI uses Home Assistant's `UnitOfRatio.PERCENTAGE` unit enumerator for computed
+humidity, target, drift and delta sensors, with a legacy `%` fallback for older
+supported Core versions. This compatibility behavior was introduced in v2.0.8.
 
 This is a compatibility update, not a new entity contract. After restart, the same HI
 humidity, target, drift, and delta entities should keep their existing entity IDs,

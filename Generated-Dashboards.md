@@ -63,6 +63,9 @@ manual dismissal and two-minute inactivity closing. V1 Drift remains an untimed
 snapshot. Native Home Assistant more-info and the shared native Outputs expander
 keep their own behavior.
 
+<details>
+<summary>Historical v2.0.12 card compatibility</summary>
+
 ## v2.0.12 Update
 
 v2.0.12 changes no generated-card bytes. Existing Manual cards need no re-export for
@@ -70,11 +73,13 @@ this update. The humanised Manual explanation comes from backend reason text.
 After installing the package, fully restart Home Assistant and verify loaded identity
 and registration using [HACS and Updates](HACS-and-Updates#v2012-update).
 
+</details>
+
 ## Core Rule
 
 Generated dashboards are designed to reflect backend truth.
 
-In v2.0.8, default generated V2 dashboards are intentionally status/read-only surfaces
+Default generated V2 dashboards are status/read-only surfaces
 where appropriate. Pause/resume and standalone View Cards controls are kept out of
 default runtime card surfaces; explicit Home Assistant service/admin workflows remain
 available.
@@ -116,16 +121,15 @@ entry-qualified names. Adding or removing entries regenerates the current naming
 shape, but superseded files can remain externally readable until an exact purge.
 Always use the newest notification's exact path rather than inferring a filename.
 
-The v2.0.10 generated cards keep ventilation and humidifier chips in one
+V2.1.1 generated cards keep ventilation and humidifier chips in one
 horizontally scrollable Current Air Control row. Humidifier `On` and `Requested` use
 cyan; `Idle`, `Retrying`, `Stopping`, and `Isolated` amber; `Fault` and `Degraded` red;
 and `Unknown` grey. This is layout only: humidifier demand and observed output truth
 remain independent from the selected ventilation lane.
 
-Already-pasted Manual cards are static. After installing v2.0.10 and fully restarting
-Home Assistant, run `refresh_ui`, export with
-`dump_cards` or `view_cards`, replace the complete Manual-card YAML, and refresh the
-frontend if cached. No registered or YAML-mode dashboard document should be replaced
+Already-pasted Manual cards are static. Follow the
+[v2.1.1 card update](#v211-card-update) above when upgrading older cards or changing
+UI-affecting options, then refresh the frontend if cached. No registered or YAML-mode dashboard document should be replaced
 with an HI card fragment.
 
 `create_dashboard` is retained for call compatibility but is a no-write guidance
@@ -145,8 +149,7 @@ When a frontend dependency is missing or Home Assistant exposes limited Lovelace
 resource information, start with the dashboard/support path first. The backend control
 engine has its own runtime evidence surfaces.
 
-Published v2.0.x cards use the passive Stability preview. The v2.1.0 release source uses
-backend schema 3/formula 4 and opens score details in a native dialog, with Diagnostics
+V2.1.1 uses backend schema 3/formula 4 and opens score details in a native dialog, with Diagnostics
 more-info as the compatibility fallback. See [Stability Score](Stability-Score) for
 deductions, collection, real history, gaps and reset behavior. Missing or malformed
 payloads show no score; the card never derives a replacement value.

@@ -9,9 +9,11 @@ It replaces competing automation chains with one visible environmental controlle
 reads the configured telemetry, checks gates and risks, resolves priority, and exposes
 the reason so you can see why the selected state won.
 
-## Observational features in v2.1
+<a id="observational-features-in-v21"></a>
 
-The v2.1.0 release source includes [Stability Score](Stability-Score), recorded
+## Observational features in v2.1.1
+
+V2.1.1 includes [Stability Score](Stability-Score), recorded
 histories and optional output monitoring alongside this control model. They explain
 observed evidence and never select lanes or create output commands. A monitor's
 custom meaning or guidance does not alter detection rules, isolation or device
@@ -66,7 +68,7 @@ reason matches the active decision.
 
 ## Manual Output Handover
 
-In v2.0.12, Manual cancels pending ordinary output work and hands control back without
+Manual cancels pending ordinary output work and hands control back without
 resetting configured fans, switches, humidifiers, or visual alerts. Humidifier
 reconciliation reports observed-only `manual_hold`; it does not claim an HI command.
 Turning Manual off restores normal AUTO ownership. The reason field explains the
@@ -103,7 +105,7 @@ uses target-relative states such as:
 - above target
 - high risk
 
-In v2.1, built-in Autumn uses 50–60% as its target band. Above 60% is above
+In v2.1.1, built-in Autumn uses 50–60% as its target band. Above 60% is above
 target; 64% or higher meets the humidity-danger threshold. These profile boundaries
 are not universal safe cutoffs. A custom 50–60% band derives 67.5% high risk and is
 not equivalent to selecting Autumn. See [profile settings](Configuration-Walkthrough#operating-schedule--limits).

@@ -3,8 +3,7 @@
 # Output Monitoring
 
 Optional output monitoring adds reported device conditions and gaps in monitoring to
-HI's dashboard. Introduced in v2.1.0, it remains available in
-**[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**.
+HI's dashboard in **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**.
 Check the version offered in HACS before updating.
 
 Monitoring is disabled by default and native Outputs remains the default view. The

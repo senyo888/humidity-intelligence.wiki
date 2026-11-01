@@ -8,10 +8,10 @@ already installed and you are setting it up through the integration UI.
 ## Version-specific labels
 
 **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)** is
-the current Stable release, published on 24 October 2026. It retains the v2.1 labels below.
+the current Stable release, published on 24 October 2026. The labels below match its configuration flow.
 Check the version offered in HACS before updating.
 
-| Earlier label | Current v2.1 label |
+| Earlier label | Current v2.1.1 label |
 | --- | --- |
 | Frontend Dependencies | Dashboard add-ons |
 | Global Gates | Operating schedule & limits |
@@ -23,8 +23,8 @@ Check the version offered in HACS before updating.
 | Finish (final options action) | Save changes |
 
 The configuration screenshots below show an earlier layout. The written guidance
-reflects the current v2.1 configuration options. Existing saved keys remain
-compatible. V2.1 retains the built-in Autumn target change introduced in beta.12;
+reflects the v2.1.1 configuration options. Existing saved keys remain
+compatible. The built-in Autumn target is 50–60%, with humidity danger at 64%;
 optional output monitoring retains its own saved rules. Screenshot values are examples, not current
 profile defaults.
 The first-run welcome page still supports starting with a small sensor set and
@@ -126,7 +126,7 @@ Common examples:
 Start with recommended defaults unless you already know the home needs a different
 control window or target profile.
 
-For the v2.1 built-in **Autumn** profile, 50–60% is in target, readings above 60%
+For the v2.1.1 built-in **Autumn** profile, 50–60% is in target, readings above 60%
 are above target, and 64% or higher meets the humidity-danger threshold. Automatic
 mode selects Autumn during September–November; explicit Autumn selection uses the
 same profile. The target band affects humidifier start/recovery and target-relative
@@ -223,7 +223,7 @@ slope truth from HI rather than dashboard-side threshold guesses.
 
 Advanced temperature-slope options let you decide whether HI calculates slope or uses
 provided slope sensors. Source selection should use stable temperature entities only.
-If an Advanced source list is collapsed and submits empty, v2.0.8 falls back to the
+If an Advanced source list is collapsed and submits empty, HI falls back to the
 configured temperature sensors or saved source defaults instead of trapping setup in a
 hidden validation error.
 

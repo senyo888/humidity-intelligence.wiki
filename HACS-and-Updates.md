@@ -94,6 +94,12 @@ The repository may stage a newer `manifest.json` version before a GitHub release
 published. GitHub Releases records publication; HACS shows offered versions, while Home Assistant
 loader diagnostics establish the loaded integration identity.
 
+<details>
+<summary>Earlier release compatibility and migration history</summary>
+
+These records describe the named older releases. For the current package and card
+refresh, use the [v2.1.1 update sequence](#v211-update).
+
 For v2.0.8, the repository metadata may show Home Assistant Core `2026.7`
 percentage-unit compatibility before the matching GitHub Release is visible. After
 installing and restarting, computed humidity, target, drift, and delta sensors should
@@ -183,6 +189,8 @@ No Manual-card re-export is required for v2.0.12 because generated-card bytes ar
 unchanged. No config-entry, entity-registry, stored-data, threshold, lane-order,
 service-name, or dashboard migration is required. For upgrades crossing v2.0.9,
 external report/card consumers still need the owned-directory migration described above.
+
+</details>
 
 ## If HACS Still Shows An Older Version
 

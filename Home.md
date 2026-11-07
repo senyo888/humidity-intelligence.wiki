@@ -18,9 +18,9 @@ active emergency latched.
 
 See [v2.1.2 release and upgrade guidance](V2.1.2). On Home Assistant 2026.11+, use
 **Settings → Marketplace**; earlier supported versions retain HACS. Install the
-complete package and fully restart Home Assistant. Existing beta.1 revision-14
-cards stay compatible; from v2.1.1 or earlier cards, refresh/export and replace the
-complete saved Manual-card YAML. Review sensor units and mappings before updating.
+complete package and fully restart Home Assistant. Both V2 layouts now use revision 16; from beta.1 revision 14, v2.1.1 or earlier
+cards, refresh/export and replace the complete saved Manual-card YAML. Optional
+unconfigured sources are removed from generated JavaScript as well as YAML. Review sensor units and mappings before updating.
 Restart clears in-memory Stability history.
 
 *V2.1.2 is in release preparation. The latest published Stable remains

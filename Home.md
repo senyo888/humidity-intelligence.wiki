@@ -1,8 +1,15 @@
+![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
+
 # Humidity Intelligence Manual
 
-## v2.1.2 — Home Assistant 2026.11 Harmonization
+Welcome to the Humidity Intelligence support manual.
 
-![Humidity Intelligence v2.1.2 — Home Assistant 2026.11 Harmonization](https://raw.githubusercontent.com/senyo888/humidity-intelligence/senyo888-patch-1/assets/release_banner/v2.1.2_release.png)
+Humidity Intelligence is a deterministic environmental control engine for Home
+Assistant. The README is still the best place to start if you are installing the
+integration or checking the current release. This Wiki is for the longer, practical
+guides that help once you are using it in a real Home Assistant home.
+
+## v2.1.2 — Home Assistant 2026.11 Harmonization
 
 Smaller Marketplace downloads, consistent air-quality units and clearer update
 status build on the continuing V2.1 Stability Score experience. CO emergency
@@ -66,13 +73,6 @@ Use this manual when you want to:
 This manual is written for people who already know their way around Home Assistant. It
 keeps the explanations practical, avoids hidden assumptions, and always points back to
 the repository when behavior matters.
-
-Welcome to the Humidity Intelligence support manual.
-
-Humidity Intelligence is a deterministic environmental control engine for Home
-Assistant. The README is still the best place to start if you are installing the
-integration or checking the current release. This Wiki is for the longer, practical
-guides that help once you are using it in a real Home Assistant home.
 
 ## Start Here
 

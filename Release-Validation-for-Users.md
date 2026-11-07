@@ -2,7 +2,7 @@
 
 # Release Validation for Users
 
-Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
+V2.1.2 preparation: [Home Assistant 2026.11 Harmonization](V2.1.2). Published Stable remains v2.1.1 until publication.
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 
@@ -10,7 +10,17 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
-## v2.1.1 Update Validation
+## v2.1.2 Update Validation
+
+Use the [v2.1.2 checklist](V2.1.2#update-and-verify) to verify package-manager
+offering, loaded code, entities/services and saved-card compatibility separately.
+Review `aq_inputs` for unsupported, invalid or missing readings. Both V2 layouts
+retain beta.1 revision 14; revision 13 and earlier cards need replacement.
+An earlier beta report does not establish that final stable bytes are installed.
+
+<a id="v211-update-validation"></a>
+
+## Historical v2.1.1 Update Validation
 
 [v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1) was
 published on 24 October 2026. Confirm that HACS offers the intended version. After
@@ -64,7 +74,7 @@ are separate; restart/reload clears in-memory Stability history.
 <summary>Earlier release validation records</summary>
 
 These records retain their original version and card-compatibility scope. Use the
-[v2.1.1 checklist](#v211-update-validation) for the current release.
+[v2.1.1 checklist](#v211-update-validation) for that historical release.
 
 <a id="v21-candidate-checks"></a>
 <a id="v210-update-validation"></a>

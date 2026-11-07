@@ -8,6 +8,19 @@ responsibilities stay with the appropriate dedicated devices and official guidan
 
 This page explains the public support boundary in plain language.
 
+## V2.1.2 unit and clearance changes
+
+V2.1.2 preparation normalizes VOC concentration to ppb, CO/CO₂ to ppm and PM2.5
+to µg/m³. Unsupported or invalid readings remain visible as incomplete evidence.
+VOC indices and mass concentrations cannot be inferred as ppb. Check source units
+and existing thresholds before updating; HI does not rewrite sensors, thresholds
+or history. See the [canonical unit table and migration guide](https://github.com/senyo888/humidity-intelligence/blob/main/docs/home-assistant-2026.11.md#air-quality-units-and-co-clearance).
+
+An active CO emergency clears only after every configured source provides valid
+readings below the clear threshold for a fresh, continuous two-minute hold.
+Missing or invalid evidence resets that hold. Highest-priority CO protection,
+thresholds and lane order remain unchanged. See [v2.1.2 guidance](V2.1.2).
+
 ## What AQ Means In HI
 
 Air quality support is telemetry-driven. HI reflects the Home Assistant entities you

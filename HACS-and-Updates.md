@@ -1,12 +1,22 @@
 ![Humidity Intelligence Wiki](assets/hi-wiki-banner.png)
 
-# HACS and Updates
+# Marketplace, HACS and Updates
 
-For v2.1.1 Stable, see [release and card upgrade guidance](V2.1.1). Check the version offered by HACS separately from the version loaded after a restart.
+For v2.1.2 preparation, see [Home Assistant 2026.11 Harmonization](V2.1.2).
+Published Stable remains v2.1.1 until publication. Check the version offered by
+the package manager separately from the version loaded after a restart.
 
-HACS update visibility can lag behind GitHub release state. When Home Assistant still
-shows an older Humidity Intelligence version, start with the update path Home Assistant
-and HACS can actually see.
+On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported
+versions use HACS. Repository refresh checks metadata; it does not install a
+package or prove loaded identity. V2.1.2 supplies the named component ZIP instead
+of the full repository archive. Existing tags retain their delivery limitations;
+see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/main/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
+
+For the new package, follow the [v2.1.2 update and verification steps](V2.1.2#update-and-verify).
+Revision-14 beta.1 cards stay compatible; earlier cards need fresh exports and
+complete saved YAML replacement after the package update and full restart.
+
+The following HACS button is for installations that still use HACS:
 
 [![Open your Home Assistant instance and open Humidity Intelligence inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=senyo888&repository=humidity-intelligence&category=integration)
 
@@ -14,7 +24,9 @@ Humidity Intelligence is included in the HACS default integration repository. Th
 button opens its HACS entry; select **Download** or **Update** there. It does not install
 or restart Home Assistant automatically.
 
-## v2.1.1 Update
+<a id="v211-update"></a>
+
+## Historical v2.1.1 Update
 
 **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**
 was published on 24 October 2026. Check that HACS offers **v2.1.1** before downloading.
@@ -74,7 +86,7 @@ is empty; see [Output Monitoring](Output-Monitoring#rollback).
 V2.1.0 was published on 12 October 2026. Its V2 layouts used revision 9, superseding
 1–8; v2.1.0-rc.1 revision-9 cards stayed compatible with that final version. V1 Mobile
 needed fresh YAML if it lacked the RC's Drift detail fix. These are historical
-compatibility facts. Follow the [v2.1.1 steps](#v211-update) for the current package.
+compatibility facts. Follow the guide for the version you install; the v2.1.1 steps above remain historical.
 
 ## First Checks
 

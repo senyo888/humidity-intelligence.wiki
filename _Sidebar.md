@@ -1,7 +1,8 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
-- [v2.1.1 release and upgrade guidance](V2.1.1)
+- [v2.1.2 — Home Assistant 2026.11 Harmonization](V2.1.2)
+- [v2.1.1 historical upgrade guidance](V2.1.1)
 - [Getting Help](Getting-Help)
 - [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)
 - [Generated Dashboards](Generated-Dashboards)
@@ -10,7 +11,7 @@
 - [Migration Guide — V1 to V2](Migration-Guide-V1-to-V2)
 - [UI Gallery](UI-Gallery)
 - [Services Reference](Services-Reference)
-- [HACS and Updates](HACS-and-Updates)
+- [Marketplace, HACS and Updates](HACS-and-Updates)
 - [FAQ](FAQ)
 
 ## User Guides

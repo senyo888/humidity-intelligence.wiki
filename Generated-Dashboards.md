@@ -2,13 +2,26 @@
 
 # Generated Dashboards
 
-Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
+V2.1.2 preparation: [release and upgrade steps](V2.1.2). Published Stable remains v2.1.1 until publication.
 
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
-## v2.1.1 Card Update
+## v2.1.2 Card Update
+
+Both V2 layouts use revision **14**, with stamp schema/generator **1**. Existing
+v2.1.2-beta.1 cards remain compatible with stable 2.1.2; no replacement is needed
+solely for the version change. From revision 13 or earlier, refresh/export and
+replace every complete saved Manual-card YAML after installing the package and
+fully restarting Home Assistant. See [the exact sequence](V2.1.2#update-and-verify).
+
+The update footer recognizes Marketplace and legacy HACS. Its provider report,
+the loaded integration version and the card revision are separate evidence.
+
+<a id="v211-card-update"></a>
+
+## Historical v2.1.1 Card Update
 
 [v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1),
 published on 24 October 2026, uses V2 Mobile and Tablet revision **13**, superseding
@@ -43,8 +56,7 @@ visible, and missing required mappings prevent a verified export.
 
 V2.1.0 used revision 9, superseding revisions 1–8, with stamp schema/generator 1.
 Its RC.1 revision-9 cards stayed compatible with final v2.1.0. V1 Mobile needed fresh
-YAML if it lacked that RC's Drift detail fix. For the current package, follow the
-[v2.1.1 sequence above](#v211-card-update).
+YAML if it lacked that RC's Drift detail fix. Follow the guide for the version you install; these earlier sequences remain historical.
 
 ## Read the revision footer
 

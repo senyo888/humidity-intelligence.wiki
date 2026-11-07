@@ -10,7 +10,8 @@ integration or checking the current release. This Wiki is for the longer, practi
 guides that help once you are using it in a real Home Assistant home.
 
 Published Stable is **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)**,
-released on 24 October 2026. The next stable package is being prepared and tested.
+released on 24 October 2026. The v2.1.2 candidate has passed its Stable-instance
+upgrade test; promotion and publication remain separate.
 Check the offered Marketplace/HACS version and the version actually loaded after a
 full restart separately.
 

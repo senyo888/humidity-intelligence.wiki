@@ -10,11 +10,12 @@ On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported
 versions use HACS. Repository refresh checks metadata; it does not install a
 package or prove loaded identity. V2.1.2 supplies the named component ZIP instead
 of the full repository archive. Existing tags retain their delivery limitations;
-see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/main/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
+see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
 
 For the new package, follow the [v2.1.2 update and verification steps](V2.1.2#update-and-verify).
-Revision-14 beta.1 cards stay compatible; earlier cards need fresh exports and
-complete saved YAML replacement after the package update and full restart.
+Both V2 layouts now use revision **16**. All earlier saved cards, including
+beta.1 revision 14 and revision 15, need fresh exports and complete saved YAML
+replacement after the package update and full restart.
 
 The following HACS button is for installations that still use HACS:
 

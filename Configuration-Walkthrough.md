@@ -9,7 +9,9 @@ already installed and you are setting it up through the integration UI.
 
 **[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)** is
 the current Stable release, published on 24 October 2026. The labels below match its configuration flow.
-Check the version offered in HACS before updating.
+Check the version offered in **Settings → Marketplace** on Home Assistant 2026.11
+or later, or in HACS on earlier supported versions, before updating. The v2.1.2
+candidate uses the same configuration sections with this updated package-manager guidance.
 
 | Earlier label | Current v2.1.1 label |
 | --- | --- |

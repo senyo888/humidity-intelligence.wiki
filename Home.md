@@ -23,10 +23,14 @@ cards, refresh/export and replace the complete saved Manual-card YAML. Optional
 unconfigured sources are removed from generated JavaScript as well as YAML. Review sensor units and mappings before updating.
 Restart clears in-memory Stability history.
 
-*V2.1.2 is in release preparation. The latest published Stable remains
-[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)
-until promotion and publication are complete. Verify the offered version and
-loaded version separately.*
+The final corrected package passed its own Stable-instance test: 13 passes,
+3 explained warnings and no failures. Both saved revision-16 layouts showed
+**UI current**. The merged main source has the same tested component bytes;
+earlier Lab results retain their original package scope. Final stable
+Marketplace discovery and installation remain separate checks.
+
+**[V2.1.2 is the current Stable release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)**,
+published 8 November 2026. Verify the offered version and loaded version separately.
 
 Thanks to [@Slaybcn](https://github.com/Slaybcn) for reporting the installation
 failure and sharing logs in [#145](https://github.com/senyo888/humidity-intelligence/issues/145),
@@ -40,7 +44,7 @@ and to [@Thorsten1982](https://github.com/Thorsten1982) for confirming the same 
 
 | Release | What it introduced | Details |
 | --- | --- | --- |
-| v2.1.2 — in preparation | Home Assistant 2026.11 Harmonization | [Changes and upgrade guide](V2.1.2) |
+| v2.1.2 — Current Stable, 8 November 2026 | Home Assistant 2026.11 Harmonization | [Changes and upgrade guide](V2.1.2) |
 | v2.1.1 — 24 October 2026 | Single-level dashboards and update clarity | [Upgrade guide](V2.1.1) · [Release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1) |
 | v2.1.0 — 12 October 2026 | Stability Score, its supporting evidence and optional output monitoring | [Stability Score](Stability-Score) · [Release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) |
 

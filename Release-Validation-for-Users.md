@@ -2,7 +2,7 @@
 
 # Release Validation for Users
 
-V2.1.2 preparation: [Home Assistant 2026.11 Harmonization](V2.1.2). Published Stable remains v2.1.1 until publication.
+Current Stable: **v2.1.2**, published 8 November 2026. See [Home Assistant 2026.11 Harmonization](V2.1.2).
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 
@@ -15,7 +15,9 @@ post-update checklist.
 Use the [v2.1.2 checklist](V2.1.2#update-and-verify) to verify package-manager
 offering, loaded code, entities/services and saved-card compatibility separately.
 Review `aq_inputs` for unsupported, invalid or missing readings. Both V2 layouts
-retain beta.1 revision 14; revision 13 and earlier cards need replacement.
+use revision 16, superseding revisions 1–15. Earlier saved cards, including beta.1
+revision 14, need fresh exports and complete replacement; existing revision-16
+cards remain compatible.
 An earlier beta report does not establish that final stable bytes are installed.
 
 <a id="v211-update-validation"></a>
@@ -83,7 +85,7 @@ These records retain their original version and card-compatibility scope. Use th
 
 V2.1.0 used V2 revision 9, superseding 1–8; its RC.1 revision-9 cards remained compatible
 with the final v2.1.0 version. Those reports retain their original package scope.
-Use the [current checklist](#v211-update-validation) for v2.1.1, including revision 13.
+Use the [historical v2.1.1 checklist](#v211-update-validation) for that version, including revision 13.
 
 ## Earlier update context
 
@@ -236,11 +238,11 @@ details:
 Generated dashboards stay useful when they mirror backend state. If the dashboard looks
 more confident than the runtime state, report it.
 
-V2.1.1 uses V2 UI revision **13**. Older revisions require fresh exports and complete
-saved-card replacement; v2.1.1-beta.4 and v2.1.1-rc.1 revision-13 cards remain
-compatible. If exported YAML differs unexpectedly, check package identity, saved
+V2.1.2 uses V2 UI revision **16**. Revisions 1–15, including beta.1 revision 14,
+require fresh exports and complete saved-card replacement; existing revision-16
+cards remain compatible. If exported YAML differs unexpectedly, check package identity, saved
 Options, mappings and entry changes, then collect diagnostics. An older passive
-Stability preview or Pause LIVE tile is not the current V2.1.1 card surface.
+Stability preview or Pause LIVE tile is not the current V2.1.2 card surface.
 
 ## Home Assistant 2026.7 Percentage Units
 

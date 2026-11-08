@@ -2,7 +2,8 @@
 
 # Troubleshooting Generated UI
 
-[v2.1.1 Stable](V2.1.1) corrects single-level exports and explains revision-13 compatibility and the separate HACS footer status.
+[v2.1.2 Stable](V2.1.2) includes single-level exports, optional-reference corrections,
+revision-16 cards and separate Marketplace/HACS update observations.
 
 Generated dashboards are display surfaces. They should show what Humidity Intelligence
 knows from backend telemetry, mappings, diagnostics, and runtime state.
@@ -38,8 +39,8 @@ history or control. Tap still opens details. **Display preference unavailable** 
 **Save unconfirmed** means the choice could not be read or confirmed; check the
 connection and retry. Do not treat those labels as a device fault or health result.
 
-V2.1.1 uses V2 revision 13. Follow the [card update sequence](Generated-Dashboards#v211-card-update)
-for revisions 1–12; existing beta.4 and RC.1 revision-13 cards remain compatible. Tap, Enter and
+V2.1.2 uses V2 revision 16. Follow the [card update sequence](Generated-Dashboards#v212-card-update)
+for revisions 1–15, including beta.1 revision 14; existing revision-16 cards remain compatible. Tap, Enter and
 a short Space press open details; hold or hold Space changes presentation only.
 Close, Escape and backdrop dismissal remain available.
 

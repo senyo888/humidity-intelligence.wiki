@@ -2,7 +2,7 @@
 
 # Services Reference
 
-Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
+Current Stable guidance: [v2.1.2 release and upgrade steps](V2.1.2).
 
 Humidity Intelligence services are available from Home Assistant **Developer Tools ->
 Actions** under the `humidity_intelligence` domain.
@@ -68,9 +68,9 @@ inferring a filename.
 
 After changing options, output-detail visibility, optional card rows, or mappings,
 export fresh YAML and replace the complete YAML in the relevant Manual card. For the
-v2.1.1 update, revisions 1–12 require fresh revision-13 exports and full saved-card
-replacement. Existing beta.4 and RC.1 revision-13 cards remain compatible with the final
-version bump. See [the card update sequence](Generated-Dashboards#v211-card-update).
+v2.1.2 update, revisions 1–15, including beta.1 revision 14, require fresh revision-16
+exports and complete saved-card replacement. Existing revision-16 cards remain
+compatible. See [the card update sequence](Generated-Dashboards#v212-card-update).
 
 External `dump_cards`, `view_cards`, and `create_dashboard` calls require an
 authenticated admin user context. Contextless background automations/scripts are
@@ -181,8 +181,8 @@ data:
   filename: humidity_intelligence_v205_release_check.json
 ```
 
-In v2.1.1, `v205_release_check` keeps its historical service name while validating
-v2.0.5-v2.0.12, v2.1.0 beta/rc/stable and v2.1.1 beta/rc/stable versions. It can verify generated-card visibility, cached
+In v2.1.2, `v205_release_check` keeps its historical service name while validating
+v2.0.5-v2.0.12 and the v2.1.0, v2.1.1 and v2.1.2 beta/rc/stable lines. It can verify generated-card visibility, cached
 layout coverage, placeholder sanity, card text sanity, configured entity availability,
 drift-helper status, optional frontend dependency status, and local HI snapshot
 status. It writes its validation report under

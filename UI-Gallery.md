@@ -32,8 +32,8 @@ for the matching YAML.
 These screenshots retain an earlier v2.1 layout and readings. Their autumn target
 range of 47–58% is historical; current source uses 50–60%, with humidity danger at
 64%. They illustrate the interface and do not establish current package installation
-or complete runtime validation. Use [Generated Dashboards](Generated-Dashboards#v211-card-update)
-for current revision-13 exports and saved-card replacement.
+or complete runtime validation. Use [Generated Dashboards](Generated-Dashboards#v212-card-update)
+for current revision-16 exports and saved-card replacement.
 
 ## Default V2 Mobile AQ
 

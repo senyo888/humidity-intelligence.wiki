@@ -10,7 +10,7 @@ This page explains the public support boundary in plain language.
 
 ## V2.1.2 unit and clearance changes
 
-V2.1.2 preparation normalizes VOC concentration to ppb, CO/CO₂ to ppm and PM2.5
+V2.1.2 normalizes VOC concentration to ppb, CO/CO₂ to ppm and PM2.5
 to µg/m³. Unsupported or invalid readings remain visible as incomplete evidence.
 VOC indices and mass concentrations cannot be inferred as ppb. Check source units
 and existing thresholds before updating; HI does not rewrite sensors, thresholds

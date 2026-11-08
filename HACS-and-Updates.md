@@ -2,15 +2,15 @@
 
 # Marketplace, HACS and Updates
 
-For v2.1.2 preparation, see [Home Assistant 2026.11 Harmonization](V2.1.2).
-Published Stable remains v2.1.1 until publication. Check the version offered by
+Current Stable is **v2.1.2**, published 8 November 2026. See
+[Home Assistant 2026.11 Harmonization](V2.1.2). Check the version offered by
 the package manager separately from the version loaded after a restart.
 
 On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported
 versions use HACS. Repository refresh checks metadata; it does not install a
 package or prove loaded identity. V2.1.2 supplies the named component ZIP instead
 of the full repository archive. Existing tags retain their delivery limitations;
-see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/senyo888-patch-1/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
+see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/main/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
 
 For the new package, follow the [v2.1.2 update and verification steps](V2.1.2#update-and-verify).
 Both V2 layouts now use revision **16**. All earlier saved cards, including
@@ -111,7 +111,7 @@ loader diagnostics establish the loaded integration identity.
 <summary>Earlier release compatibility and migration history</summary>
 
 These records describe the named older releases. For the current package and card
-refresh, use the [v2.1.1 update sequence](#v211-update).
+refresh, use the [v2.1.2 update sequence](V2.1.2#updating-and-rollback).
 
 For v2.0.8, the repository metadata may show Home Assistant Core `2026.7`
 percentage-unit compatibility before the matching GitHub Release is visible. After
@@ -220,7 +220,7 @@ new release.
 
 Once HACS offers the intended version and you choose to install it, download/update
 through HACS, fully restart Home Assistant, and verify the loaded identity using the
-[update steps](#v211-update).
+[v2.1.2 update steps](V2.1.2#updating-and-rollback).
 
 Always perform a full Home Assistant restart after replacing the integration package.
 A config-entry reload alone cannot activate newly installed Python modules or changed

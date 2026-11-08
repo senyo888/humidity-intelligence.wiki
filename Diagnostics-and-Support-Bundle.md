@@ -2,7 +2,7 @@
 
 # Diagnostics and Support Bundle
 
-Current Stable guidance: [v2.1.1 release and upgrade steps](V2.1.1).
+Current Stable guidance: [v2.1.2 release and upgrade steps](V2.1.2).
 
 Humidity Intelligence is built to explain itself through Home Assistant entities,
 reason text, generated dashboard state, and diagnostics. When something is confusing,
@@ -11,9 +11,9 @@ and Humidity Intelligence can actually see.
 
 ## v2.1 Evidence
 
-V2.1.1 retains backend-owned Stability and optional output-monitoring evidence,
+V2.1.2 retains backend-owned Stability and optional output-monitoring evidence,
 native diagnostics schema `1` and its privacy boundary. The existing
-`v205_release_check` name accepts the v2.1.0 and v2.1.1 beta/rc/stable lines;
+`v205_release_check` name accepts the v2.1.0, v2.1.1 and v2.1.2 beta/rc/stable lines;
 accepted version metadata alone does not prove a loaded installation.
 
 On the live Diagnostics entity, Stability details include a dedicated unrecorded
@@ -30,8 +30,8 @@ Stability uses schema 3/formula 4, separately from native diagnostics schema 1.
 `count/432` is rolling coverage. Native Activity is not a telemetry panel. Detailed
 local monitoring payloads can contain entity references; review or sanitize exports
 before sharing. The current Stable release is
-[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1), dated
-24 October 2026. See [upgrade and loaded-version guidance](V2.1.1).
+[v2.1.2](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2), dated
+8 November 2026. See [upgrade and loaded-version guidance](V2.1.2).
 
 ## Download Diagnostics
 
@@ -91,14 +91,14 @@ entity IDs needed to debug missing mappings. Treat those exports as local/privat
 until reviewed or sanitized. Native Home Assistant diagnostics and service exports
 still need a quick privacy review before public sharing.
 
-V2.1.1 retains native diagnostics schema `1`, the same redaction and aggregate
+V2.1.2 retains native diagnostics schema `1`, the same redaction and aggregate
 privacy boundaries, and the same Inspector compatibility. After a completed full
 restart, use `custom_components.humidity_intelligence.version` and
 `integration_manifest.version` as loader identity fields. HI's
 `data.integration.integration_version` rereads the on-disk manifest and is only a
 cross-check. Confirm the entry is loaded and entities/services are registered before
 collecting runtime evidence. The historical `v205_release_check` service now accepts the
-v2.0.5-v2.0.12 plus v2.1.0 and v2.1.1 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
+v2.0.5-v2.0.12 plus v2.1.0, v2.1.1 and v2.1.2 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
 read-only scope, and physical-output limitation remain unchanged.
 
 ## HI Support Bundle Inspector

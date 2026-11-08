@@ -1,7 +1,7 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
-- [v2.1.2 — Home Assistant 2026.11 Harmonization](V2.1.2)
+- [v2.1.2 Stable — Home Assistant 2026.11 Harmonization](V2.1.2)
 - [v2.1.1 historical upgrade guidance](V2.1.1)
 - [Getting Help](Getting-Help)
 - [Diagnostics and Support Bundle](Diagnostics-and-Support-Bundle)

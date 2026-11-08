@@ -7,13 +7,12 @@ already installed and you are setting it up through the integration UI.
 
 ## Version-specific labels
 
-**[v2.1.1](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1)** is
-the current Stable release, published on 24 October 2026. The labels below match its configuration flow.
+**[v2.1.2](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)** is
+the current Stable release, published on 8 November 2026. The labels below match its configuration flow.
 Check the version offered in **Settings → Marketplace** on Home Assistant 2026.11
-or later, or in HACS on earlier supported versions, before updating. The v2.1.2
-candidate uses the same configuration sections with this updated package-manager guidance.
+or later, or in HACS on earlier supported versions, before updating.
 
-| Earlier label | Current v2.1.1 label |
+| Earlier label | Current v2.1.2 label |
 | --- | --- |
 | Frontend Dependencies | Dashboard add-ons |
 | Global Gates | Operating schedule & limits |
@@ -25,7 +24,7 @@ candidate uses the same configuration sections with this updated package-manager
 | Finish (final options action) | Save changes |
 
 The configuration screenshots below show an earlier layout. The written guidance
-reflects the v2.1.1 configuration options. Existing saved keys remain
+reflects the v2.1.2 configuration options. Existing saved keys remain
 compatible. The built-in Autumn target is 50–60%, with humidity danger at 64%;
 optional output monitoring retains its own saved rules. Screenshot values are examples, not current
 profile defaults.

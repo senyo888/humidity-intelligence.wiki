@@ -74,7 +74,7 @@ may contain more local context. Review it carefully before sharing.
 Compare the published version in GitHub Releases with the version HACS offers.
 If HACS still shows an older release, refresh its repository information and check
 again. A metadata refresh does not install HI. Once HACS offers the intended version,
-follow the [upgrade steps](V2.1.1), then verify the loaded identity after a full restart.
+follow the [upgrade steps](V2.1.2), then verify the loaded identity after a full restart.
 
 ## Where did `dump_cards` put my YAML?
 

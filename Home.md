@@ -11,7 +11,7 @@ guides that help once you are using it in a real Home Assistant home.
 
 ## Preparing v2.1.3 — Air Quality in Focus
 
-On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 26. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
+On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 27. After upgrading, replace saved cards at revision 26 or earlier, including those from the final RC. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
 
 ## v2.1.2 — Home Assistant 2026.11 Harmonization
 

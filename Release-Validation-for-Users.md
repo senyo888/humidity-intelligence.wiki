@@ -12,7 +12,7 @@ post-update checklist.
 
 ## Checking v2.1.3
 
-For the Stable package, verify that Diagnostics reports the loaded version as **2.1.3** and that Mobile and Tablet each report revision **26**. Saved revision 26 cards from the final RC remain compatible. For older saved cards, follow the [v2.1.3 replacement and rollback steps](V2.1.3#updating-and-rollback).
+For the Stable package, verify that Diagnostics reports the loaded version as **2.1.3** and that Mobile and Tablet each report revision **27**. Refresh the mappings and replace saved cards at revision 26 or earlier, including final RC cards. For backup and export instructions, follow the [v2.1.3 replacement and rollback steps](V2.1.3#updating-and-rollback).
 
 ## Checking the v2.1.3 release candidate
 

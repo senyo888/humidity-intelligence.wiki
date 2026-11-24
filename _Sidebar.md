@@ -1,7 +1,7 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
-- [Preparing v2.1.3 — Air Quality in Focus](V2.1.3)
+- [v2.1.3 — Air Quality in Focus](V2.1.3)
 - [v2.1.2 Stable — Home Assistant 2026.11 Harmonization](V2.1.2)
 - [v2.1.1 historical upgrade guidance](V2.1.1)
 - [Getting Help](Getting-Help)

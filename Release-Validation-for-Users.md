@@ -2,7 +2,7 @@
 
 # Release Validation for Users
 
-Current Stable: **v2.1.2**, published 8 November 2026. See [Home Assistant 2026.11 Harmonization](V2.1.2).
+Check the [latest published release](https://github.com/senyo888/humidity-intelligence/releases/latest) for the version offered for download. Follow the steps below for the version you installed.
 
 This page is a user-safe checklist for after updating Humidity Intelligence.
 

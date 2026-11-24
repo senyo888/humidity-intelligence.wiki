@@ -2,7 +2,7 @@
 
 # Services Reference
 
-Current Stable guidance: [v2.1.2 release and upgrade steps](V2.1.2).
+Use the service guidance for your installed version. See [v2.1.3](V2.1.3), [v2.1.2](V2.1.2) or the [latest published release](https://github.com/senyo888/humidity-intelligence/releases/latest).
 
 Humidity Intelligence services are available from Home Assistant **Developer Tools ->
 Actions** under the `humidity_intelligence` domain.
@@ -192,7 +192,7 @@ writes scoped and unscoped test card exports under
 runtime/device read-only: output service calls, helper changes, dashboard mutation,
 and Home Assistant reloads stay outside this validation service.
 
-In the [v2.1.3 Stable source](V2.1.3), the same admin action also recognises the exact Stable version `2.1.3`. Use Diagnostics to confirm which version your installation has loaded. [Stable service definition](https://github.com/senyo888/humidity-intelligence/blob/5f8c94de29b461850c0cf3f52a979cfd911a055a/custom_components/humidity_intelligence/services.yaml)
+In the [v2.1.3 Stable source](V2.1.3), the same admin action also recognises the exact Stable version `2.1.3`. Use Diagnostics to confirm which version your installation has loaded. [Stable service definition](https://github.com/senyo888/humidity-intelligence/blob/v2.1.3/custom_components/humidity_intelligence/services.yaml)
 
 In the [v2.1.3-rc.1 candidate](V2.1.3-Release-Candidate), the same admin action also accepts the exact versions `2.1.3-beta.1` and `2.1.3-rc.1`. The result describes the package loaded on that Home Assistant instance. [Candidate service definition](https://github.com/senyo888/humidity-intelligence/blob/d40b4e33e57ab749554919c93f3c6df7ff0830a0/custom_components/humidity_intelligence/services.yaml)
 

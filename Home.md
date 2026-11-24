@@ -9,7 +9,7 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-## Preparing v2.1.3 — Air Quality in Focus
+## v2.1.3 — Air Quality in Focus
 
 On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 27. After upgrading, replace saved cards at revision 26 or earlier, including those from the final RC. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
 
@@ -33,8 +33,7 @@ The final corrected package passed its own Stable-instance test: 13 passes,
 earlier Lab results retain their original package scope. Final stable
 Marketplace discovery and installation remain separate checks.
 
-**[V2.1.2 is the current Stable release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)**,
-published 8 November 2026. Verify the offered version and loaded version separately.
+**[V2.1.2](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)** was published on 8 November 2026. Verify the offered version and loaded version separately.
 
 Thanks to [@Slaybcn](https://github.com/Slaybcn) for reporting the installation
 failure and sharing logs in [#145](https://github.com/senyo888/humidity-intelligence/issues/145),
@@ -48,7 +47,7 @@ and to [@Thorsten1982](https://github.com/Thorsten1982) for confirming the same 
 
 | Release | What it introduced | Details |
 | --- | --- | --- |
-| v2.1.2 — Current Stable, 8 November 2026 | Home Assistant 2026.11 Harmonization | [Changes and upgrade guide](V2.1.2) |
+| v2.1.2 — 8 November 2026 | Home Assistant 2026.11 Harmonization | [Changes and upgrade guide](V2.1.2) |
 | v2.1.1 — 24 October 2026 | Single-level dashboards and update clarity | [Upgrade guide](V2.1.1) · [Release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.1) |
 | v2.1.0 — 12 October 2026 | Stability Score, its supporting evidence and optional output monitoring | [Stability Score](Stability-Score) · [Release](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.0) |
 

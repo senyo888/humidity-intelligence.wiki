@@ -192,6 +192,8 @@ writes scoped and unscoped test card exports under
 runtime/device read-only: output service calls, helper changes, dashboard mutation,
 and Home Assistant reloads stay outside this validation service.
 
+In the [v2.1.3-rc.1 candidate](V2.1.3-Release-Candidate), the same admin action also accepts the exact versions `2.1.3-beta.1` and `2.1.3-rc.1`. The result describes the package loaded on that Home Assistant instance. [Candidate service definition](https://github.com/senyo888/humidity-intelligence/blob/d40b4e33e57ab749554919c93f3c6df7ff0830a0/custom_components/humidity_intelligence/services.yaml)
+
 The report-only example disables test exports and the local snapshot requirement.
 The check still rebuilds its in-memory mapping/card cache, writes its private report
 and posts a notification. Preserve existing fixed-name reports before recollecting;

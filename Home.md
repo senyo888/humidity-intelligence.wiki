@@ -9,6 +9,10 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
+## v2.1.3 release candidate — Air Quality in Focus
+
+The release candidate adds per-monitor VOC indices, updated air-quality settings and revision 26 Mobile and Tablet cards. See [Air Quality in Focus](V2.1.3-Release-Candidate) for the candidate notes, card replacement steps and rollback guidance.
+
 ## v2.1.2 — Home Assistant 2026.11 Harmonization
 
 Smaller Marketplace downloads, consistent air-quality units and clearer update

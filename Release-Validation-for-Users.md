@@ -10,6 +10,10 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
+## Checking the v2.1.3 release candidate
+
+For `2.1.3-rc.1`, check that the loaded integration reports that exact version and each saved V2 layout reports revision **26**. Back up your package and saved cards before upgrading. Follow the [candidate update and rollback steps](V2.1.3-Release-Candidate#updating-and-rollback) to refresh mappings and replace older cards. If you configure VOC indices, verify each labelled reading on the card and retain existing VOC concentration bindings.
+
 ## v2.1.2 Update Validation
 
 Use the [v2.1.2 checklist](V2.1.2#update-and-verify) to verify package-manager

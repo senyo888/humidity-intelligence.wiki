@@ -152,16 +152,11 @@ on; physical moisture production is still not measured.
 
 ## Conditions and response
 
-These earlier v2.1 captures retain their original readings and layout; the written
-profile and interaction guidance reflects current source.
+The v2.2 guidance logo can show an alert while the reason panel below explains the selected equipment response. The affected room can still receive brief window advice if the readings support it. Follow the CO alert in a CO emergency. [Read the logo](Ventilation-Guidance)
 
-A humidity alert identifies the affected zone and selected response. An operating
-time gate explains why automatic control is waiting. The reason panel keeps the
-observed condition, decision and output state distinct.
+![Active red HI logo and its winter humidity target](assets/ui-v2.2/alert-header.png)
 
-<img src="assets/ui-v2.1/humidity-alert-zone-2.png" width="520" alt="Humidity alert resolved to Zone 2">
-
-<img src="assets/ui-v2.1/time-gate-active.png" width="520" alt="Automatic control waiting for the operating time gate">
+[Historical v2.1 alert](assets/archive/ui-v2.1/humidity-alert-zone-2.png) · [Historical operating time gate](assets/archive/ui-v2.1/time-gate-active.png)
 
 ## Source Of Runtime Truth
 

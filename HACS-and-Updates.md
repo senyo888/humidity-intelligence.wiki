@@ -2,8 +2,7 @@
 
 # Marketplace, HACS and Updates
 
-Current Stable is **v2.1.2**, published 8 November 2026. See
-[Home Assistant 2026.11 Harmonization](V2.1.2). Check the version offered by
+Published Stable is [v2.1.3 — Air Quality in Focus](V2.1.3). The v2.2 release candidate adds [Ventilation Guidance](Ventilation-Guidance). Check the version offered by
 the package manager separately from the version loaded after a restart.
 
 On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported
@@ -12,10 +11,7 @@ package or prove loaded identity. V2.1.2 supplies the named component ZIP instea
 of the full repository archive. Existing tags retain their delivery limitations;
 see [exact-tag recovery](https://github.com/senyo888/humidity-intelligence/blob/main/docs/release-packaging.md#earlier-versions-and-current-evidence-limits).
 
-For the new package, follow the [v2.1.2 update and verification steps](V2.1.2#update-and-verify).
-Both V2 layouts now use revision **16**. All earlier saved cards, including
-beta.1 revision 14 and revision 15, need fresh exports and complete saved YAML
-replacement after the package update and full restart.
+For v2.1.3, restart after installing the complete package, refresh mappings, re-export the layouts you use and replace the entire saved card at revision 26 or earlier. Mobile and Tablet use revision 27. For RC1 card revisions and the standalone tile, follow [Generated Dashboards](Generated-Dashboards#v22-rc1-cards).
 
 The following HACS button is for installations that still use HACS:
 

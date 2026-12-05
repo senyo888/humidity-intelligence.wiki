@@ -9,11 +9,17 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
+## Coming in v2.2 · Ventilation Guidance
+
+The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. Read the room behind the headline, compare indoor and outdoor conditions on the indoor target graph, or add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
+
+![HI Ventilation Guidance card with illustrative house and outdoor readings.](assets/ui-v2.2/standalone.png)
+
 ## v2.1.3 — Air Quality in Focus
 
 On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 27. After upgrading, replace saved cards at revision 26 or earlier, including those from the final RC. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
 
-## v2.1.2 — Home Assistant 2026.11 Harmonization
+## Previous release · v2.1.2 — Home Assistant 2026.11 Harmonization
 
 Smaller Marketplace downloads, consistent air-quality units and clearer update
 status build on the continuing V2.1 Stability Score experience. CO emergency
@@ -22,7 +28,7 @@ active emergency latched.
 
 See [v2.1.2 release and upgrade guidance](V2.1.2). On Home Assistant 2026.11+, use
 **Settings → Marketplace**; earlier supported versions retain HACS. Install the
-complete package and fully restart Home Assistant. Both V2 layouts now use revision 16; from beta.1 revision 14, v2.1.1 or earlier
+complete package and fully restart Home Assistant. Both V2 layouts used revision 16 in v2.1.2; from beta.1 revision 14, v2.1.1 or earlier
 cards, refresh/export and replace the complete saved Manual-card YAML. Optional
 unconfigured sources are removed from generated JavaScript as well as YAML. Review sensor units and mappings before updating.
 Restart clears in-memory Stability history.

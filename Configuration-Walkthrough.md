@@ -5,10 +5,14 @@
 This walkthrough is for a normal Home Assistant install where Humidity Intelligence is
 already installed and you are setting it up through the integration UI.
 
+## Add window and exterior-door advice in v2.2
+
+Open **Sensors → Ventilation guidance**. Choose the outdoor temperature and humidity from one instrument. Your indoor rooms are inherited by default. Add exclusions, combined rooms and opening contacts as needed, then keep and save the settings. [Set up and read Ventilation Guidance](Ventilation-Guidance#set-it-up)
+
 ## Version-specific labels
 
 **[v2.1.2](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)** is
-the current Stable release, published on 8 November 2026. The labels below match its configuration flow.
+a previous Stable release, published on 8 November 2026. The labels below match its configuration flow.
 Check the version offered in **Settings → Marketplace** on Home Assistant 2026.11
 or later, or in HACS on earlier supported versions, before updating.
 

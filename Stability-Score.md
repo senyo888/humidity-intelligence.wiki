@@ -26,7 +26,7 @@ AQ recovery, movement and score history. There is no Recorder backfill. Without 
 303 samples take 50h20m after the first observation. A genuine backend score of zero
 remains valid; a missing score is a different state.
 
-<img src="assets/ui-v2.1/baseline-collection.png" width="320" alt="Stability collecting its baseline, with 4 of 303 valid samples">
+<img src="assets/archive/ui-v2.1/baseline-collection.png" width="320" alt="Stability collecting its baseline, with 4 of 303 valid samples">
 
 | State | How to read it |
 | --- | --- |

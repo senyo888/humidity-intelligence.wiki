@@ -29,15 +29,15 @@ for current card behavior and the
 [canonical gallery](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery)
 for the matching YAML.
 
-These screenshots retain an earlier v2.1 layout and readings. Their autumn target
-range of 47–58% is historical; current source uses 50–60%, with humidity danger at
-64%. They illustrate the interface and do not establish current package installation
-or complete runtime validation. Use [Generated Dashboards](Generated-Dashboards#v212-card-update)
-for current revision-16 exports and saved-card replacement.
+## HI Ventilation Guidance
+
+![Standalone HI Ventilation Guidance card](assets/ui-v2.2/standalone.png)
+
+Use the standalone logo for the indoor target graph and its body for the full comparison. The V2 Mobile and Tablet logos open the full panel directly. [Ventilation Guidance](Ventilation-Guidance) · [Version-specific export and replacement](Generated-Dashboards)
 
 ## Default V2 Mobile AQ
 
-![Air-quality response](assets/ui-v2.1/air-quality-response.png)
+[Historical v2.1 air-quality example](assets/archive/ui-v2.1/air-quality-response.png)
 
 - Example: V2 Mobile YAML, optimised for phones and narrow dashboard panels
 - Shown here: air-quality response
@@ -52,13 +52,16 @@ for current revision-16 exports and saved-card replacement.
 - [Canonical example notes and YAML](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery/default-v2-tablet-zone-1-cooking)
 - Required custom cards: `card-mod`, `button-card`, `mod-card`, `apexcharts-card`
 
+<details>
+<summary>Historical dashboard examples</summary>
+
 ## Everyday monitoring and humidification
 
 Normal monitoring keeps the readings and reason visible even when no ventilation
 response is selected. Humidifier demand is independent of the ventilation lane.
 
-<img src="assets/ui-v2.1/normal-monitoring.png" width="320" alt="Normal monitoring with environmental readings and Stability score">
-<img src="assets/ui-v2.1/humidification-active.png" width="320" alt="Humidification active while ventilation remains in Normal">
+<img src="assets/archive/ui-v2.1/normal-monitoring.png" width="320" alt="Normal monitoring with environmental readings and Stability score">
+<img src="assets/archive/ui-v2.1/humidification-active.png" width="320" alt="Humidification active while ventilation remains in Normal">
 
 ## Output monitoring
 
@@ -66,13 +69,12 @@ The output summary shows what Home Assistant reports and highlights configured
 monitoring conditions. Missing monitoring remains visible; an On state alone does
 not prove the device is physically doing its job.
 
-<img src="assets/ui-v2.1/output-monitoring-summary.png" width="320" alt="Output monitoring summary showing active outputs and reported conditions">
+<img src="assets/archive/ui-v2.1/output-monitoring-summary.png" width="320" alt="Output monitoring summary showing active outputs and reported conditions">
 
 For alerts and operating gates, see [Understanding Control Decisions](Understanding-Control-Decisions).
 For collection progress, deductions and history, see [Stability Score](Stability-Score).
 
-<details>
-<summary>Earlier layout previews</summary>
+### Earlier layout previews
 
 - [v2.0.10-beta.7 Mobile AQ layout](assets/ui-gallery/default-v2-mobile-aq.png)
 - [v2.0.10-beta.7 Tablet cooking layout](assets/ui-gallery/default-v2-tablet-zone-1-cooking.jpg)

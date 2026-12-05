@@ -16,6 +16,9 @@ If the UI looks wrong, start by separating three things:
 
 That keeps a dashboard symptom from being misread as a control-engine failure.
 
+If v2.2 shows **Last reported**, choose a room and open **Calculation and sample evidence** to see the affected reading. If the logo itself is missing, check guidance settings and the saved card revision. [Ventilation Guidance](Ventilation-Guidance)
+
+
 ## v2.1 score and history checks
 
 Check the headline and the explanation separately: total deductions produce the

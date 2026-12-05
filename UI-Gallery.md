@@ -29,6 +29,14 @@ for current card behavior and the
 [canonical gallery](https://github.com/senyo888/humidity-intelligence/tree/main/ui-gallery)
 for the matching YAML.
 
+## The v2.2 dashboard
+
+| Mobile · Everyday monitoring | Tablet · Window and equipment advice |
+| --- | --- |
+| <a href="assets/ui-v2.2/mobile-dashboard.jpg"><img src="assets/ui-v2.2/mobile-dashboard.jpg" width="350" alt="Mobile HI dashboard with blue guidance and Stability Score."></a> | <a href="assets/ui-v2.2/tablet-dashboard.png"><img src="assets/ui-v2.2/tablet-dashboard.png" width="300" alt="Tablet HI dashboard showing a window closing suggestion and an air-quality response."></a> |
+
+The centred logo gives you window advice. The reason below the status chip explains the equipment response. [See the dashboard during a humidity alert](assets/ui-v2.2/alert-dashboard.jpg).
+
 ## HI Ventilation Guidance
 
 ![Standalone HI Ventilation Guidance card](assets/ui-v2.2/standalone.png)

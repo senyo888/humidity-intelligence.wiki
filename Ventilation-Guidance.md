@@ -26,7 +26,7 @@ A response shared by **more than half of the included rooms** can set the logo. 
 
 Tap the main logo for **Indoor and outdoor air**. Start at **Whole house** and expand the headline to see one row per room. Select a room to compare venting, warming, cooling and waiting against its targets. A warming or cooling estimate assumes unchanged moisture and stays within the room’s temperature comfort limits before HI recommends it.
 
-![Whole-house readings, with a temperature, humidity and venting verdict for each example room.](assets/ui-v2.2/whole-house.png)
+![Expanded Whole house view with eight of nine rooms ready, the indoor target graph and system effort.](assets/ui-v2.2/whole-house.png)
 
 ### Indoor target graph
 
@@ -38,7 +38,7 @@ Cold outdoor air can have a high relative humidity yet still carry less water va
 
 <img src="assets/ui-v2.2/on-target.png" width="360" alt="The filled indoor dot lies inside the lit target ring. Above it, Whole house reports House coverage incomplete.">
 
-**An average can be on target while house coverage is incomplete.** In this example, the indoor dot sits inside the lit ring. The measured house average is 21 °C and 56% humidity, within both active ranges. HI still needs confirmation that the outdoor sensor represents incoming air across the house before it can give a whole-house recommendation. You can still check individual rooms.
+**An average can be on target while house coverage is incomplete.** In this example, the indoor dot sits inside the lit ring. The measured house average is 20.4 °C and 56.2% humidity, within both active ranges. HI still needs confirmation that the outdoor sensor represents incoming air across the house before it can give a whole-house recommendation. You can still check individual rooms.
 
 ### Standalone HI Ventilation Guidance card
 

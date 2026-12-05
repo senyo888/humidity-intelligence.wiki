@@ -7,7 +7,16 @@ already installed and you are setting it up through the integration UI.
 
 ## Add window and exterior-door advice in v2.2
 
-Open **Sensors → Ventilation guidance**. Choose the outdoor temperature and humidity from one instrument. Your indoor rooms are inherited by default. Add exclusions, combined rooms and opening contacts as needed, then keep and save the settings. [Set up and read Ventilation Guidance](Ventilation-Guidance#set-it-up)
+To see whether opening a window or exterior door could help, give HI an outdoor reading to compare with each room.
+
+1. During first setup, open **Sensors → Ventilation guidance**. If HI is already installed, open the integration’s **Settings → Sensors → Ventilation guidance**.
+2. Select **Outdoor temperature** and **Outdoor relative humidity** from the same instrument. HI includes current and future rooms with indoor mappings by default. Select **This exposure represents outdoor air for the whole house** only if readings from that location represent the air entering the whole home. You can still use room guidance if you leave it unchecked.
+3. Choose **Keep guidance settings**. On first setup you return to **Sensors**. Add your first indoor sensor if needed, then finish the wizard. On an existing installation you return to **Settings**, where **Save changes** applies your edits.
+4. Refresh the HI mappings and export the V2 layouts you use. Replace each saved Mobile or Tablet Manual card with the complete new export. For a separate tile, add the **HI Ventilation Guidance** export as its own Manual card. [Export and install dashboard cards](Generated-Dashboards)
+
+**Check the result.** Tap the centred logo to open **Indoor and outdoor air**. Select a room and check its temperature and humidity alongside the outdoor readings. If the panel says **Last reported**, expand **Calculation and sample evidence** to see which measurement HI is waiting for.
+
+You can revisit **Advanced settings → Rooms to exclude**, combine rooms that share an air space, or add window and exterior-door contacts. These are optional. [Room comparisons, timing and opening contacts](Ventilation-Guidance#set-it-up)
 
 ## Version-specific labels
 
@@ -16,7 +25,7 @@ a previous Stable release, published on 8 November 2026. The labels below match 
 Check the version offered in **Settings → Marketplace** on Home Assistant 2026.11
 or later, or in HACS on earlier supported versions, before updating.
 
-| Earlier label | Current v2.1.2 label |
+| Earlier label | Label in v2.1.2 |
 | --- | --- |
 | Frontend Dependencies | Dashboard add-ons |
 | Global Gates | Operating schedule & limits |
@@ -27,13 +36,9 @@ or later, or in HACS on earlier supported versions, before updating.
 | Air Quality (options menu) | Air quality control |
 | Finish (final options action) | Save changes |
 
-The configuration screenshots below show an earlier layout. The written guidance
-reflects the v2.1.2 configuration options. Existing saved keys remain
-compatible. The built-in Autumn target is 50–60%, with humidity danger at 64%;
-optional output monitoring retains its own saved rules. Screenshot values are examples, not current
-profile defaults.
-The first-run welcome page still supports starting with a small sensor set and
-returning to settings for further configuration. Advanced sections remain collapsible.
+The configuration screenshots below come from earlier releases. Follow the v2.2
+sequence below for a new installation. You can start with one room and return
+to Settings later to add more.
 
 ## Before You Start
 
@@ -61,24 +66,22 @@ Use the integration entry to open the options workflow.
 
 ## The Setup Shape
 
-Humidity Intelligence setup is deliberately staged:
+On a first installation, v2.2 takes you through these pages in order.
 
-1. welcome and setup strategy
-2. Dashboard add-ons
-3. Operating schedule & limits
-4. Sensors
-5. Temperature change settings
-6. zones, starting with optional level display labels
-7. humidifiers
-8. air quality
-9. alerts
-10. **UI Cards**: choose which Manual-card layouts to export
+1. **Welcome to Humidity Intelligence**
+2. **Operating schedule & limits**
+3. **Sensors**, where you can [set up Ventilation guidance](#add-window-and-exterior-door-advice-in-v22)
+4. **Temperature change settings**, if you added temperature sensors
+5. **Zones**, including optional level labels
+6. **Humidifiers**
+7. **Air Quality**
+8. **Alerts and Emergencies**
+9. **UI cards and dashboard add-ons**
 
-Essentials stay visible first. Expert controls sit in advanced sections so a normal
-setup stays approachable. **V2 Tablet** is the default export; V2 Mobile, the retained
-deprecated V1 Mobile skin and the View Cards Button are also choices. HI exports
-card fragments; create or open the dashboard in Home Assistant and paste a complete
-fragment into a Manual card. Setup does not create or replace a dashboard.
+On the final page you can check the optional add-ons and choose your dashboard
+layouts. **V2 Tablet** is selected by default. V2 Mobile, the older V1 Mobile
+layout and the View Cards Button are also available. To display an exported
+layout, paste its complete YAML into a Home Assistant Manual card.
 
 <img src="assets/configuration/options-menu-configuration-workflow.png" width="560" alt="Humidity Intelligence options menu">
 
@@ -103,7 +106,9 @@ that root file. Refresh File Editor after export and use only the new notified
 
 ## Dashboard add-ons
 
-This step helps you understand which optional Lovelace cards Home Assistant can see.
+On first setup, the final **UI cards and dashboard add-ons** page shows which
+optional Lovelace cards Home Assistant can see. After setup, you can check
+again under **Settings → Dashboard add-ons**.
 
 Optional frontend cards can improve presentation, while the backend control engine
 continues to use its own runtime truth. When Home Assistant exposes limited Lovelace
@@ -131,18 +136,14 @@ Common examples:
 Start with recommended defaults unless you already know the home needs a different
 control window or target profile.
 
-For the v2.1.1 built-in **Autumn** profile, 50–60% is in target, readings above 60%
-are above target, and 64% or higher meets the humidity-danger threshold. Automatic
-mode selects Autumn during September–November; explicit Autumn selection uses the
-same profile. The target band affects humidifier start/recovery and target-relative
-mould interpretation. No new danger-threshold setting is added.
+In v2.2 the built-in **Autumn** profile targets 50–60% relative humidity.
+Above 60% the room is above target. At 68% it reaches the humidity-danger
+threshold for all four built-in seasons. Automatic mode selects Autumn during
+September–November. Choosing Autumn yourself uses the same band.
 
-Use **Custom** only when you want its separate profile calculation. Under advanced
-settings, a custom low of 50% and high of 60% derives high risk at **67.5%**, rather
-than the built-in Autumn value. Return to the settings menu and use **Save changes**
-to persist the staged settings. Existing custom bands keep their derivation. HI profile
-boundaries are not universal safe humidity cutoffs; current readings, temperature,
-condensation/mould context and backend reasons remain relevant.
+With **Custom**, HI calculates the danger threshold from your chosen band.
+A custom band of 50–60%, for example, gives a danger threshold of **67.5%**.
+Choose **Save changes** when you have finished editing an existing installation.
 
 Important: gates are visible runtime truth. If a gate blocks control, the reason panel
 and generated dashboard should say so.

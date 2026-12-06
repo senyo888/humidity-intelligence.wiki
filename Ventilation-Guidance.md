@@ -60,4 +60,4 @@ A **Last reported** value is still useful to see. For the reason advice is waiti
 
 With optional contacts, HI uses the position Home Assistant reports. After a window opens, HI can watch for 30 minutes and suggest another closed window if progress is insufficient and fresh readings still favour venting. A trend on course to reach target in the next half hour holds that suggestion back. Opening and closing remain up to you.
 
-[Full configuration, timing and contact rules](https://github.com/senyo888/humidity-intelligence/blob/develop/docs/ventilation-guidance.md) · [Understanding control decisions](Understanding-Control-Decisions) · [Stability Score](Stability-Score)
+[Full configuration, timing and contact rules](https://github.com/senyo888/humidity-intelligence/blob/v2.2.0/docs/ventilation-guidance.md) · [Understanding control decisions](Understanding-Control-Decisions) · [Stability Score](Stability-Score)

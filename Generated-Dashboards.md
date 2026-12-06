@@ -2,7 +2,7 @@
 
 # Generated Dashboards
 
-For published **v2.1.3**, Mobile and Tablet use revision **27**. Replace saved cards at revision 26 or earlier after restart, mapping refresh and export. [Stable upgrade steps](V2.1.3).
+For v2.2.0, Mobile and Tablet use revision **66**. Users coming from v2.1.3 revision 27 should restart Home Assistant, refresh HI mappings, export the layouts in use and replace the complete saved cards. [Upgrade and rollback](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0#updating-and-rollback).
 
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
 runtime truth used by the backend. The dashboard works as a display surface for

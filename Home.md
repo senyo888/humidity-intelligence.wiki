@@ -15,9 +15,9 @@ Version 2.2.0 adds room-by-room advice to the dashboard. The centred logo shows 
 
 ![HI Ventilation Guidance card with house and outdoor readings.](assets/ui-v2.2/standalone.png)
 
-## Using v2.1.3 · Air Quality in Focus
+Upgrading from v2.1.3? Mobile and Tablet now use revision 66. The [card upgrade guide](Generated-Dashboards#v22-cards) explains when to replace a saved card and which final RC1 exports you can keep. [v2.2.0 release and downloads](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0)
 
-On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 27. After upgrading, replace saved cards at revision 26 or earlier, including those from the final RC. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
+For installations still on v2.1.3, the [Air Quality in Focus guide](V2.1.3) covers VOC settings and revision 27 cards.
 
 <a id="the-v21-story"></a>
 <a id="v211--single-level-dashboards-and-clearer-update-status"></a>

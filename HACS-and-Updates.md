@@ -2,7 +2,7 @@
 
 # Marketplace, HACS and Updates
 
-Check the [published Stable release](https://github.com/senyo888/humidity-intelligence/releases/latest) before updating. Version 2.2.0 adds [Ventilation Guidance](Ventilation-Guidance). Check the version offered by
+Check the [published Stable release](https://github.com/senyo888/humidity-intelligence/releases/latest) before updating. [Version 2.2.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0) adds [Ventilation Guidance](Ventilation-Guidance). Check the version offered by
 the package manager separately from the version loaded after a restart.
 
 On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported

@@ -8,11 +8,13 @@ Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects th
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
 
-## v2.2 RC1 cards
+<a id="v22-rc1-cards"></a>
+
+## v2.2 cards
 
 Enable guidance for the centred logo in Mobile or Tablet and the standalone **HI Ventilation Guidance** export. Tap the standalone logo for the indoor target graph, or its body for the same detailed panel as the main cards. [Illustrated guide](Ventilation-Guidance)
 
-RC1 Mobile and Tablet use revision **66**. After installing the complete candidate and restarting Home Assistant, refresh the mappings, export every layout you use and replace the complete saved YAML on revision 65 or earlier. Refresh a saved standalone card from its new export too.
+V2.2.0 Mobile and Tablet use revision **66**. After installing the complete package and restarting Home Assistant, refresh the mappings, export every layout you use and replace the complete saved YAML on revision 65 or earlier. Replace an older standalone card with its fresh export. The final RC1 Mobile, Tablet and standalone exports remain compatible with v2.2.0.
 
 ## v2.1.2 Card Update
 

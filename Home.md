@@ -9,13 +9,13 @@ Assistant. The README is still the best place to start if you are installing the
 integration or checking the current release. This Wiki is for the longer, practical
 guides that help once you are using it in a real Home Assistant home.
 
-## Coming in v2.2 · Ventilation Guidance
+## v2.2 · Ventilation Guidance
 
-The v2.2 release candidate adds room-by-room advice to the dashboard. The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. Read the room behind the headline, compare indoor and outdoor conditions on the indoor target graph, or add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
+Version 2.2.0 adds room-by-room advice to the dashboard. The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. Read the room behind the headline, compare indoor and outdoor conditions on the indoor target graph, or add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
 
 ![HI Ventilation Guidance card with house and outdoor readings.](assets/ui-v2.2/standalone.png)
 
-## Using the current Stable release · v2.1.3
+## Using v2.1.3 · Air Quality in Focus
 
 On Mobile and Tablet, you can choose each monitor’s VOC index, the concentration averages or both. Both layouts use revision 27. After upgrading, replace saved cards at revision 26 or earlier, including those from the final RC. See [Air Quality in Focus](V2.1.3) for settings, card replacement and rollback guidance. The [published releases](https://github.com/senyo888/humidity-intelligence/releases) show which version is available.
 

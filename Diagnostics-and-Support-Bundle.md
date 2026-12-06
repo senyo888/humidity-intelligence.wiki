@@ -2,7 +2,7 @@
 
 # Diagnostics and Support Bundle
 
-Current Stable guidance: [v2.1.3 release and upgrade steps](V2.1.3).
+See the [latest published release](https://github.com/senyo888/humidity-intelligence/releases/latest) for upgrade steps. In v2.2, the admin release check accepts v2.2.0-beta.1 through beta.6, v2.2.0-rc.1 and v2.2.0.
 
 Humidity Intelligence is built to explain itself through Home Assistant entities,
 reason text, generated dashboard state, and diagnostics. When something is confusing,
@@ -29,7 +29,7 @@ Stability uses schema 3/formula 4, separately from native diagnostics schema 1.
 `count/303` measures progress toward the sample minimum, not guaranteed eligibility;
 `count/432` is rolling coverage. Native Activity is not a telemetry panel. Detailed
 local monitoring payloads can contain entity references; review or sanitize exports
-before sharing. The current Stable release is
+before sharing. The preceding Stable release was
 [v2.1.3](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.3), published 24 November 2026. See [upgrade and loaded-version guidance](V2.1.3).
 
 ## Download Diagnostics
@@ -96,7 +96,7 @@ restart, use `custom_components.humidity_intelligence.version` and
 `integration_manifest.version` as loader identity fields. HI's
 `data.integration.integration_version` rereads the on-disk manifest and is only a
 cross-check. Confirm the entry is loaded and entities/services are registered before
-collecting runtime evidence. The historical `v205_release_check` service now accepts the
+collecting runtime evidence. In v2.1.2, the historical `v205_release_check` service accepted the
 v2.0.5-v2.0.12 plus v2.1.0, v2.1.1 and v2.1.2 beta/rc/stable versions; its name, admin gate, report path, runtime/device-
 read-only scope, and physical-output limitation remain unchanged.
 

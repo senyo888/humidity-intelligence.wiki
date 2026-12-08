@@ -2,7 +2,7 @@
 
 ![Humidity Intelligence v2.2 Ventilation Guidance release illustration](assets/release_banner/v2.2_ventilation-guidance.jpg)
 
-Would a little outdoor air help after a shower? It depends on how much moisture that air carries and how the room would feel once it comes in. HI compares the two and gives you a room-specific answer. You can use it with automated air control, Manual or Alert-only.
+Would opening a bathroom window help after a shower? HI uses temperature and relative humidity from one outside instrument and compares them with the room’s own readings. It estimates how the incoming air would affect humidity at room temperature and checks the comfort targets before suggesting what to do. You can use guidance with automated air control, Manual or Alert-only.
 
 ## Read the logo
 
@@ -13,10 +13,10 @@ On Mobile and Tablet, enabling guidance replaces the familiar Current Air Contro
 | Logo colour | What it means |
 | --- | --- |
 | Gold | Opening a window could bring humidity closer to target. Check conditions at the opening. |
-| Teal | A mapped contact reports an opening in use. HI can follow how humidity changes while it is open. |
+| Teal with a small window badge | **Window open** or **Exterior door open** means a mapped contact reports an opening in use. **Humidity improving** means the observed trend is on course to reach target. |
 | Rust | Hold off on venting. The reason can be cold, heat or the moisture outdoors. If a contact reports an opening open, HI can name it and explain why you might close it. |
-| Blue | Humidity is on target in all or most included rooms. Read the second line for any rooms that still need attention. |
-| Frosted grey | The evidence is mixed, inconclusive or still coming in. Open the panel to see which room or measurement matters. |
+| Blue | All or most included rooms are on target. **No need to vent** appears when all rooms agree and the whole-house comparison qualifies. The second line can also point out a room with different needs. |
+| Frosted grey | **No clear venting benefit** means the moisture comparison gives no clear reason to open a window. **Advice varies by room** means rooms disagree. **Limited room coverage** means some readings are missing and no response has a majority. Tap the logo for the details. |
 | Red | An alert has priority. During a moisture alert the affected room can still get brief venting advice when current readings show it would help. In a CO emergency follow the CO alert. |
 | Pink-purple | You paused advice. Hold the logo again to resume. An active alert keeps the logo red until it clears. |
 

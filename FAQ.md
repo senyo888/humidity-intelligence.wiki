@@ -16,6 +16,10 @@ Humidity Intelligence is deterministic. It resolves one explainable control deci
 per evaluation cycle using configured Home Assistant telemetry, gates, profiles,
 mappings, and priority rules.
 
+## Why suggest opening a window when the humidity outside is higher?
+
+Relative humidity depends on temperature. Cold outside air can show a higher percentage than a warm room and still carry less water vapour. HI estimates what the incoming air’s relative humidity would be at room temperature. For routine advice, it compares that estimate with the room’s humidity target and checks whether cold or heat is a reason to wait. Select the room and open **Outdoor moisture at indoor temperature** to see the comparison. [Ventilation Guidance](Ventilation-Guidance#indoor-target-graph)
+
 ## Why does the reason panel matter?
 
 The reason panel shows why Humidity Intelligence selected the current runtime state.

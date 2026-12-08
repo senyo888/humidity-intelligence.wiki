@@ -4,10 +4,7 @@
 
 Welcome to the Humidity Intelligence support manual.
 
-Humidity Intelligence is a deterministic environmental control engine for Home
-Assistant. The README is still the best place to start if you are installing the
-integration or checking the current release. This Wiki is for the longer, practical
-guides that help once you are using it in a real Home Assistant home.
+Humidity Intelligence coordinates humidity and air quality control in Home Assistant. Its optional Ventilation Guidance compares each room with an outside temperature and humidity sensor to help you decide when to open a window. Start with the README for installation and release notes. Use this manual to set up sensors, read the dashboard and troubleshoot a room.
 
 ## v2.2 · Ventilation Guidance
 

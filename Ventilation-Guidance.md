@@ -2,11 +2,11 @@
 
 ![Humidity Intelligence v2.2 Ventilation Guidance release illustration](assets/release_banner/v2.2_ventilation-guidance.jpg)
 
-Would opening a bathroom window help after a shower? HI uses temperature and relative humidity from one outside instrument and compares them with the room’s own readings. It estimates how the incoming air would affect humidity at room temperature and checks the comfort targets before suggesting what to do. You can use guidance with automated air control, Manual or Alert-only.
+Would opening a bathroom window help after a shower? HI uses temperature and relative humidity from one outside instrument and compares them with the room’s own readings. It estimates how the incoming air would affect humidity at room temperature and checks the comfort targets before suggesting what to do. You can use guidance with automated air control, Manual or Alert-only. **Window and exterior-door contact sensors are optional.** Qualifying indoor and outdoor readings provide the room advice. A mapped contact adds the reported position of that opening.
 
 ## Read the logo
 
-**On the HI Mobile or Tablet dashboard, tap the centred HI logo to open the Ventilation Guidance panel.** Look for **Indoor and outdoor air**. The panel opens at **Whole house**, where you can choose a room.
+**On the HI Mobile or Tablet dashboard, tap the centred HI logo to open the Ventilation Guidance panel.** Look for **Indoor and outdoor air**. The panel opens at **Whole house**, where you can choose a room. **Press and hold the logo**, then release to pause window advice across the HI cards. Hold and release again to resume.
 
 ![Eight examples of the HI logo with the headline, detail, active target and explanation for each.](assets/ui-v2.2/logo-guide.png)
 

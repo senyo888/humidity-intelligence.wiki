@@ -6,6 +6,8 @@ Would opening a bathroom window help after a shower? HI uses temperature and rel
 
 ## Read the logo
 
+**On the HI Mobile or Tablet dashboard, tap the centred HI logo to open the Ventilation Guidance panel.** Look for **Indoor and outdoor air**. The panel opens at **Whole house**, where you can choose a room.
+
 ![Eight examples of the HI logo with the headline, detail, active target and explanation for each.](assets/ui-v2.2/logo-guide.png)
 
 On Mobile and Tablet, enabling guidance replaces the familiar Current Air Control icon, title and status lines with the centred HI logo. The headline answers the immediate question. The next line names a room, opening or reason. Swipe longer lines to read them. The seasonal or custom target underneath gives the advice its reference point. The equipment chips, reason and their histories are still directly below.
@@ -24,7 +26,7 @@ A response shared by **more than half of the included rooms** can set the logo. 
 
 ## Open the comparison
 
-Tap the main logo for **Indoor and outdoor air**. Start at **Whole house** and expand the headline to see one row per room. Select a room to compare venting, warming, cooling and waiting against its targets. A warming or cooling estimate assumes unchanged moisture and stays within the room’s temperature comfort limits before HI recommends it.
+In **Whole house**, expand the headline to see one row per room. Select a room to compare venting, warming, cooling and waiting against its targets. A warming or cooling estimate assumes unchanged moisture and stays within the room’s temperature comfort limits before HI recommends it.
 
 ![Expanded Whole house view with eight of nine rooms ready, the indoor target graph and system effort.](assets/ui-v2.2/whole-house.png)
 

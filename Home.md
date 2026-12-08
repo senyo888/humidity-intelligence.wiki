@@ -8,7 +8,7 @@ Humidity Intelligence coordinates humidity and air quality control in Home Assis
 
 ## v2.2 · Ventilation Guidance
 
-Version 2.2.0 adds room-by-room advice to the dashboard. The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. On Mobile or Tablet, **tap the centred HI logo to open the Ventilation Guidance panel** and choose a room. Hold and release the logo to pause or resume window advice. Window and exterior-door contact sensors are optional. You can also add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
+Version 2.2.0 adds room-by-room advice to the dashboard. The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. On Mobile or Tablet, **tap the centred HI logo to open the Ventilation Guidance panel** and choose a room. Hold and release the logo to pause or resume window advice. Window and exterior-door contacts are optional. Adding one helps HI follow a room while that opening is in use and suggest when to close it. You can also add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
 
 ![HI Ventilation Guidance card with house and outdoor readings.](assets/ui-v2.2/standalone.png)
 

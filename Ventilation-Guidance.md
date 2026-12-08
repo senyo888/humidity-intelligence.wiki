@@ -2,7 +2,7 @@
 
 ![Humidity Intelligence v2.2 Ventilation Guidance release illustration](assets/release_banner/v2.2_ventilation-guidance.jpg)
 
-Would opening a bathroom window help after a shower? HI uses temperature and relative humidity from one outside instrument and compares them with the room’s own readings. It estimates how the incoming air would affect humidity at room temperature and checks the comfort targets before suggesting what to do. You can use guidance with automated air control, Manual or Alert-only. **Window and exterior-door contact sensors are optional.** Qualifying indoor and outdoor readings provide the room advice. A mapped contact adds the reported position of that opening.
+Would opening a bathroom window help after a shower? HI uses temperature and relative humidity from one outside instrument and compares them with the room’s own readings. It estimates how the incoming air would affect humidity at room temperature and checks the comfort targets before suggesting what to do. You can use guidance with automated air control, Manual or Alert-only. **Window and exterior-door contact sensors are optional.** Qualifying indoor and outdoor readings provide room advice on their own. A mapped contact makes that advice more specific. If a window or exterior door reports open, HI can follow humidity while it is open and name it in a closing suggestion when venting would move the room away from target.
 
 ## Read the logo
 

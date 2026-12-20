@@ -2,6 +2,10 @@
 
 # FAQ
 
+## Do I need MCP to ask HI a question?
+
+In [HI MCP v2.3.0](HI-MCP), signed-in Assist can use its own HI connection. A shared local device needs separate approval. The dashboard works without either. If a question gets a generic sensor answer, [check which tool the agent used](HI-MCP#check-a-reply).
+
 ## What is the Wiki for?
 
 The Wiki is the public support manual.

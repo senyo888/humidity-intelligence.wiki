@@ -2,17 +2,23 @@
 
 # Humidity Intelligence Manual
 
-Welcome to the Humidity Intelligence support manual.
+Humidity Intelligence coordinates humidity and air quality in Home Assistant. Use this manual to set up sensors, read a dashboard and understand why HI chose a response.
 
-Humidity Intelligence coordinates humidity and air quality control in Home Assistant. Its optional Ventilation Guidance compares each room with an outside temperature and humidity sensor to help you decide when to open a window. Start with the README for installation and release notes. Use this manual to set up sensors, read the dashboard and troubleshoot a room.
+## HI MCP · v2.3.0 · Current Stable
 
-## v2.2 · Ventilation Guidance
+In signed-in Assist, try a room you’ve shared. Ask “Would opening a window in the study help?” You can then ask HI to explain the recommendation in more detail. The six optional tools explain the evidence HI already has. Asking leaves the controls alone.
 
-Version 2.2.0 adds room-by-room advice to the dashboard. The centred logo shows when a room could benefit from outdoor air, when it is better to wait and when an open window or exterior door may need closing. On Mobile or Tablet, **tap the centred HI logo to open the Ventilation Guidance panel** and choose a room. Hold and release the logo to pause or resume window advice. Window and exterior-door contacts are optional. Adding one helps HI follow a room while that opening is in use and suggest when to close it. You can also add the standalone HI Ventilation Guidance card to your dashboard. [See the illustrated logo and card guide](Ventilation-Guidance)
+**[Join the HI MCP discussion](https://github.com/senyo888/humidity-intelligence/discussions/181)** · Share the question you asked, what helped or where HI lost the thread. Leave out personal details.
 
-![HI Ventilation Guidance card with house and outdoor readings.](assets/ui-v2.2/standalone.png)
+**[Choose how to ask HI](HI-MCP)** · [Check a reply](HI-MCP#check-a-reply) · [Upgrade your cards](Generated-Dashboards#v23-cards)
 
-Upgrading from v2.1.3? Mobile and Tablet now use revision 66. The [card upgrade guide](Generated-Dashboards#v22-cards) explains when to replace a saved card and which final RC1 exports you can keep. [v2.2.0 release and downloads](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0)
+[v2.3.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.3.0) was published on 20 December 2026. It requires Home Assistant 2026.12.2 or newer. Replace Mobile and Tablet layouts at revision 73 or earlier with complete revision 74 exports. Keep the v2.2.0 standalone Ventilation Guidance card.
+
+## Previous release · v2.2.0 · Ventilation Guidance
+
+Tap the centred HI logo on Mobile or Tablet to compare rooms. Hold and release it to pause or resume window advice. Optional contacts help HI follow an opening and suggest when to close it. [Illustrated logo and standalone card guide](Ventilation-Guidance)
+
+For homes still on [v2.2.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0), see the [revision 66 card guide](Generated-Dashboards#v22-cards).
 
 For installations still on v2.1.3, the [Air Quality in Focus guide](V2.1.3) covers VOC settings and revision 27 cards.
 

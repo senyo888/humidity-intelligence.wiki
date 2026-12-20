@@ -10,9 +10,17 @@ The maintainer release process stays in the repository release governance, versi
 metadata, validation gates, and maintainer approval. This page gives users a safe
 post-update checklist.
 
+## Checking v2.3.0 · HI MCP
+
+For v2.3.0, check the loaded version, [revision 74 cards](Generated-Dashboards#v23-cards) and the [connection you enabled](HI-MCP#choose-one-connection). Try a dashboard definition and a live question separately. In signed-in Assist, ask about a shared room. Follow up with “Can you tell me more?” and check that the answer still refers to that room. For MCP or a shared device, send the full room question again. Compare the reason and any coverage warning with the card. Ask “Do any HI outputs need my attention?” Check maintenance notices separately from the number of diagnostic sources needing review. Confirm that unshared names stay private in both window advice and risk summaries. Check that revocation takes effect on the next read.
+
+## Checking v2.2.0
+
+For the previous Stable release, check version **2.2.0**, [revision 66](Generated-Dashboards#v22-cards) and the centred logo when guidance is enabled. The six read-only tools were introduced in v2.3.0.
+
 ## Checking v2.1.3
 
-For the Stable package, verify that Diagnostics reports the loaded version as **2.1.3** and that Mobile and Tablet each report revision **27**. Refresh the mappings and replace saved cards at revision 26 or earlier, including final RC cards. For backup and export instructions, follow the [v2.1.3 replacement and rollback steps](V2.1.3#updating-and-rollback).
+For this earlier package, verify that Diagnostics reports the loaded version as **2.1.3** and that Mobile and Tablet each report revision **27**. Refresh the mappings and replace saved cards at revision 26 or earlier, including final RC cards. For backup and export instructions, follow the [v2.1.3 replacement and rollback steps](V2.1.3#updating-and-rollback).
 
 ## Checking the v2.1.3 release candidate
 

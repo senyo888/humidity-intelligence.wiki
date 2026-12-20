@@ -92,6 +92,10 @@ Sensors, Operating schedule & limits, Comfort and thresholds, Zones, Humidifier
 control, Air quality control, Alerts, Temperature change settings, Output monitoring,
 and Save changes. Section edits stay in the session until **Save changes**.
 
+[HI MCP v2.3.0](HI-MCP) adds **Signed-in Assist answers**, **Read-only MCP answers**, **Household explanations** and **Room names in explanations**. All three routes start off. Naming a room does not enable access. Review each list separately because window advice and mould and condensation risk summaries can name several rooms together. Save your choices. For Assist, add **HI signed-in answers** to the selected agent and keep its other tools.
+
+During initial setup, choose **Back to humidifiers** from Air Quality to revisit earlier steps. From Zones, return to **Temperature change settings** or directly to **Sensors** if no temperature sensors are selected. Check any humidifier or air quality settings left without a matching level before saving.
+
 When first-run or options regeneration writes card YAML, HI posts the exact
 `/config/humidity_intelligence/ui/...` paths in a notification. Multi-entry
 installations use entry-qualified filenames. Open the notified file rather than
@@ -219,6 +223,8 @@ profile-relative.
 ## Temperature change settings
 
 Temperature slope helps HI understand direction alongside the current reading.
+
+In v2.3.0, **Back to sensors** keeps your last confirmed trend settings. When temperature sensors or their assignments change, review and confirm the trend pairings again. Check for unmatched sources after removing a sensor.
 
 Most users should let HI calculate slope from configured temperature sensors. Use
 provided slope sensors only when those entities are already stable and trusted in Home

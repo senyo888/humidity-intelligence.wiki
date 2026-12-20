@@ -1,6 +1,8 @@
 # Humidity Intelligence Manual
 
 - [Home](Home)
+- [HI MCP · v2.3.0 Stable](HI-MCP)
+- **[Join the HI MCP discussion](https://github.com/senyo888/humidity-intelligence/discussions/181)**
 - [Ventilation Guidance in v2.2](Ventilation-Guidance)
 
 - [v2.1.3 — Air Quality in Focus](V2.1.3)

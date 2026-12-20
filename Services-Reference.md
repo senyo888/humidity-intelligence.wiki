@@ -192,6 +192,8 @@ writes scoped and unscoped test card exports under
 runtime/device read-only: output service calls, helper changes, dashboard mutation,
 and Home Assistant reloads stay outside this validation service.
 
+In v2.3.0, `v205_release_check` also accepts v2.3.0 betas 1–23, RC.1, RC.2 and the exact version 2.3.0. The admin permission, report location and read-only scope for devices remain unchanged. Check the loaded version separately.
+
 The v2.2.0 release check accepts the final Stable version as well as the v2.2.0 betas 1–6 and RC1. It keeps the same admin permissions and report location.
 
 In the [v2.1.3 Stable source](V2.1.3), the same admin action also recognises the exact Stable version `2.1.3`. Use Diagnostics to confirm which version your installation has loaded. [Stable service definition](https://github.com/senyo888/humidity-intelligence/blob/v2.1.3/custom_components/humidity_intelligence/services.yaml)

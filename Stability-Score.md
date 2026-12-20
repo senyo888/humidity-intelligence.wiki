@@ -2,6 +2,10 @@
 
 # Stability Score
 
+**[HI MCP](HI-MCP)** — Ask how the score has changed or open the badge for the calculation. The closed badge gives approximate timing. Details use minutes and seconds. A better score never clears an alert. Restarting Home Assistant starts a new collection window.
+
+## Earlier dashboard example
+
 This guide describes **[v2.1.2](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.1.2)**,
 published on 8 November 2026, retaining schema 3/formula 4 and using V2 UI revision 16. Check the
 version offered in Marketplace or legacy HACS before updating. The

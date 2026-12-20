@@ -2,6 +2,8 @@
 
 # Getting Help
 
+**[Join the HI MCP discussion](https://github.com/senyo888/humidity-intelligence/discussions/181)** to share good answers, misunderstood questions and ideas. Replace private information with examples. If you can reproduce a defect, [report it as an issue](https://github.com/senyo888/humidity-intelligence/issues/new/choose).
+
 Most Humidity Intelligence support is easier when the issue starts with the right
 context. A useful report simply shows what changed, what Home Assistant is seeing, and
 what Humidity Intelligence is saying about its own state.

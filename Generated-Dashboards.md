@@ -2,11 +2,22 @@
 
 # Generated Dashboards
 
-For v2.2.0, Mobile and Tablet use revision **66**. Users coming from v2.1.3 revision 27 should restart Home Assistant, refresh HI mappings, export the layouts in use and replace the complete saved cards. [Upgrade and rollback](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0#updating-and-rollback).
-
 Humidity Intelligence can generate Lovelace dashboard YAML so the UI reflects the same
 runtime truth used by the backend. The dashboard works as a display surface for
 configured telemetry, mappings, diagnostics, and reason text.
+
+<a id="hi-mcp-preview"></a>
+
+## v2.3 cards
+
+**Mobile and Tablet use revision 74.** Replace every saved layout at revision 73 or earlier, including v2.2.0 revision 66 and the revision 71 layouts from Beta 23, RC.1 and RC.2. You can keep the v2.2.0 standalone **HI Ventilation Guidance** card.
+
+1. Back up Home Assistant, your package, settings and customised cards. [Install v2.3.0](HACS-and-Updates) on Home Assistant 2026.12.2 or newer and restart Home Assistant.
+2. Once entities are available, run `humidity_intelligence.refresh_ui`. Re-export the layouts you use with `humidity_intelligence.view_cards` or `humidity_intelligence.dump_cards`.
+3. Replace the entire Manual-card YAML for each affected layout. Reapply compatible customisations and update saved references to a renamed Output Status entity.
+4. Check both revision indicators in Diagnostics. “UI current” confirms the revision. Check the displayed readings and actions separately.
+
+[Upgrade and verification](https://github.com/senyo888/humidity-intelligence/blob/main/docs/releases/v2.3.0.md#upgrade-and-verification) · [Ask about a dashboard item](HI-MCP)
 
 <a id="v22-rc1-cards"></a>
 
@@ -14,7 +25,7 @@ configured telemetry, mappings, diagnostics, and reason text.
 
 Enable guidance for the centred logo in Mobile or Tablet and the standalone **HI Ventilation Guidance** export. Tap the standalone logo for the indoor target graph, or its body for the same detailed panel as the main cards. [Illustrated guide](Ventilation-Guidance)
 
-V2.2.0 Mobile and Tablet use revision **66**. After installing the complete package and restarting Home Assistant, refresh the mappings, export every layout you use and replace the complete saved YAML on revision 65 or earlier. Replace an older standalone card with its fresh export. The final RC1 Mobile, Tablet and standalone exports remain compatible with v2.2.0.
+V2.2.0 Mobile and Tablet use revision **66**. After installing the complete package and restarting Home Assistant, refresh the mappings, export every layout you use and replace the complete saved YAML on revision 65 or earlier. Replace an older standalone card with its fresh export. The final v2.2.0-rc.1 Mobile, Tablet and standalone exports remain compatible with v2.2.0.
 
 ## v2.1.2 Card Update
 

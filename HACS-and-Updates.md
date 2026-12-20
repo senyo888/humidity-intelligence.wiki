@@ -2,8 +2,18 @@
 
 # Marketplace, HACS and Updates
 
-Check the [published Stable release](https://github.com/senyo888/humidity-intelligence/releases/latest) before updating. [Version 2.2.0](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.2.0) adds [Ventilation Guidance](Ventilation-Guidance). Check the version offered by
-the package manager separately from the version loaded after a restart.
+**[v2.3.0 — HI MCP](https://github.com/senyo888/humidity-intelligence/releases/tag/v2.3.0)** is the current Stable release. Home Assistant **2026.12.2 or newer** is required, including for manual installation.
+
+1. Back up Home Assistant, the package, settings and saved cards before updating Core. Review [HI MCP access and room sharing](HI-MCP) for each connection.
+2. Open **Settings → Marketplace** and find **Humidity Intelligence**. Verify the version offered before installing. Refreshing the listing only checks availability.
+3. After updating, restart Home Assistant and verify the loaded version is 2.3.0. Stability Score sampling starts over. Reconnect and approve each shared device connection you intend to keep.
+4. Refresh the HI mappings. Replace complete Mobile and Tablet layouts through revision 73 with [revision 74 exports](Generated-Dashboards#v23-cards). Keep the v2.2.0 standalone Ventilation Guidance card.
+
+[Upgrade and verification](https://github.com/senyo888/humidity-intelligence/blob/main/docs/releases/v2.3.0.md#upgrade-and-verification) · [Rollback](https://github.com/senyo888/humidity-intelligence/blob/main/docs/releases/v2.3.0.md#rollback)
+
+Before downgrading from v2.3.0, remove HI from explicit agent and server API selections, preserving unrelated tools. Clear HI grants, disable the relevant options and disconnect shared clients before restoring the matched package, configuration and saved cards. Restart, verify the installed version and check other tools. Shared devices need fresh approval on versions that support sharing.
+
+## Earlier releases
 
 On Home Assistant 2026.11+, open **Settings → Marketplace**. Earlier supported
 versions use HACS. Repository refresh checks metadata; it does not install a
@@ -57,7 +67,7 @@ entry reload resets the in-memory Stability history and starts collection again.
 Installing the final package is a separate operation from completing earlier candidate validation;
 an earlier package's report does not establish that the final version is loaded.
 
-### Manual Package Update
+## Manual Package Update
 
 For a manual installation, replace only the complete
 `custom_components/humidity_intelligence/` component directory. Do not copy the
@@ -67,12 +77,12 @@ installable package. Template-based V1 users must follow the
 [V1-to-V2 migration guide](Migration-Guide-V1-to-V2).
 
 Back up the existing component outside `custom_components`, replace it as one coherent
-package, and **fully restart Home Assistant**. Verify loaded identity, then follow
-the card update sequence above when upgrading an older saved layout. Existing V2
+package, and **fully restart Home Assistant**. Verify the loaded version. For v2.3.0, follow the
+[revision 74 card instructions](Generated-Dashboards#v23-cards). Existing V2
 configuration entries and entity IDs remain; a config-entry reload alone is insufficient.
 
-Rollback restores the prior complete package followed by a restart, and separately
-restores saved cards. If downgrading across custom monitoring meanings, restore
+Before downgrading from v2.3.0, [withdraw HI access](https://github.com/senyo888/humidity-intelligence/blob/main/docs/mcp-answers.md#stop-access-or-roll-back).
+Restore the matching package, configuration and saved cards. Restart Home Assistant. If downgrading across custom monitoring meanings, restore
 matching entry settings and monitoring custody as well, even when the meaning library
 is empty; see [Output Monitoring](Output-Monitoring#rollback).
 
